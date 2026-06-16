@@ -44,7 +44,7 @@ export function RoleSwitcher({ compact = false }: { compact?: boolean }) {
       </button>
 
       {open && (
-        <div className="absolute right-0 bottom-full mb-1 w-72 bg-white border border-zinc-200 rounded-xl shadow-lg overflow-hidden z-50">
+        <div className="absolute left-0 bottom-full mb-1 w-72 bg-white border border-zinc-200 rounded-xl shadow-lg overflow-hidden z-50">
           <div className="px-3 py-2 text-xs text-zinc-500 border-b">切换用户视角（七类核心用户 · 演示用）</div>
           {ROLE_LIST.map((r) => (
             <button
