@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 760" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+  <defs>
+    <marker id="arrBlue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#2563eb"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1080" height="760" fill="#ffffff"/>
+  <text x="540.0" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#111827">七类核心用户与七大智能体矩阵 · 需求映射</text>
+  <rect x="70" y="90" width="230" height="56" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="185.0" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">椒农 / 散户</text>
+  <text x="185.0" y="134" text-anchor="middle" font-size="11" fill="#6b7280">U1</text>
+  <rect x="70" y="180" width="230" height="56" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="185.0" y="204" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">合作社 / 基地</text>
+  <text x="185.0" y="224" text-anchor="middle" font-size="11" fill="#6b7280">U2</text>
+  <rect x="70" y="270" width="230" height="56" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="185.0" y="294" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">加工企业</text>
+  <text x="185.0" y="314" text-anchor="middle" font-size="11" fill="#6b7280">U3</text>
+  <rect x="70" y="360" width="230" height="56" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="185.0" y="384" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">农资供应商</text>
+  <text x="185.0" y="404" text-anchor="middle" font-size="11" fill="#6b7280">U4</text>
+  <rect x="70" y="450" width="230" height="56" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="185.0" y="474" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">政府 / 监管</text>
+  <text x="185.0" y="494" text-anchor="middle" font-size="11" fill="#6b7280">U5</text>
+  <rect x="70" y="540" width="230" height="56" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="185.0" y="564" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">科研 / 育种</text>
+  <text x="185.0" y="584" text-anchor="middle" font-size="11" fill="#6b7280">U6</text>
+  <rect x="70" y="630" width="230" height="56" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="185.0" y="654" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">交易平台 / 收购商</text>
+  <text x="185.0" y="674" text-anchor="middle" font-size="11" fill="#6b7280">U7</text>
+  <rect x="760" y="90" width="250" height="56" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+  <text x="780" y="114" text-anchor="start" font-size="15" font-weight="700" fill="#111827">椒育</text>
+  <text x="780" y="134" text-anchor="start" font-size="11" fill="#6b7280">智能育种 · A1</text>
+  <rect x="760" y="180" width="250" height="56" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="780" y="204" text-anchor="start" font-size="15" font-weight="700" fill="#111827">椒种</text>
+  <text x="780" y="224" text-anchor="start" font-size="11" fill="#6b7280">种植管理·一田一方 · A2</text>
+  <rect x="760" y="270" width="250" height="56" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="780" y="294" text-anchor="start" font-size="15" font-weight="700" fill="#111827">椒水</text>
+  <text x="780" y="314" text-anchor="start" font-size="11" fill="#6b7280">水肥决策 · A3</text>
+  <rect x="760" y="360" width="250" height="56" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+  <text x="780" y="384" text-anchor="start" font-size="15" font-weight="700" fill="#111827">椒保</text>
+  <text x="780" y="404" text-anchor="start" font-size="11" fill="#6b7280">病虫诊断 · A4</text>
+  <rect x="760" y="450" width="250" height="56" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="780" y="474" text-anchor="start" font-size="15" font-weight="700" fill="#111827">椒控</text>
+  <text x="780" y="494" text-anchor="start" font-size="11" fill="#6b7280">智能装备控制 · A5</text>
+  <rect x="760" y="540" width="250" height="56" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="780" y="564" text-anchor="start" font-size="15" font-weight="700" fill="#111827">椒易</text>
+  <text x="780" y="584" text-anchor="start" font-size="11" fill="#6b7280">辣椒产品智能交易 · A6</text>
+  <rect x="760" y="630" width="250" height="56" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="780" y="654" text-anchor="start" font-size="15" font-weight="700" fill="#111827">椒溯</text>
+  <text x="780" y="674" text-anchor="start" font-size="11" fill="#6b7280">溯源与品牌价值 · A7</text>
+  <text x="185.0" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">七类核心用户</text>
+  <text x="885.0" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">七大智能体矩阵</text>
+  <path d="M 300,118.0 C 530.0,118.0 530.0,208.0 754,208.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,118.0 C 530.0,118.0 530.0,298.0 754,298.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,118.0 C 530.0,118.0 530.0,388.0 754,388.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,118.0 C 530.0,118.0 530.0,568.0 754,568.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,208.0 C 530.0,208.0 530.0,208.0 754,208.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,208.0 C 530.0,208.0 530.0,298.0 754,298.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,208.0 C 530.0,208.0 530.0,388.0 754,388.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,208.0 C 530.0,208.0 530.0,478.0 754,478.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,298.0 C 530.0,298.0 530.0,568.0 754,568.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,298.0 C 530.0,298.0 530.0,658.0 754,658.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,388.0 C 530.0,388.0 530.0,208.0 754,208.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,388.0 C 530.0,388.0 530.0,568.0 754,568.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,478.0 C 530.0,478.0 530.0,658.0 754,658.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,478.0 C 530.0,478.0 530.0,208.0 754,208.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,568.0 C 530.0,568.0 530.0,118.0 754,118.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,658.0 C 530.0,658.0 530.0,568.0 754,568.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <path d="M 300,658.0 C 530.0,658.0 530.0,658.0 754,658.0" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55" marker-end="url(#arrBlue)"/>
+  <rect x="60" y="714" width="280" height="34" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="74" y1="731" x2="104" y2="731" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <text x="112" y="735" font-size="12" fill="#6b7280">用户核心需求 → 对应智能体支撑</text>
+</svg>

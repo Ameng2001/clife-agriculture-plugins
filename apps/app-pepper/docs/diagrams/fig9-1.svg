@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 760" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+<defs>
+<marker id="aBlue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#2563eb"/></marker>
+<marker id="aGreen" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#16a34a"/></marker>
+<marker id="aPurple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#9333ea"/></marker>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.06"/></filter>
+</defs>
+<rect x="0" y="0" width="1080" height="760" fill="#ffffff"/>
+<text x="540" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">全域产销服务中台 · 三端总体架构</text>
+<rect x="180" y="70" width="720" height="92" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="540" y="96" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">终端需求端</text>
+<text x="540" y="120" text-anchor="middle" font-size="12" fill="#6b7280">椒农 · 合作社/基地 · 加工企业 · 收购商 · 农资商 · 政府发布</text>
+<text x="540" y="142" text-anchor="middle" font-size="12" fill="#6b7280">购种 / 农资 / 种植服务 / 收购 / 技术咨询 / 品牌溯源</text>
+<rect x="150" y="240" width="780" height="150" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="172" y="262" font-size="14" font-weight="bold" fill="#7c3aed">撮合引擎（大模型核心）</text>
+<rect x="200" y="278" width="680" height="96" rx="8" fill="#ffffff" stroke="#e9d5ff" stroke-width="1.5" filter="url(#sh)"/>
+<text x="540" y="304" text-anchor="middle" font-size="13" fill="#111827">需求解析 → 场景诊断（椒种/椒保/椒育） → 方案生成</text>
+<text x="540" y="326" text-anchor="middle" font-size="13" fill="#111827">→ 产品/服务推荐 → 供应商匹配（自营优先，联营补充）</text>
+<text x="540" y="354" text-anchor="middle" font-size="12" fill="#6b7280">复用：辣椒本体 + 知识图谱 + 七大智能体 + RAG 信任体系</text>
+<rect x="40" y="430" width="360" height="118" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="220" y="456" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">供给端</text>
+<text x="220" y="480" text-anchor="middle" font-size="12" fill="#6b7280">① 自营板块（良种/种子包/专用肥药/装备/技术服务）</text>
+<text x="220" y="502" text-anchor="middle" font-size="12" fill="#6b7280">② 行业联营板块（全国种业/农资/加工/装备/技术服务商）</text>
+<text x="220" y="528" text-anchor="middle" font-size="12" fill="#6b7280">准入 · 资质审核 · 产品抽检</text>
+<rect x="640" y="420" width="400" height="138" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="662" y="442" font-size="14" font-weight="bold" fill="#c2410c">履约与结算域</text>
+<rect x="660" y="456" width="360" height="86" rx="8" fill="#ffffff" stroke="#fed7aa" stroke-width="1.5" filter="url(#sh)"/>
+<text x="840" y="482" text-anchor="middle" font-size="12" fill="#111827">下单 → 支付 → 物流 → 安装/技服 →</text>
+<text x="840" y="502" text-anchor="middle" font-size="12" fill="#111827">验质 → 售后 → 评价</text>
+<text x="840" y="524" text-anchor="middle" font-size="12" fill="#6b7280">佣金 / 差价 / 服务费 / 词元 计费结算</text>
+<rect x="660" y="630" width="360" height="70" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5" filter="url(#sh)"/>
+<text x="840" y="660" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">育种 · 产能 · 排产</text>
+<text x="840" y="682" text-anchor="middle" font-size="12" fill="#6b7280">（以销定产）</text>
+<path d="M540,162 L540,278" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<rect x="450" y="208" width="222" height="20" fill="#ffffff" opacity="0.95"/>
+<text x="561" y="223" text-anchor="middle" font-size="12" fill="#2563eb">自然语言 / 表单 / 地块经纬度 发布需求</text>
+<path d="M880,326 L912,326 L912,456" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<rect x="918" y="392" width="148" height="20" fill="#ffffff" opacity="0.95"/>
+<text x="992" y="407" text-anchor="middle" font-size="12" fill="#2563eb">方案+产品+供应商</text>
+<path d="M270,430 L270,326 L200,326" fill="none" stroke="#16a34a" stroke-width="1.5" marker-end="url(#aGreen)"/>
+<rect x="180" y="392" width="160" height="20" fill="#ffffff" opacity="0.95"/>
+<text x="260" y="407" text-anchor="middle" font-size="12" fill="#16a34a">产品/资质/库存/价格</text>
+<path d="M840,558 L840,630" fill="none" stroke="#16a34a" stroke-width="1.5" marker-end="url(#aGreen)"/>
+<rect x="845" y="584" width="150" height="20" fill="#ffffff" opacity="0.95"/>
+<text x="920" y="599" text-anchor="middle" font-size="12" fill="#16a34a">交易/履约/品质回流</text>
+<path d="M660,665 L530,665 L530,374" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#aPurple)"/>
+<rect x="470" y="520" width="80" height="20" fill="#ffffff" opacity="0.95"/>
+<text x="510" y="535" text-anchor="middle" font-size="12" fill="#9333ea">反哺校准</text>
+<rect x="40" y="612" width="232" height="96" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="56" y="632" font-size="12" font-weight="bold" fill="#111827">图例</text>
+<line x1="56" y1="650" x2="86" y2="650" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<text x="94" y="654" font-size="12" fill="#6b7280">主流程</text>
+<line x1="56" y1="672" x2="86" y2="672" stroke="#16a34a" stroke-width="1.5" marker-end="url(#aGreen)"/>
+<text x="94" y="676" font-size="12" fill="#6b7280">数据流</text>
+<line x1="56" y1="694" x2="86" y2="694" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#aPurple)"/>
+<text x="94" y="698" font-size="12" fill="#6b7280">反馈/校准</text>
+</svg>

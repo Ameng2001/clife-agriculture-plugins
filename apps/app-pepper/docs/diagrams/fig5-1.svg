@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560">
+<style>text{font-family:'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+<marker id="ar-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/></marker>
+</defs>
+<rect width="1240" height="560" fill="#ffffff"/>
+<text x="40" y="46" font-size="20" font-weight="600" fill="#111827">Search Around 关系算子链路</text>
+<rect x="50" y="160" width="250" height="130" rx="8" ry="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="175.0" y="198" text-anchor="middle" font-size="16" font-weight="600" fill="#111827">base 算子</text>
+<text x="175.0" y="228" text-anchor="middle" font-size="14" fill="#374151">定位起点实体</text>
+<text x="175.0" y="254" text-anchor="middle" font-size="12" fill="#6b7280">地块 / 批次 / 品种</text>
+<rect x="360" y="160" width="250" height="130" rx="8" ry="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="485.0" y="198" text-anchor="middle" font-size="16" font-weight="600" fill="#111827">search-around 算子</text>
+<text x="485.0" y="228" text-anchor="middle" font-size="14" fill="#374151">沿关系边跳跃</text>
+<text x="485.0" y="254" text-anchor="middle" font-size="12" fill="#6b7280">suffers→controlled_by→uses</text>
+<rect x="670" y="160" width="250" height="130" rx="8" ry="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="795.0" y="198" text-anchor="middle" font-size="16" font-weight="600" fill="#111827">aggregation 算子</text>
+<text x="795.0" y="228" text-anchor="middle" font-size="14" fill="#374151">跨跳聚合</text>
+<text x="795.0" y="254" text-anchor="middle" font-size="12" fill="#6b7280">历史成效 / 平均成本 / 行情</text>
+<rect x="980" y="160" width="250" height="130" rx="8" ry="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="1105.0" y="198" text-anchor="middle" font-size="16" font-weight="600" fill="#111827">action 算子</text>
+<text x="1105.0" y="228" text-anchor="middle" font-size="14" fill="#374151">触发处置 / 出方案</text>
+<text x="1105.0" y="254" text-anchor="middle" font-size="12" fill="#6b7280">出『一田一方』/ 告警 / 评级</text>
+<line x1="300" y1="225.0" x2="360" y2="225.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ar-blue)"/>
+<rect x="318.6" y="200.0" width="22.8" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="330.0" y="213.0" text-anchor="middle" font-size="12" fill="#2563eb">起点</text>
+<line x1="610" y1="225.0" x2="670" y2="225.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ar-blue)"/>
+<rect x="621.2" y="200.0" width="37.6" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="640.0" y="213.0" text-anchor="middle" font-size="12" fill="#2563eb">跳跃路径</text>
+<line x1="920" y1="225.0" x2="980" y2="225.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ar-blue)"/>
+<rect x="931.2" y="200.0" width="37.6" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="950.0" y="213.0" text-anchor="middle" font-size="12" fill="#2563eb">聚合指标</text>
+<rect x="330" y="380" width="310" height="120" rx="8" ry="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+<text x="485.0" y="414" text-anchor="middle" font-size="16" font-weight="600" fill="#111827">本体约束</text>
+<text x="485.0" y="442" text-anchor="middle" font-size="13" fill="#374151">禁用清单 · 安全间隔期</text>
+<text x="485.0" y="466" text-anchor="middle" font-size="13" fill="#374151">乡土合规 · 茬口窗口</text>
+<path d="M 485.0 290 L 485.0 335.0 L 485.0 335.0 L 485.0 380" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6,4" fill="none" marker-end="url(#ar-red)"/>
+<rect x="556.2" y="310.0" width="37.6" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="575.0" y="323.0" text-anchor="middle" font-size="12" fill="#dc2626">约束校验</text>
+<rect x="40" y="500" width="440" height="44" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="56" y1="522" x2="86" y2="522" stroke="#2563eb" stroke-width="2" marker-end="url(#ar-blue)"/>
+<text x="94" y="526" font-size="12" fill="#6b7280">算子链路（主路径）</text>
+<line x1="260" y1="522" x2="290" y2="522" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#ar-red)"/>
+<text x="298" y="526" font-size="12" fill="#6b7280">本体约束校验</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 460" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+<defs>
+<marker id="aBlue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#2563eb"/></marker>
+<marker id="aPurple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#9333ea"/></marker>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.06"/></filter>
+</defs>
+<rect x="0" y="0" width="1320" height="460" fill="#ffffff"/>
+<text x="660" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">大模型撮合引擎链路</text>
+<rect x="30" y="150" width="150" height="110" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5" filter="url(#sh)"/>
+<text x="105" y="185" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">用户需求</text>
+<text x="105" y="208" text-anchor="middle" font-size="11" fill="#6b7280">购种/农资/种植</text>
+<text x="105" y="226" text-anchor="middle" font-size="11" fill="#6b7280">收购/咨询/溯源</text>
+<rect x="215" y="150" width="158" height="110" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="294" y="195" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">① 需求解析</text>
+<text x="294" y="228" text-anchor="middle" font-size="11" fill="#6b7280">补全地块/预算/茬口</text>
+<rect x="397" y="150" width="158" height="110" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="476" y="195" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">② 场景诊断</text>
+<text x="476" y="228" text-anchor="middle" font-size="11" fill="#6b7280">椒种/椒保/椒育</text>
+<rect x="579" y="150" width="158" height="110" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="658" y="195" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">③ 方案输出</text>
+<text x="658" y="228" text-anchor="middle" font-size="11" fill="#6b7280">一田一方/育种设计/收购</text>
+<rect x="761" y="150" width="158" height="110" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="840" y="195" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">④ 产品推荐</text>
+<text x="840" y="228" text-anchor="middle" font-size="11" fill="#6b7280">良种/肥药/装备/服务</text>
+<rect x="943" y="150" width="158" height="110" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="1022" y="195" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">⑤ 供应商匹配</text>
+<text x="1022" y="228" text-anchor="middle" font-size="11" fill="#6b7280">自营优先，联营补充</text>
+<rect x="1125" y="150" width="158" height="110" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="1204" y="195" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">⑥ 一体化履约</text>
+<text x="1204" y="222" text-anchor="middle" font-size="11" fill="#6b7280">下单·物流·安</text>
+<text x="1204" y="240" text-anchor="middle" font-size="11" fill="#6b7280">装·验质·售后</text>
+<path d="M180,205 L215,205" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aBlue)"/>
+<path d="M373,205 L397,205" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aBlue)"/>
+<path d="M555,205 L579,205" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aBlue)"/>
+<path d="M737,205 L761,205" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aBlue)"/>
+<path d="M919,205 L943,205" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aBlue)"/>
+<path d="M1101,205 L1125,205" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aBlue)"/>
+<path d="M1204,260 L1204,340 L476,340 L476,260" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#aPurple)"/>
+<rect x="745" y="330" width="190" height="20" fill="#ffffff" opacity="0.95"/>
+<text x="840" y="345" text-anchor="middle" font-size="12" fill="#9333ea">履约/品质/成效数据回流</text>
+<rect x="30" y="380" width="300" height="56" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="46" y="400" font-size="12" font-weight="bold" fill="#111827">图例</text>
+<line x1="46" y1="418" x2="80" y2="418" stroke="#2563eb" stroke-width="2" marker-end="url(#aBlue)"/>
+<text x="88" y="422" font-size="12" fill="#6b7280">撮合主流程</text>
+<line x1="180" y1="418" x2="214" y2="418" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#aPurple)"/>
+<text x="222" y="422" font-size="12" fill="#6b7280">数据回流</text>
+</svg>

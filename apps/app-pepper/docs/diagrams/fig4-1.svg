@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+<rect width="1200" height="560" fill="#ffffff"/>
+<defs>
+<marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-end"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="mgreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-end"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="mpurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-end"><path d="M0,0 L10,5 L0,10 z" fill="#9333ea"/></marker>
+</defs>
+<text x="600.0" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">数据 → 数智本体 → 应用 总览</text>
+<rect x="40" y="185.0" width="200" height="90" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="140.0" y="224.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">五源数据</text>
+<text x="140.0" y="246.0" text-anchor="middle" font-size="12" fill="#6b7280">天空地人业务</text>
+<rect x="470" y="185.0" width="200" height="90" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="570.0" y="224.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">辣椒数智本体</text>
+<text x="570.0" y="246.0" text-anchor="middle" font-size="12" fill="#6b7280">对象/逻辑/动作</text>
+<rect x="900" y="185.0" width="200" height="90" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="1000.0" y="218" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">七大智能体应用</text>
+<text x="1000.0" y="240" text-anchor="middle" font-size="12" fill="#6b7280">椒育/椒种/椒水/椒保</text>
+<text x="1000.0" y="258" text-anchor="middle" font-size="12" fill="#6b7280">椒控/椒易/椒溯</text>
+<rect x="340" y="385.0" width="200" height="90" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="440.0" y="424.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">辣椒知识图谱</text>
+<text x="440.0" y="446.0" text-anchor="middle" font-size="12" fill="#6b7280">语义化 / 本体化</text>
+<rect x="630" y="385.0" width="200" height="90" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="730.0" y="424.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">Graph-RAG 可信生成</text>
+<text x="730.0" y="446.0" text-anchor="middle" font-size="12" fill="#6b7280">本体约束</text>
+<path d="M240,230 L470,230" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M670,230 L900,230" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M530,275.0 L440.0,385.0" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="6,5" marker-end="url(#mpurple)"/>
+<rect x="409.5" y="333" width="101" height="22" rx="4" fill="#ffffff" opacity="0.95"/>
+<text x="460" y="349" text-anchor="middle" font-size="13" fill="#374151">语义化/本体化</text>
+<path d="M610,275.0 L730.0,385.0" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="6,5" marker-end="url(#mpurple)"/>
+<rect x="682.0" y="333" width="36" height="22" rx="4" fill="#ffffff" opacity="0.95"/>
+<text x="700" y="349" text-anchor="middle" font-size="13" fill="#374151">约束</text>
+<rect x="30" y="482" width="280" height="46" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="40" y1="505" x2="66" y2="505" stroke="#2563eb" stroke-width="2" marker-end="url(#mblue)"/>
+<text x="72" y="509" font-size="12" fill="#374151">主数据流</text>
+<line x1="152" y1="505" x2="178" y2="505" stroke="#9333ea" stroke-width="2" marker-end="url(#mpurple)"/>
+<text x="184" y="509" font-size="12" fill="#374151">语义/约束(反馈)</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 640" width="1060" height="640">
+<style>text{font-family:'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+<marker id="ar-purple" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0, 9 3.5, 0 7" fill="#9333ea"/></marker>
+</defs>
+<rect width="1060" height="640" fill="#ffffff"/>
+<text x="40" y="46" font-size="20" font-weight="600" fill="#111827">数智本体物理落地分层</text>
+<rect x="260" y="120" width="460" height="84" rx="8" ry="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="284" y="154" font-size="16" font-weight="600" fill="#111827">原始直采层 ODS</text>
+<rect x="631" y="138" width="69" height="28" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.2"/>
+<text x="665.5" y="157" text-anchor="middle" font-size="14" font-weight="600" fill="#6b7280">接得进</text>
+<rect x="260" y="230" width="460" height="84" rx="8" ry="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="284" y="264" font-size="16" font-weight="600" fill="#111827">清洗对齐层</text>
+<rect x="631" y="248" width="69" height="28" rx="14" fill="#ffffff" stroke="#99f6e4" stroke-width="1.2"/>
+<text x="665.5" y="267" text-anchor="middle" font-size="14" font-weight="600" fill="#6b7280">对得齐</text>
+<rect x="260" y="340" width="460" height="84" rx="8" ry="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="284" y="374" font-size="16" font-weight="600" fill="#111827">本体实例化 / 聚合层</text>
+<rect x="631" y="358" width="69" height="28" rx="14" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+<text x="665.5" y="377" text-anchor="middle" font-size="14" font-weight="600" fill="#6b7280">挂得上</text>
+<text x="284" y="402" font-size="13" fill="#6b7280">字段绑定 · 对象 / 关系 / 规则</text>
+<rect x="260" y="460" width="460" height="84" rx="8" ry="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="284" y="494" font-size="16" font-weight="600" fill="#111827">应用层</text>
+<rect x="631" y="478" width="69" height="28" rx="14" fill="#ffffff" stroke="#e9d5ff" stroke-width="1.2"/>
+<text x="665.5" y="497" text-anchor="middle" font-size="14" font-weight="600" fill="#6b7280">用得了</text>
+<text x="284" y="522" font-size="13" fill="#6b7280">两层 Plan + 七大智能体</text>
+<line x1="490.0" y1="204" x2="490.0" y2="230" stroke="#2563eb" stroke-width="2" marker-end="url(#ar-blue)"/>
+<line x1="490.0" y1="314" x2="490.0" y2="340" stroke="#2563eb" stroke-width="2" marker-end="url(#ar-blue)"/>
+<line x1="490.0" y1="424" x2="490.0" y2="460" stroke="#2563eb" stroke-width="2" marker-end="url(#ar-blue)"/>
+<rect x="830" y="230" width="170" height="70" rx="8" ry="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="915.0" y="270.0" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">映射注册表</text>
+<path d="M 915.0 300 L 915.0 382.0 L 720 382.0" stroke="#9333ea" stroke-width="1.6" stroke-dasharray="6,4" fill="none" marker-end="url(#ar-purple)"/>
+<rect x="877.5" y="331.0" width="75" height="19" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="915.0" y="345.0" text-anchor="middle" font-size="13" fill="#9333ea">声明式映射</text>
+<rect x="40" y="575" width="480" height="44" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="56" y1="597" x2="86" y2="597" stroke="#2563eb" stroke-width="2" marker-end="url(#ar-blue)"/>
+<text x="94" y="601" font-size="12" fill="#6b7280">层级数据流（自上而下贯通）</text>
+<line x1="300" y1="597" x2="330" y2="597" stroke="#9333ea" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#ar-purple)"/>
+<text x="338" y="601" font-size="12" fill="#6b7280">声明式映射注册</text>
+</svg>

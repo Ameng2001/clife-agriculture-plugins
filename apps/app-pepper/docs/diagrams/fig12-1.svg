@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 720" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+<defs>
+<marker id="aBlue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#2563eb"/></marker>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.06"/></filter>
+</defs>
+<rect x="0" y="0" width="1180" height="720" fill="#ffffff"/>
+<text x="590" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">技术线 + 运营线 双轮商业模式全景</text>
+<rect x="410" y="70" width="360" height="64" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5" filter="url(#sh)"/>
+<text x="590" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">C-Life 辣椒大模型</text>
+<text x="590" y="122" text-anchor="middle" font-size="13" fill="#6b7280">+ 全域产销服务中台</text>
+<rect x="120" y="190" width="420" height="56" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="330" y="216" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">技术线</text>
+<text x="330" y="236" text-anchor="middle" font-size="12" fill="#6b7280">卖能力 / 数据 / 标准</text>
+<rect x="640" y="190" width="420" height="56" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="850" y="216" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">运营线</text>
+<text x="850" y="236" text-anchor="middle" font-size="12" fill="#6b7280">卖产品 / 交易 / 服务 / 流量</text>
+<path d="M500,134 L500,160 L330,160 L330,190" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aBlue)"/>
+<path d="M680,134 L680,160 L850,160 L850,190" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aBlue)"/>
+<rect x="300" y="300" width="220" height="62" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="410" y="327" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">方案即服务</text>
+<text x="410" y="347" text-anchor="middle" font-size="11" fill="#6b7280">一田一方 / 育种设计</text>
+<path d="M270,246 L270,331 L300,331" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<rect x="300" y="378" width="220" height="62" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="410" y="405" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">SaaS 订阅</text>
+<text x="410" y="425" text-anchor="middle" font-size="11" fill="#6b7280">合作社/加工/政府账号</text>
+<path d="M270,246 L270,409 L300,409" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<rect x="300" y="456" width="220" height="62" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="410" y="483" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">数据要素商业化</text>
+<text x="410" y="503" text-anchor="middle" font-size="11" fill="#6b7280">种植数据集 / 品质快检API</text>
+<path d="M270,246 L270,487 L300,487" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<rect x="300" y="534" width="220" height="62" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="410" y="561" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">品牌溯源增值</text>
+<text x="410" y="581" text-anchor="middle" font-size="11" fill="#6b7280">溯源凭证 / 品牌价值评估</text>
+<path d="M270,246 L270,565 L300,565" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<rect x="660" y="300" width="220" height="62" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="770" y="327" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">产品进销差价</text>
+<text x="770" y="347" text-anchor="middle" font-size="11" fill="#6b7280">自营良种 / 肥药 / 装备</text>
+<path d="M910,246 L910,331 L880,331" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<rect x="660" y="378" width="220" height="62" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="770" y="405" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">平台交易佣金</text>
+<text x="770" y="425" text-anchor="middle" font-size="11" fill="#6b7280">入驻供应商成交</text>
+<path d="M910,246 L910,409 L880,409" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<rect x="660" y="456" width="220" height="62" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="770" y="483" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">增值技术服务费</text>
+<text x="770" y="503" text-anchor="middle" font-size="11" fill="#6b7280">定制方案 / 检测评级</text>
+<path d="M910,246 L910,487 L880,487" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<rect x="660" y="534" width="220" height="62" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="770" y="561" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">广告与流量服务</text>
+<text x="770" y="581" text-anchor="middle" font-size="11" fill="#6b7280">店铺推广 / 置顶</text>
+<path d="M910,246 L910,565 L880,565" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<rect x="660" y="612" width="220" height="62" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="770" y="639" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">词元计费增值</text>
+<text x="770" y="659" text-anchor="middle" font-size="11" fill="#6b7280">模型调用 / API</text>
+<path d="M910,246 L910,643 L880,643" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+</svg>

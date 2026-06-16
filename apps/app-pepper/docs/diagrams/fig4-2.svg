@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="720" viewBox="0 0 1500 720" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+<rect width="1500" height="720" fill="#ffffff"/>
+<defs>
+<marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-end"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<text x="750.0" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">辣椒数智本体 · 三层结构</text>
+<rect x="40" y="70" width="1420" height="140" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" opacity="0.5"/>
+<text x="58" y="96" font-size="16" font-weight="bold" fill="#111827">对象层 · 实体 + 属性 + 关系</text>
+<rect x="64.0" y="120" width="140" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="134.0" y="151.0" text-anchor="middle" font-size="14" fill="#111827">辣椒品种</text>
+<rect x="218.0" y="120" width="140" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="288.0" y="151.0" text-anchor="middle" font-size="14" fill="#111827">种质</text>
+<rect x="372.0" y="120" width="140" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="442.0" y="151.0" text-anchor="middle" font-size="14" fill="#111827">地块</text>
+<rect x="526.0" y="120" width="140" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="596.0" y="151.0" text-anchor="middle" font-size="14" fill="#111827">茬口</text>
+<rect x="680.0" y="120" width="140" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="750.0" y="151.0" text-anchor="middle" font-size="14" fill="#111827">土壤类型</text>
+<rect x="834.0" y="120" width="140" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="904.0" y="151.0" text-anchor="middle" font-size="14" fill="#111827">病虫害</text>
+<rect x="988.0" y="120" width="140" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="1058.0" y="151.0" text-anchor="middle" font-size="14" fill="#111827">水肥方案</text>
+<rect x="1142.0" y="120" width="140" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="1212.0" y="151.0" text-anchor="middle" font-size="14" fill="#111827">加工品</text>
+<rect x="1296.0" y="120" width="140" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="1366.0" y="151.0" text-anchor="middle" font-size="14" fill="#111827">交易批次</text>
+<line x1="204.0" y1="146" x2="218.0" y2="146" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="358.0" y1="146" x2="372.0" y2="146" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="512.0" y1="146" x2="526.0" y2="146" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="666.0" y1="146" x2="680.0" y2="146" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="820.0" y1="146" x2="834.0" y2="146" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="974.0" y1="146" x2="988.0" y2="146" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="1128.0" y1="146" x2="1142.0" y2="146" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="1282.0" y1="146" x2="1296.0" y2="146" stroke="#d1d5db" stroke-width="1.5"/>
+<rect x="40" y="250" width="1420" height="140" rx="12" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5" opacity="0.5"/>
+<text x="58" y="276" font-size="16" font-weight="bold" fill="#111827">逻辑层 · 规则 / 分级 / 方法学</text>
+<rect x="222.0" y="300" width="200" height="52" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="322.0" y="331.0" text-anchor="middle" font-size="14" fill="#111827">品种-产区适配</text>
+<rect x="436.0" y="300" width="200" height="52" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="536.0" y="331.0" text-anchor="middle" font-size="14" fill="#111827">水肥配比公式</text>
+<rect x="650.0" y="300" width="200" height="52" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="750.0" y="331.0" text-anchor="middle" font-size="14" fill="#111827">病虫害分级</text>
+<rect x="864.0" y="300" width="200" height="52" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="964.0" y="331.0" text-anchor="middle" font-size="14" fill="#111827">安全间隔期</text>
+<rect x="1078.0" y="300" width="200" height="52" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="1178.0" y="331.0" text-anchor="middle" font-size="14" fill="#111827">品质分级/方法学</text>
+<line x1="422.0" y1="326" x2="436.0" y2="326" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="636.0" y1="326" x2="650.0" y2="326" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="850.0" y1="326" x2="864.0" y2="326" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="1064.0" y1="326" x2="1078.0" y2="326" stroke="#d1d5db" stroke-width="1.5"/>
+<rect x="40" y="430" width="1420" height="140" rx="12" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5" opacity="0.5"/>
+<text x="58" y="456" font-size="16" font-weight="bold" fill="#111827">动作层 · 工单 / 匹配 / 作业</text>
+<rect x="175.0" y="480" width="180" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="265.0" y="511.0" text-anchor="middle" font-size="14" fill="#111827">一田一方方案</text>
+<rect x="369.0" y="480" width="180" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="459.0" y="511.0" text-anchor="middle" font-size="14" fill="#111827">防控工单</text>
+<rect x="563.0" y="480" width="180" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="653.0" y="511.0" text-anchor="middle" font-size="14" fill="#111827">水肥作业</text>
+<rect x="757.0" y="480" width="180" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="847.0" y="511.0" text-anchor="middle" font-size="14" fill="#111827">溯源码</text>
+<rect x="951.0" y="480" width="180" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="1041.0" y="511.0" text-anchor="middle" font-size="14" fill="#111827">补贴申报</text>
+<rect x="1145.0" y="480" width="180" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="1235.0" y="511.0" text-anchor="middle" font-size="14" fill="#111827">产销匹配</text>
+<line x1="355.0" y1="506" x2="369.0" y2="506" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="549.0" y1="506" x2="563.0" y2="506" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="743.0" y1="506" x2="757.0" y2="506" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="937.0" y1="506" x2="951.0" y2="506" stroke="#d1d5db" stroke-width="1.5"/>
+<line x1="1131.0" y1="506" x2="1145.0" y2="506" stroke="#d1d5db" stroke-width="1.5"/>
+<path d="M750.0,210 L750.0,250" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M750.0,390 L750.0,430" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+</svg>

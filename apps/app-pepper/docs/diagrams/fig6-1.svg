@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 720" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+<defs>
+<marker id="aBlue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 Z" fill="#2563eb"/></marker>
+<marker id="aGreen" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 Z" fill="#16a34a"/></marker>
+<marker id="aRed" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 Z" fill="#dc2626"/></marker>
+</defs>
+<rect width="1040" height="720" fill="#ffffff"/>
+<text x="40" y="44" font-size="18" fill="#111827" font-weight="bold">RAG 三通道与本体约束融合</text>
+<rect x="360" y="70" width="320" height="66" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="520.0" y="100.5" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">用户问句 / 多模态输入</text>
+<text x="520.0" y="118.5" font-size="12" fill="#6b7280" text-anchor="middle">（文本+图像+近红外+地块）</text>
+<rect x="360" y="176" width="320" height="60" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="520.0" y="203.5" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">C-Life 辣椒本体大模型</text>
+<text x="520.0" y="221.5" font-size="12" fill="#6b7280" text-anchor="middle">两层 Plan 路由</text>
+<rect x="60" y="290" width="290" height="96" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="205.0" y="328.0" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">① 向量通道</text>
+<text x="205.0" y="346.0" font-size="12" fill="#6b7280" text-anchor="middle">Milvus 语义召回</text>
+<text x="205.0" y="361.0" font-size="12" fill="#6b7280" text-anchor="middle">案例/标准/专家文档段</text>
+<rect x="375" y="290" width="290" height="96" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="520.0" y="328.0" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">② Graph-RAG 通道</text>
+<text x="520.0" y="346.0" font-size="12" fill="#6b7280" text-anchor="middle">Search Around 算子</text>
+<text x="520.0" y="361.0" font-size="12" fill="#6b7280" text-anchor="middle">沿本体关系链多跳</text>
+<rect x="690" y="290" width="290" height="96" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="835.0" y="328.0" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">③ 结构化通道</text>
+<text x="835.0" y="346.0" font-size="12" fill="#6b7280" text-anchor="middle">ClickHouse/SQL</text>
+<text x="835.0" y="361.0" font-size="12" fill="#6b7280" text-anchor="middle">行情/检测/产量数值</text>
+<rect x="310" y="440" width="420" height="72" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+<text x="520.0" y="473.5" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">统一重排 + 本体约束过滤</text>
+<text x="520.0" y="491.5" font-size="12" fill="#6b7280" text-anchor="middle">（禁用清单 / 安全间隔期 / 茬口窗口）</text>
+<rect x="330" y="560" width="380" height="72" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="520.0" y="593.5" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">生成 + 证据链标注</text>
+<text x="520.0" y="611.5" font-size="12" fill="#6b7280" text-anchor="middle">每条结论带来源</text>
+<path d="M520,136 L520,174" stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#aBlue)"/>
+<path d="M400,236 C300,255 205,255 205,288" stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#aBlue)"/>
+<path d="M520,236 L520,288" stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#aBlue)"/>
+<path d="M640,236 C740,255 835,255 835,288" stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#aBlue)"/>
+<path d="M205,386 C205,418 400,420 440,438" stroke="#16a34a" stroke-width="1.5" fill="none" marker-end="url(#aGreen)"/>
+<path d="M520,386 L520,438" stroke="#16a34a" stroke-width="1.5" fill="none" marker-end="url(#aGreen)"/>
+<path d="M835,386 C835,418 640,420 600,438" stroke="#16a34a" stroke-width="1.5" fill="none" marker-end="url(#aGreen)"/>
+<path d="M520,512 L520,558" stroke="#dc2626" stroke-width="1.5" fill="none" marker-end="url(#aRed)"/>
+<rect x="40" y="640" width="250" height="62" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="52" y="658" font-size="12" fill="#6b7280" font-weight="bold">图例</text>
+<line x1="54" y1="674" x2="84" y2="674" stroke="#2563eb" stroke-width="1.5" marker-end="url(#aBlue)"/>
+<text x="92" y="678" font-size="11" fill="#6b7280">路由/请求</text>
+<line x1="190" y1="674" x2="220" y2="674" stroke="#16a34a" stroke-width="1.5" marker-end="url(#aGreen)"/>
+<text x="226" y="678" font-size="11" fill="#6b7280">数据召回</text>
+<line x1="54" y1="692" x2="84" y2="692" stroke="#dc2626" stroke-width="1.5" marker-end="url(#aRed)"/>
+<text x="92" y="696" font-size="11" fill="#6b7280">约束/控制</text>
+</svg>

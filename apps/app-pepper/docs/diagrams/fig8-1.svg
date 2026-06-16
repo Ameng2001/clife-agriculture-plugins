@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+<rect width="1280" height="720" fill="#ffffff"/>
+<defs>
+<marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-end"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<text x="640.0" y="44" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">椒农 · 病虫害绿色防控与补贴申领旅程</text>
+<rect x="40" y="72" width="260" height="54" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="170.0" y="96" text-anchor="middle" font-size="13" fill="#6b7280">阶段 1</text>
+<text x="170.0" y="116" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">发现异常</text>
+<path d="M304,99.0 L336,99.0" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#mblue)"/>
+<rect x="340" y="72" width="260" height="54" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="470.0" y="96" text-anchor="middle" font-size="13" fill="#6b7280">阶段 2</text>
+<text x="470.0" y="116" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">拍照诊断</text>
+<path d="M604,99.0 L636,99.0" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#mblue)"/>
+<rect x="640" y="72" width="260" height="54" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="770.0" y="96" text-anchor="middle" font-size="13" fill="#6b7280">阶段 3</text>
+<text x="770.0" y="116" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">获取方案</text>
+<path d="M904,99.0 L936,99.0" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#mblue)"/>
+<rect x="940" y="72" width="260" height="54" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="1070.0" y="96" text-anchor="middle" font-size="13" fill="#6b7280">阶段 4</text>
+<text x="1070.0" y="116" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">落地与申补</text>
+<text x="32" y="152" font-size="12" fill="#9ca3af">用户行动</text>
+<rect x="40" y="160" width="260" height="120" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="170.0" y="194" text-anchor="middle" font-size="14" fill="#111827">发现叶片病斑</text>
+<text x="170.0" y="218" text-anchor="middle" font-size="14" fill="#111827">担心绝收</text>
+<rect x="340" y="160" width="260" height="120" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="470.0" y="194" text-anchor="middle" font-size="14" fill="#111827">拍照上传</text>
+<text x="470.0" y="218" text-anchor="middle" font-size="14" fill="#111827">椒保识别炭疽病</text>
+<rect x="640" y="160" width="260" height="120" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="770.0" y="194" text-anchor="middle" font-size="14" fill="#111827">获绿色防控方案</text>
+<text x="770.0" y="218" text-anchor="middle" font-size="14" fill="#111827">+安全间隔期提示</text>
+<rect x="940" y="160" width="260" height="120" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="1070.0" y="194" text-anchor="middle" font-size="14" fill="#111827">按方案防控</text>
+<text x="1070.0" y="218" text-anchor="middle" font-size="14" fill="#111827">查询并申领防灾补贴</text>
+<text x="32" y="312" font-size="12" fill="#9ca3af">触点（智能体）</text>
+<rect x="136.0" y="338" width="68" height="30" rx="15" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.4"/>
+<text x="170.0" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">椒农</text>
+<rect x="397.0" y="338" width="68" height="30" rx="15" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.4"/>
+<text x="431.0" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">椒农</text>
+<rect x="475.0" y="338" width="68" height="30" rx="15" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.4"/>
+<text x="509.0" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">椒保</text>
+<rect x="697.0" y="338" width="68" height="30" rx="15" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.4"/>
+<text x="731.0" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">椒保</text>
+<rect x="775.0" y="338" width="68" height="30" rx="15" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.4"/>
+<text x="809.0" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">椒种</text>
+<rect x="997.0" y="338" width="68" height="30" rx="15" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.4"/>
+<text x="1031.0" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">椒种</text>
+<rect x="1075.0" y="338" width="68" height="30" rx="15" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.4"/>
+<text x="1109.0" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">椒溯</text>
+<text x="32" y="438" font-size="12" fill="#9ca3af">情绪曲线</text>
+<line x1="40" y1="450.0" x2="1240" y2="450.0" stroke="#f3f4f6" stroke-width="1"/>
+<text x="36" y="454.0" text-anchor="end" font-size="11" fill="#16a34a">满意</text>
+<line x1="40" y1="510.0" x2="1240" y2="510.0" stroke="#f3f4f6" stroke-width="1"/>
+<text x="36" y="514.0" text-anchor="end" font-size="11" fill="#0d9488">改善</text>
+<line x1="40" y1="570.0" x2="1240" y2="570.0" stroke="#f3f4f6" stroke-width="1"/>
+<text x="36" y="574.0" text-anchor="end" font-size="11" fill="#ea580c">平稳</text>
+<line x1="40" y1="630" x2="1240" y2="630" stroke="#f3f4f6" stroke-width="1"/>
+<text x="36" y="634" text-anchor="end" font-size="11" fill="#dc2626">焦虑</text>
+<path d="M170,630 L470,570 L770,510 L1070,450" fill="none" stroke="#9ca3af" stroke-width="2.5"/>
+<circle cx="170" cy="630" r="11" fill="#dc2626" stroke="#ffffff" stroke-width="2.5"/>
+<rect x="140.0" y="648" width="60" height="22" rx="11" fill="#fef2f2" stroke="#fecaca" stroke-width="1.2"/>
+<text x="170.0" y="663" text-anchor="middle" font-size="12" font-weight="bold" fill="#dc2626">焦虑</text>
+<circle cx="470" cy="570" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="2.5"/>
+<rect x="440.0" y="588.0" width="60" height="22" rx="11" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.2"/>
+<text x="470.0" y="603.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c">平稳</text>
+<circle cx="770" cy="510" r="11" fill="#0d9488" stroke="#ffffff" stroke-width="2.5"/>
+<rect x="740.0" y="528.0" width="60" height="22" rx="11" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
+<text x="770.0" y="543.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#0d9488">改善</text>
+<circle cx="1070" cy="450" r="11" fill="#16a34a" stroke="#ffffff" stroke-width="2.5"/>
+<rect x="1040.0" y="468" width="60" height="22" rx="11" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.2"/>
+<text x="1070.0" y="483" text-anchor="middle" font-size="12" font-weight="bold" fill="#16a34a">满意</text>
+<rect x="40" y="674" width="430" height="34" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<circle cx="56" cy="691" r="7" fill="#dc2626"/>
+<text x="70" y="695" font-size="12" fill="#374151">焦虑</text>
+<circle cx="161" cy="691" r="7" fill="#ea580c"/>
+<text x="175" y="695" font-size="12" fill="#374151">平稳</text>
+<circle cx="266" cy="691" r="7" fill="#0d9488"/>
+<text x="280" y="695" font-size="12" fill="#374151">改善</text>
+<circle cx="371" cy="691" r="7" fill="#16a34a"/>
+<text x="385" y="695" font-size="12" fill="#374151">满意</text>
+</svg>

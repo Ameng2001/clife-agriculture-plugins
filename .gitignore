@@ -1,2 +1,5 @@
 .DS_Store
 **/.DS_Store
+
+# 大体积参考素材（超 GitHub 100MB 限制，不入库）
+*.pptx

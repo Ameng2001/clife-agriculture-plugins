@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 540" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.06"/></filter>
+</defs>
+<rect x="0" y="0" width="1240" height="540" fill="#ffffff"/>
+<text x="620" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">C-Life 辣椒大模型三期建设路线</text>
+<line x1="300" y1="420" x2="1100" y2="420" stroke="#9ca3af" stroke-width="1.5"/>
+<line x1="300" y1="420" x2="300" y2="426" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="300" y="446" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">T0</text>
+<text x="300" y="464" text-anchor="middle" font-size="11" fill="#6b7280">2026-06</text>
+<line x1="567" y1="420" x2="567" y2="426" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="567" y="446" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">T+6</text>
+<text x="567" y="464" text-anchor="middle" font-size="11" fill="#6b7280">2026-12</text>
+<line x1="833" y1="420" x2="833" y2="426" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="833" y="446" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">T+12</text>
+<text x="833" y="464" text-anchor="middle" font-size="11" fill="#6b7280">2027-06</text>
+<line x1="1100" y1="420" x2="1100" y2="426" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="1100" y="446" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">T+18</text>
+<text x="1100" y="464" text-anchor="middle" font-size="11" fill="#6b7280">2027-12</text>
+<line x1="567" y1="80" x2="567" y2="420" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="833" y1="80" x2="833" y2="420" stroke="#f1f5f9" stroke-width="1"/>
+<line x1="1100" y1="80" x2="1100" y2="420" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30" y="113" font-size="13" font-weight="bold" fill="#374151">启动准备</text>
+<rect x="300" y="90" width="44" height="36" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5" filter="url(#sh)"/>
+<text x="322" y="112" text-anchor="middle" font-size="12" fill="#111827">立项·专班·数据授权·算力就位</text>
+<text x="30" y="171" font-size="13" font-weight="bold" fill="#374151">一期·发布冲刺</text>
+<rect x="300" y="148" width="267" height="36" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#sh)"/>
+<text x="433" y="170" text-anchor="middle" font-size="12" fill="#111827">底座特化 + 七大智能体MVP + 数据集v1</text>
+<text x="30" y="229" font-size="13" font-weight="bold" fill="#374151">二期·能力补全</text>
+<rect x="567" y="206" width="267" height="36" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="700" y="228" text-anchor="middle" font-size="12" fill="#111827">模型矩阵全量 + 数据集确权登记 + 平台完善</text>
+<text x="30" y="287" font-size="13" font-weight="bold" fill="#374151">三期·备案与产业输出</text>
+<rect x="833" y="264" width="267" height="36" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5" filter="url(#sh)"/>
+<text x="967" y="286" text-anchor="middle" font-size="12" fill="#111827">RLHF对齐 + 安全评估 + 备案 + 全国产销平台</text>
+<path d="M567,157 L576,166 L567,175 L558,166 Z" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="378" y="132" width="174" height="20" fill="#ffffff" opacity="0.95"/>
+<text x="559" y="147" text-anchor="end" font-size="12" font-weight="bold" fill="#dc2626">M1 1.0首发MVP发布</text>
+<path d="M833,215 L842,224 L833,233 L824,224 Z" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="645" y="190" width="174" height="20" fill="#ffffff" opacity="0.95"/>
+<text x="825" y="205" text-anchor="end" font-size="12" font-weight="bold" fill="#dc2626">M2 数据集验收+矩阵全量</text>
+<path d="M1100,273 L1109,282 L1100,291 L1091,282 Z" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="912" y="248" width="174" height="20" fill="#ffffff" opacity="0.95"/>
+<text x="1092" y="263" text-anchor="end" font-size="12" font-weight="bold" fill="#dc2626">M3 大模型备案+平台上线</text>
+<rect x="30" y="350" width="240" height="56" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="46" y="370" font-size="12" font-weight="bold" fill="#111827">图例</text>
+<rect x="46" y="382" width="20" height="14" rx="4" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="72" y="394" font-size="12" fill="#6b7280">阶段/任务条</text>
+<path d="M165,389 L174,380 L183,389 L174,398 Z" fill="#dc2626"/>
+<text x="190" y="394" font-size="12" fill="#6b7280">里程碑</text>
+</svg>

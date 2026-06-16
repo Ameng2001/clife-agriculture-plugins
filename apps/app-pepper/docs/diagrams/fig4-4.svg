@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 620" width="1180" height="620">
+<style>text{font-family:'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+<marker id="ar-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#16a34a"/></marker>
+<marker id="ar-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/></marker>
+</defs>
+<rect width="1180" height="620" fill="#ffffff"/>
+<text x="40" y="44" font-size="20" font-weight="600" fill="#111827">辣椒五源数据采集与本体实例化数据流</text>
+<rect x="40" y="90" width="230" height="430" rx="10" ry="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="54" y="114" font-size="14" font-weight="600" fill="#6b7280">五源</text>
+<rect x="54" y="130" width="202" height="56" rx="8" ry="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="155.0" y="163.0" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">天 · 气象遥感</text>
+<rect x="54" y="200" width="202" height="56" rx="8" ry="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="155.0" y="233.0" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">空 · 无人机</text>
+<rect x="54" y="270" width="202" height="56" rx="8" ry="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="155.0" y="303.0" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">地 · IoT/装备/快检</text>
+<rect x="54" y="340" width="202" height="56" rx="8" ry="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="155.0" y="373.0" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">人 · 上报/巡查</text>
+<rect x="54" y="410" width="202" height="56" rx="8" ry="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="155.0" y="443.0" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">业务 · 种质/档案/交易/政务</text>
+<rect x="320" y="260" width="150" height="80" rx="8" ry="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="395.0" y="305.0" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">边缘预处理</text>
+<rect x="530" y="260" width="150" height="80" rx="8" ry="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="605.0" y="305.0" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">流批一体接入</text>
+<rect x="740" y="260" width="160" height="80" rx="8" ry="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="820.0" y="305.0" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">六维数据质量闸</text>
+<rect x="960" y="150" width="190" height="96" rx="8" ry="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="1055.0" y="194.0" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">本体实例化</text>
+<text x="1055.0" y="213.0" text-anchor="middle" font-size="12" fill="#6b7280">知识图谱/宽表/向量库</text>
+<rect x="960" y="380" width="190" height="96" rx="8" ry="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+<text x="1055.0" y="424.0" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">隔离区</text>
+<text x="1055.0" y="443.0" text-anchor="middle" font-size="12" fill="#6b7280">降级响应 / 补采</text>
+<path d="M 270 158 C 300 158, 290 300, 320 300" stroke="#16a34a" stroke-width="1.6" fill="none" marker-end="url(#ar-green)"/>
+<path d="M 270 298 C 300 298, 290 300, 320 300" stroke="#16a34a" stroke-width="1.6" fill="none" marker-end="url(#ar-green)"/>
+<path d="M 270 438 C 300 438, 290 300, 320 300" stroke="#16a34a" stroke-width="1.6" fill="none" marker-end="url(#ar-green)"/>
+<rect x="268.8" y="229" width="52.400000000000006" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="295.0" y="242" text-anchor="middle" font-size="12" fill="#16a34a">原始观测数据</text>
+<line x1="470" y1="300" x2="530" y2="300" stroke="#16a34a" stroke-width="2" marker-end="url(#ar-green)"/>
+<rect x="477.5" y="275" width="45.0" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="500.0" y="288" text-anchor="middle" font-size="12" fill="#16a34a">清洗/对齐</text>
+<line x1="680" y1="300" x2="740" y2="300" stroke="#16a34a" stroke-width="2" marker-end="url(#ar-green)"/>
+<rect x="691.2" y="275" width="37.6" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="710.0" y="288" text-anchor="middle" font-size="12" fill="#16a34a">流批数据</text>
+<path d="M 900 280 C 940 280, 930 198, 960 198" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#ar-blue)"/>
+<rect x="897.7" y="219" width="74.60000000000001" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="935.0" y="232" text-anchor="middle" font-size="12" fill="#2563eb">达标 · 合规实例</text>
+<path d="M 900 320 C 940 320, 930 428, 960 428" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#ar-red)"/>
+<rect x="901.4" y="397" width="67.2" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="935.0" y="410" text-anchor="middle" font-size="12" fill="#dc2626">不达标 · 异常</text>
+<rect x="40" y="545" width="430" height="56" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="56" y1="565" x2="86" y2="565" stroke="#16a34a" stroke-width="2" marker-end="url(#ar-green)"/>
+<text x="94" y="569" font-size="12" fill="#6b7280">数据流（观测/清洗）</text>
+<line x1="201" y1="565" x2="231" y2="565" stroke="#2563eb" stroke-width="2" marker-end="url(#ar-blue)"/>
+<text x="239" y="569" font-size="12" fill="#6b7280">达标实例化（主路径）</text>
+<line x1="346" y1="565" x2="376" y2="565" stroke="#dc2626" stroke-width="2" marker-end="url(#ar-red)"/>
+<text x="384" y="569" font-size="12" fill="#6b7280">不达标处置</text>
+</svg>

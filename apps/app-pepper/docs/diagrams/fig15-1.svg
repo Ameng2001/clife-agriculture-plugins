@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+<rect x="0" y="0" width="1120" height="520" fill="#ffffff"/>
+<defs>
+<marker id="ar" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+</defs>
+<text x="560" y="40" text-anchor="middle" font-size="18" font-weight="600" fill="#111827">辣椒 数据域 → 数智本体三层 → 模型能力 → 智能体产品 映射</text>
+<rect x="60" y="70" width="250" height="38" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="185" y="94" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">客户数据域</text>
+<rect x="350" y="70" width="250" height="38" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="475" y="94" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">数智本体三层</text>
+<rect x="640" y="70" width="230" height="38" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="755" y="94" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">模型能力</text>
+<rect x="910" y="70" width="160" height="38" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="990" y="94" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">智能体产品</text>
+<rect x="60" y="130" width="250" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="185" y="160" text-anchor="middle" font-size="12.5" fill="#111827">种质/育种/品种</text>
+<text x="185" y="180" text-anchor="middle" font-size="12.5" fill="#111827"> (1,2,4)</text>
+<rect x="350" y="130" width="250" height="68" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="475" y="160" text-anchor="middle" font-size="12.5" fill="#111827">对象层(实体)+</text>
+<text x="475" y="180" text-anchor="middle" font-size="12.5" fill="#111827">路径模板(育种)</text>
+<rect x="640" y="130" width="230" height="68" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="755" y="169" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">GS/表型预测/选种</text>
+<rect x="910" y="130" width="160" height="68" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="990" y="169" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">椒育</text>
+<line x1="312" y1="164" x2="346" y2="164" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="602" y1="164" x2="636" y2="164" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="872" y1="164" x2="906" y2="164" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="60" y="206" width="250" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="185" y="236" text-anchor="middle" font-size="12.5" fill="#111827">种植案例/土壤/</text>
+<text x="185" y="256" text-anchor="middle" font-size="12.5" fill="#111827">标准 (3,6,9)</text>
+<rect x="350" y="206" width="250" height="68" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="475" y="236" text-anchor="middle" font-size="12.5" fill="#111827">路径模板+</text>
+<text x="475" y="256" text-anchor="middle" font-size="12.5" fill="#111827">现象级实例(诊断树)</text>
+<rect x="640" y="206" width="230" height="68" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="755" y="245" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">土壤诊断/一田一方</text>
+<rect x="910" y="206" width="160" height="68" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="990" y="245" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">椒种 / 椒水</text>
+<line x1="312" y1="240" x2="346" y2="240" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="602" y1="240" x2="636" y2="240" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="872" y1="240" x2="906" y2="240" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="60" y="282" width="250" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="185" y="321" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">品质/病虫 (5,8)</text>
+<rect x="350" y="282" width="250" height="68" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="475" y="312" text-anchor="middle" font-size="12.5" fill="#111827">对象层+</text>
+<text x="475" y="332" text-anchor="middle" font-size="12.5" fill="#111827">逻辑层(分级/防控规则)</text>
+<rect x="640" y="282" width="230" height="68" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="755" y="321" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">AI快检/病虫识别防控</text>
+<rect x="910" y="282" width="160" height="68" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="990" y="321" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">椒易 / 椒保</text>
+<line x1="312" y1="316" x2="346" y2="316" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="602" y1="316" x2="636" y2="316" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="872" y1="316" x2="906" y2="316" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="60" y="358" width="250" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="185" y="397" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">监测/遥感 (7)</text>
+<rect x="350" y="358" width="250" height="68" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="475" y="388" text-anchor="middle" font-size="12.5" fill="#111827">对象层+</text>
+<text x="475" y="408" text-anchor="middle" font-size="12.5" fill="#111827">逻辑层(反演/阈值)</text>
+<rect x="640" y="358" width="230" height="68" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="755" y="397" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">长势反演/灾害预警</text>
+<rect x="910" y="358" width="160" height="68" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="990" y="397" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">椒种 / 椒控</text>
+<line x1="312" y1="392" x2="346" y2="392" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="602" y1="392" x2="636" y2="392" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="872" y1="392" x2="906" y2="392" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="60" y="434" width="250" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="185" y="464" text-anchor="middle" font-size="12.5" fill="#111827">行情/装备/政务</text>
+<text x="185" y="484" text-anchor="middle" font-size="12.5" fill="#111827"> (10,11)</text>
+<rect x="350" y="434" width="250" height="68" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="475" y="464" text-anchor="middle" font-size="12.5" fill="#111827">逻辑层+</text>
+<text x="475" y="484" text-anchor="middle" font-size="12.5" fill="#111827">动作层(工单/匹配/溯源)</text>
+<rect x="640" y="434" width="230" height="68" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="755" y="473" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">行情预测/参数/溯源</text>
+<rect x="910" y="434" width="160" height="68" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="990" y="473" text-anchor="middle" font-size="13" font-weight="600" fill="#111827">椒易/椒控/椒溯</text>
+<line x1="312" y1="468" x2="346" y2="468" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="602" y1="468" x2="636" y2="468" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="872" y1="468" x2="906" y2="468" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+</svg>

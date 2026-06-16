@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760">
+<style>text{font-family:'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+<marker id="ar-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#16a34a"/></marker>
+</defs>
+<rect width="1280" height="760" fill="#ffffff"/>
+<text x="40" y="46" font-size="20" font-weight="600" fill="#111827">辣椒知识图谱知识抽取管道</text>
+<rect x="38" y="92" width="294" height="476" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="6,4"/>
+<rect x="48" y="82" width="56" height="22" fill="#ffffff"/>
+<text x="52" y="98" font-size="14" font-weight="600" fill="#6b7280">来源</text>
+<rect x="50" y="110" width="270" height="100" rx="8" ry="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="185.0" y="138" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">结构化</text>
+<text x="185.0" y="160" text-anchor="middle" font-size="12" fill="#6b7280">种质 / 案例 / 检测 / 交易 / 农资台账</text>
+<rect x="50" y="280" width="270" height="100" rx="8" ry="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="185.0" y="308" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">非结构化</text>
+<text x="185.0" y="330" text-anchor="middle" font-size="12" fill="#6b7280">500+标准 / 200+专利 / SOP / 案例 / 专家访谈</text>
+<rect x="50" y="450" width="270" height="100" rx="8" ry="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="185.0" y="478" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">多模态</text>
+<text x="185.0" y="500" text-anchor="middle" font-size="12" fill="#6b7280">病虫害图像 / 近红外光谱 / 遥感影像</text>
+<rect x="430" y="110" width="290" height="100" rx="8" ry="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="575.0" y="138" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">P1 结构化导入</text>
+<text x="575.0" y="160" text-anchor="middle" font-size="12" fill="#6b7280">按 Schema 实例化对象与关系</text>
+<rect x="430" y="280" width="290" height="100" rx="8" ry="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="575.0" y="308" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">P2 NER + 关系抽取</text>
+<text x="575.0" y="330" text-anchor="middle" font-size="12" fill="#6b7280">术语对齐『辣椒词源』标准</text>
+<rect x="430" y="450" width="290" height="100" rx="8" ry="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="575.0" y="478" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">P3 多模态标注</text>
+<text x="575.0" y="500" text-anchor="middle" font-size="12" fill="#6b7280">图像/光谱 → 品质/病虫害实体</text>
+<rect x="430" y="600" width="290" height="96" rx="8" ry="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="575.0" y="628" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">规则引擎</text>
+<text x="575.0" y="650" text-anchor="middle" font-size="12" fill="#6b7280">标准阈值 / 配比 / 安全间隔期</text>
+<text x="575.0" y="668" text-anchor="middle" font-size="12" fill="#6b7280">物化为可执行规则</text>
+<rect x="880" y="320" width="230" height="140" rx="8" ry="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="995.0" y="348" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">人审 HIL</text>
+<text x="995.0" y="370" text-anchor="middle" font-size="12" fill="#6b7280">冲突检测</text>
+<text x="995.0" y="388" text-anchor="middle" font-size="12" fill="#6b7280">置信打分</text>
+<text x="995.0" y="406" text-anchor="middle" font-size="12" fill="#6b7280">专家复核</text>
+<rect x="1090" y="350" width="180" height="130" rx="12" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="1180.0" y="394" text-anchor="middle" font-size="16" font-weight="600" fill="#111827">辣椒知识图谱</text>
+<text x="1180.0" y="424" text-anchor="middle" font-size="13" fill="#6b7280">每条三元组</text>
+<text x="1180.0" y="444" text-anchor="middle" font-size="13" fill="#6b7280">带来源标注</text>
+<line x1="320" y1="160.0" x2="430" y2="160.0" stroke="#16a34a" stroke-width="1.8" marker-end="url(#ar-green)"/>
+<line x1="320" y1="330.0" x2="430" y2="330.0" stroke="#16a34a" stroke-width="1.8" marker-end="url(#ar-green)"/>
+<line x1="320" y1="500.0" x2="430" y2="500.0" stroke="#16a34a" stroke-width="1.8" marker-end="url(#ar-green)"/>
+<path d="M 720 330.0 L 760 330.0 L 760 570 L 575.0 570 L 575.0 600" stroke="#2563eb" stroke-width="1.8" fill="none" marker-end="url(#ar-blue)"/>
+<rect x="785.2" y="412.0" width="37.6" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="804" y="425.0" text-anchor="middle" font-size="12" fill="#2563eb">物化规则</text>
+<path d="M 720 160.0 C 810 160.0, 790 390.0, 880 390.0" stroke="#2563eb" stroke-width="1.8" fill="none" marker-end="url(#ar-blue)"/>
+<path d="M 720 330.0 C 810 330.0, 790 390.0, 880 390.0" stroke="#2563eb" stroke-width="1.8" fill="none" marker-end="url(#ar-blue)"/>
+<path d="M 720 500.0 C 810 500.0, 790 390.0, 880 390.0" stroke="#2563eb" stroke-width="1.8" fill="none" marker-end="url(#ar-blue)"/>
+<rect x="783.8" y="291" width="52.400000000000006" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="810.0" y="304" text-anchor="middle" font-size="12" fill="#2563eb">抽取结果送审</text>
+<path d="M 720 648.0 C 810 648.0, 965.0 490, 985.0 460" stroke="#2563eb" stroke-width="1.8" fill="none" marker-end="url(#ar-blue)"/>
+<path d="M 1110 390.0 C 1135 390.0, 1065 415.0, 1090 415.0" stroke="#16a34a" stroke-width="2" fill="none" marker-end="url(#ar-green)"/>
+<rect x="1077.5" y="365.0" width="45.0" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+<text x="1100.0" y="378.0" text-anchor="middle" font-size="12" fill="#16a34a">入库三元组</text>
+<rect x="880" y="660" width="360" height="44" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="896" y1="682" x2="926" y2="682" stroke="#16a34a" stroke-width="1.8" marker-end="url(#ar-green)"/>
+<text x="934" y="686" font-size="12" fill="#6b7280">数据来源 / 入库</text>
+<line x1="1076" y1="682" x2="1106" y2="682" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ar-blue)"/>
+<text x="1114" y="686" font-size="12" fill="#6b7280">抽取与处理</text>
+</svg>

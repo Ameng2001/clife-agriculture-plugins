@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 895" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+  <defs>
+    <marker id="arrBlue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#2563eb"/></marker>
+    <marker id="arrPurple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#9333ea"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1180" height="895" fill="#ffffff"/>
+  <text x="590.0" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#111827">C-Life 辣椒大模型 · 六层总体技术架构</text>
+  <rect x="70" y="80" width="920" height="110" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="86" y="104" font-size="14" font-weight="700" fill="#111827">L6 应用层 · 七大平台</text>
+  <rect x="90" y="118" width="112" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="146" y="149.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">椒育</text>
+  <rect x="218" y="118" width="112" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="274" y="149.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">椒种</text>
+  <rect x="346" y="118" width="112" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="402" y="149.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">椒水</text>
+  <rect x="474" y="118" width="112" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="530" y="149.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">椒保</text>
+  <rect x="602" y="118" width="112" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="658" y="149.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">椒控</text>
+  <rect x="730" y="118" width="112" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="786" y="149.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">椒易</text>
+  <rect x="858" y="118" width="112" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="914" y="149.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">椒溯</text>
+  <rect x="70" y="208" width="920" height="110" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="86" y="232" font-size="14" font-weight="700" fill="#111827">L5 智能体层</text>
+  <rect x="90" y="246" width="283" height="52" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+  <text x="231" y="277.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">七大专家智能体</text>
+  <rect x="389" y="246" width="283" height="52" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+  <text x="530" y="277.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">两层 Plan 编排引擎</text>
+  <rect x="687" y="246" width="283" height="52" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+  <text x="829" y="277.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">HIL 信任网关</text>
+  <rect x="70" y="336" width="920" height="110" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="86" y="360" font-size="14" font-weight="700" fill="#111827">L4 模型算法层</text>
+  <rect x="90" y="374" width="283" height="52" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="231" y="405.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">C-Life 辣椒本体大模型</text>
+  <rect x="389" y="374" width="283" height="52" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="530" y="405.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">辣椒 ML 模型矩阵</text>
+  <rect x="687" y="374" width="283" height="52" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="829" y="405.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">RAG 三通道</text>
+  <rect x="70" y="464" width="920" height="110" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="86" y="488" font-size="14" font-weight="700" fill="#111827">L3 辣椒数智本体层</text>
+  <rect x="90" y="502" width="283" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="231" y="533.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">数智本体 对象/逻辑/动作三层</text>
+  <rect x="389" y="502" width="283" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="530" y="533.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">辣椒知识图谱</text>
+  <rect x="687" y="502" width="283" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="829" y="533.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">高质量本体数据集</text>
+  <rect x="70" y="592" width="920" height="110" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="86" y="616" font-size="14" font-weight="700" fill="#111827">L2 数据资源层</text>
+  <rect x="90" y="630" width="283" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="231" y="661.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">天空地人业务 五源采集</text>
+  <rect x="389" y="630" width="283" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="530" y="661.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">统一数据底座</text>
+  <rect x="687" y="630" width="283" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="829" y="661.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">本体数据映射</text>
+  <rect x="70" y="720" width="920" height="110" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="86" y="744" font-size="14" font-weight="700" fill="#111827">L1 基础设施层</text>
+  <rect x="90" y="758" width="283" height="52" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+  <text x="231" y="789.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">算力 训练+推理</text>
+  <rect x="389" y="758" width="283" height="52" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+  <text x="530" y="789.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">图库/向量库/时序库/对象存储</text>
+  <rect x="687" y="758" width="283" height="52" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+  <text x="829" y="789.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">边缘推理</text>
+  <path d="M 42,720 L 42,708" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <path d="M 42,592 L 42,580" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <path d="M 42,464 L 42,452" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <path d="M 42,336 L 42,324" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <path d="M 42,208 L 42,196" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <text x="34" y="464.0" text-anchor="middle" font-size="11" fill="#2563eb" transform="rotate(-90 34 464)">逐层使能 L1 → L6</text>
+  <rect x="1010" y="80" width="100" height="750" rx="10" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+  <text x="1060.0" y="455.0" text-anchor="middle" font-size="14" font-weight="700" fill="#6b21a8" transform="rotate(-90 1060.0 455)">信任 / HIL 网关 · 统一感知 + 知识基座 双贯穿</text>
+  <path d="M 1010,110 L 996,110" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <path d="M 1010,800 L 996,800" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <rect x="70" y="849" width="470" height="34" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="84" y1="866" x2="114" y2="866" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <text x="122" y="870" font-size="12" fill="#6b7280">逐层使能</text>
+  <line x1="230" y1="866" x2="260" y2="866" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <text x="268" y="870" font-size="12" fill="#6b7280">信任网关 / 基座双贯穿</text>
+</svg>

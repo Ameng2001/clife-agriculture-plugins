@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 700" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+  <defs>
+    <marker id="arrBlue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#2563eb"/></marker>
+    <marker id="arrPurple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 Z" fill="#9333ea"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1180" height="700" fill="#ffffff"/>
+  <text x="590.0" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#111827">四大主线 — 五大产业化方向 — 智能体支撑关系</text>
+  <text x="185.0" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">四大主线</text>
+  <text x="610.0" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">五大产业化方向</text>
+  <text x="1020.0" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">智能体支撑</text>
+  <rect x="60" y="148" width="250" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="185.0" y="172" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">智能选种</text>
+  <text x="185.0" y="189" text-anchor="middle" font-size="11" fill="#6b7280">M1</text>
+  <rect x="60" y="275" width="250" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="185.0" y="299" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">标准化种植</text>
+  <text x="185.0" y="316" text-anchor="middle" font-size="11" fill="#6b7280">M2</text>
+  <rect x="60" y="403" width="250" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="185.0" y="427" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">品质标准化</text>
+  <text x="185.0" y="444" text-anchor="middle" font-size="11" fill="#6b7280">M3</text>
+  <rect x="60" y="530" width="250" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="185.0" y="554" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">全产业链智能决策</text>
+  <text x="185.0" y="571" text-anchor="middle" font-size="11" fill="#6b7280">M4</text>
+  <rect x="470" y="135" width="280" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="610.0" y="159" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">种业芯片化</text>
+  <text x="610.0" y="176" text-anchor="middle" font-size="11" fill="#6b7280">D1</text>
+  <rect x="470" y="237" width="280" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="610.0" y="261" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">种植方案智能化</text>
+  <text x="610.0" y="278" text-anchor="middle" font-size="11" fill="#6b7280">D2</text>
+  <rect x="470" y="339" width="280" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="610.0" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">辣椒产品标准化</text>
+  <text x="610.0" y="380" text-anchor="middle" font-size="11" fill="#6b7280">D3</text>
+  <rect x="470" y="441" width="280" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="610.0" y="465" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">装备自动化</text>
+  <text x="610.0" y="482" text-anchor="middle" font-size="11" fill="#6b7280">D4</text>
+  <rect x="470" y="543" width="280" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="610.0" y="567" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">品牌溯源与电商新模式</text>
+  <text x="610.0" y="584" text-anchor="middle" font-size="11" fill="#6b7280">D5</text>
+  <rect x="920" y="120" width="200" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="1020.0" y="151" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">椒育</text>
+  <rect x="920" y="193" width="200" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="1020.0" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">椒种</text>
+  <rect x="920" y="266" width="200" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="1020.0" y="297" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">椒水</text>
+  <rect x="920" y="339" width="200" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="1020.0" y="370" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">椒保</text>
+  <rect x="920" y="412" width="200" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="1020.0" y="443" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">椒控</text>
+  <rect x="920" y="485" width="200" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="1020.0" y="516" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">椒易</text>
+  <rect x="920" y="558" width="200" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="1020.0" y="589" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">椒溯</text>
+  <path d="M 310,174 C 390.0,174 390.0,161 464,161" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <path d="M 310,301 C 390.0,301 390.0,263 464,263" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <path d="M 310,301 C 390.0,301 390.0,467 464,467" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <path d="M 310,429 C 390.0,429 390.0,365 464,365" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <path d="M 310,556 C 390.0,556 390.0,569 464,569" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <path d="M 750,161 C 835.0,161 835.0,146 914,146" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <rect x="819.0" y="145" width="32" height="16" rx="3" fill="#ffffff" opacity="0.95"/>
+  <text x="835.0" y="157" text-anchor="middle" font-size="11" fill="#9333ea">支撑</text>
+  <path d="M 750,263 C 835.0,263 835.0,219 914,219" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <rect x="819.0" y="232" width="32" height="16" rx="3" fill="#ffffff" opacity="0.95"/>
+  <text x="835.0" y="244" text-anchor="middle" font-size="11" fill="#9333ea">支撑</text>
+  <path d="M 750,263 C 835.0,263 835.0,292 914,292" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <rect x="819.0" y="269" width="32" height="16" rx="3" fill="#ffffff" opacity="0.95"/>
+  <text x="835.0" y="281" text-anchor="middle" font-size="11" fill="#9333ea">支撑</text>
+  <path d="M 750,263 C 835.0,263 835.0,365 914,365" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <rect x="819.0" y="305" width="32" height="16" rx="3" fill="#ffffff" opacity="0.95"/>
+  <text x="835.0" y="317" text-anchor="middle" font-size="11" fill="#9333ea">支撑</text>
+  <path d="M 750,467 C 835.0,467 835.0,438 914,438" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <rect x="819.0" y="443" width="32" height="16" rx="3" fill="#ffffff" opacity="0.95"/>
+  <text x="835.0" y="455" text-anchor="middle" font-size="11" fill="#9333ea">支撑</text>
+  <path d="M 750,365 C 835.0,365 835.0,511 914,511" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <rect x="819.0" y="429" width="32" height="16" rx="3" fill="#ffffff" opacity="0.95"/>
+  <text x="835.0" y="441" text-anchor="middle" font-size="11" fill="#9333ea">支撑</text>
+  <path d="M 750,569 C 835.0,569 835.0,584 914,584" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <rect x="819.0" y="567" width="32" height="16" rx="3" fill="#ffffff" opacity="0.95"/>
+  <text x="835.0" y="579" text-anchor="middle" font-size="11" fill="#9333ea">支撑</text>
+  <rect x="60" y="650" width="430" height="36" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="74" y1="668" x2="104" y2="668" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrBlue)"/>
+  <text x="112" y="672" font-size="12" fill="#6b7280">主线驱动方向</text>
+  <line x1="260" y1="668" x2="290" y2="668" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <text x="298" y="672" font-size="12" fill="#6b7280">方向支撑智能体</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="820" viewBox="0 0 1100 820" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei','SimHei',sans-serif">
+<rect width="1100" height="820" fill="#ffffff"/>
+<defs>
+<marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-end"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="mred" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-end"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="mgreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-end"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+</defs>
+<text x="550.0" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">两层 Plan 编排引擎</text>
+<rect x="450" y="65" width="200" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="550.0" y="96.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">用户意图</text>
+<rect x="40" y="145" width="1020" height="170" rx="10" fill="#fbfdff" stroke="#dbeafe" stroke-width="1.5" stroke-dasharray="6,5"/>
+<text x="60" y="170" font-size="14" font-weight="bold" fill="#2563eb">外层 · 任务规划层</text>
+<rect x="450" y="150" width="200" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="550.0" y="174.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">任务规划</text>
+<text x="550.0" y="194.0" text-anchor="middle" font-size="12" fill="#6b7280">拆解子任务</text>
+<rect x="60" y="235" width="210" height="62" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="165.0" y="264.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">子任务1</text>
+<text x="165.0" y="284.0" text-anchor="middle" font-size="12" fill="#6b7280">土壤诊断</text>
+<rect x="300" y="235" width="210" height="62" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="405.0" y="264.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">子任务2</text>
+<text x="405.0" y="284.0" text-anchor="middle" font-size="12" fill="#6b7280">品种适配</text>
+<rect x="560" y="235" width="210" height="62" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="665.0" y="264.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">子任务3</text>
+<text x="665.0" y="284.0" text-anchor="middle" font-size="12" fill="#6b7280">水肥/病虫方案</text>
+<rect x="810" y="235" width="210" height="62" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="915.0" y="264.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">子任务4</text>
+<text x="915.0" y="284.0" text-anchor="middle" font-size="12" fill="#6b7280">产量预测</text>
+<rect x="115" y="345" width="180" height="46" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="205.0" y="373.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">路由到 椒种</text>
+<rect x="595" y="345" width="200" height="46" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="695.0" y="373.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">路由到 椒保/椒水</text>
+<rect x="40" y="430" width="1020" height="300" rx="10" fill="#fcfbff" stroke="#e9d5ff" stroke-width="1.5" stroke-dasharray="6,5"/>
+<text x="60" y="455" font-size="14" font-weight="bold" fill="#9333ea">内层 · 步骤执行层（执行环）</text>
+<rect x="440" y="470" width="220" height="50" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="550.0" y="493.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">步骤执行</text>
+<text x="550.0" y="513.0" text-anchor="middle" font-size="12" fill="#6b7280">内层执行环</text>
+<rect x="60" y="560" width="170" height="56" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="145.0" y="586.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">检索三通道</text>
+<text x="145.0" y="606.0" text-anchor="middle" font-size="12" fill="#6b7280">RAG</text>
+<rect x="255" y="560" width="170" height="56" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="340.0" y="593.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">本体约束求解</text>
+<rect x="450" y="560" width="150" height="56" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+<text x="525.0" y="593.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">生成草案</text>
+<polygon points="720,543.0 800.0,588 720,633.0 640.0,588" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+<text x="720" y="585" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">自检</text>
+<text x="720" y="603" text-anchor="middle" font-size="11" fill="#6b7280">合规/置信度</text>
+<rect x="835" y="665" width="170" height="50" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+<text x="920.0" y="688.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">HIL 网关</text>
+<text x="920.0" y="708.0" text-anchor="middle" font-size="12" fill="#6b7280">人工介入</text>
+<rect x="835" y="560" width="170" height="56" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="920.0" y="586.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">汇总</text>
+<text x="920.0" y="606.0" text-anchor="middle" font-size="12" fill="#6b7280">MERGE</text>
+<rect x="440" y="760" width="220" height="50" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="550.0" y="790.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">结构化可信答复</text>
+<path d="M550,117 L550,150" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M490,202 L165,235" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M520,202 L405,235" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M580,202 L665,235" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M610,202 L915,235" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M165,297 L205,345" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M665,297 L695,345" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M205,391 L470,470" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M695,391 L580,470" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M450,520 L160,560" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M230,588 L255,588" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M425,588 L450,588" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M600,588 L640,588" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#mblue)"/>
+<path d="M770,615 L850,665" fill="none" stroke="#dc2626" stroke-width="1.5" marker-end="url(#mred)"/>
+<rect x="792.0" y="614" width="86" height="20" rx="4" fill="#ffffff" opacity="0.95"/>
+<text x="835" y="628" text-anchor="middle" font-size="12" fill="#dc2626">超阈/高风险</text>
+<path d="M800,588 L835,588" fill="none" stroke="#16a34a" stroke-width="1.5" marker-end="url(#mgreen)"/>
+<rect x="797.0" y="562" width="40" height="20" rx="4" fill="#ffffff" opacity="0.95"/>
+<text x="817" y="576" text-anchor="middle" font-size="12" fill="#16a34a">通过</text>
+<path d="M920,665 L920,616" fill="none" stroke="#dc2626" stroke-width="1.5" marker-end="url(#mred)"/>
+<path d="M835,588 L660,775" fill="none" stroke="#16a34a" stroke-width="1.5" marker-end="url(#mgreen)"/>
+<rect x="40" y="762" width="350" height="50" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="52" y1="780" x2="80" y2="780" stroke="#2563eb" stroke-width="2" marker-end="url(#mblue)"/>
+<text x="86" y="784" font-size="12" fill="#374151">主流程</text>
+<line x1="160" y1="780" x2="188" y2="780" stroke="#16a34a" stroke-width="2" marker-end="url(#mgreen)"/>
+<text x="194" y="784" font-size="12" fill="#374151">通过/汇总</text>
+<line x1="280" y1="780" x2="308" y2="780" stroke="#dc2626" stroke-width="2" marker-end="url(#mred)"/>
+<text x="314" y="784" font-size="12" fill="#374151">高风险/HIL</text>
+</svg>
