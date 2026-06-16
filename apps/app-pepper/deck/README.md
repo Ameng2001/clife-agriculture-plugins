@@ -7,10 +7,11 @@
 - 键盘：`← →` 翻页 · `S` 演讲者视图（当前页/下一页/逐字稿/计时器）· `T` 切主题 · `F` 全屏 · `O` 总览
 - 每页 `<aside class="notes">` 内含 150–300 字**逐字稿**，按 S 在演讲者窗口查看
 
-## 结构（15 页）
-封面 → 议程 → 痛点 → 定位 → 六层架构 → **核心范式(本体大模型)** → 三大基础模型 → 数据五源 → 知识图谱+算子 → 模型矩阵 → 信任体系(防幻觉) → 七大智能体 → 产销中台 → 建设路线 → 收尾。
+## 结构（16 页）
+封面 → 议程 → 痛点 → 定位 →〔技术骨架〕六层架构 → **核心范式(本体大模型)** → 三大基础模型 → 数据五源 → 知识图谱+算子 → 模型矩阵 →〔信任与落地〕信任体系(防幻觉) → 七大智能体 → 产销中台 → 收尾。
 
-## 技术
-- 基于 html-ppt-skill 的 `presenter-mode-reveal` 模板，主题 `trooly-green`（Trooly 浅绿，移植自既有 saihan-share deck）。
-- 图表复用 `../docs/diagrams/` 的浅色 fireworks 图（与建设方案一致）。
-- 自包含：`assets/` 已随 deck 拷贝，离线可用。
+## 设计
+- 参照 `kindergarten-bench-plugins/.../ppt/saihan-share` 的形式：**全部图示用原生 HTML/CSS 组件**（`.arch` 分层架构 / `.flow` 步骤 / `.agents` 卡片 / `.vs` 对照 / `.metrics` 指标 / `.rm` 三端中台 / `.callout`），**不嵌入位图**——投影更清晰、可随主题自适应。
+- 主题 `trooly-green`（Trooly 浅绿，inline `<style>` 覆盖，移植自 saihan-share 调色板）。
+- 基于 html-ppt-skill 的 `base.css` + `runtime.js`，自包含 `assets/`，离线可用。
+- 注：建设方案 `docs/` 仍保留浅色 fireworks 图（`.md/.docx` 使用），deck 本身不再引用。
