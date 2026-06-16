@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-themes="trooly-green,corporate-clean,academic-paper,minimal-white">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C-Life 辣椒大模型 · 技术方案介绍 | 刘亚猛</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" id="theme-link" href="assets/themes/trooly-green.css">
+<link rel="stylesheet" href="assets/animations/animations.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="tpl-presenter-mode-reveal">
+<div class="deck">
+
+  <!-- ============ 1. 封面 ============ -->
+  <section class="slide" data-title="封面">
+    <p class="kicker">辣椒精准种植行业大模型 · 技术方案介绍</p>
+    <h1 class="h1 anim-fade-up" data-anim="fade-up">C-Life <span style="background:var(--grad,linear-gradient(90deg,#dc2626,#ea580c));-webkit-background-clip:text;background-clip:text;color:transparent">辣椒大模型</span></h1>
+    <p class="lede mt-m">把 30 年辣椒种植经验，沉淀成一个"问得准、办得成"的产业大脑</p>
+    <div class="speaker">
+      <div class="av"></div>
+      <div><b>刘亚猛</b><span>C-Life 辣椒大模型建设方 · 6/25 辣椒产业大会发言（15 min）</span></div>
+    </div>
+    <div class="deck-footer">
+      <span class="mono">#辣椒大模型 #精准种植 #本体大模型</span>
+      <span class="slide-number" data-current="1" data-total="15"></span>
+    </div>
+    <aside class="notes">
+      <p>各位专家、各位前辈，下午好。我是刘亚猛，代表 C-Life 辣椒大模型的建设方，向大家汇报这个项目的<strong>技术方案</strong>。</p>
+      <p>在座很多都是辣椒精准种植领域的专家，比我更懂辣椒。所以我今天不讲辣椒怎么种，我讲的是——<em>我们怎么把大家脑子里、手底下的这些经验，变成一个机器能理解、能复用、还能讲清楚来龙去脉的产业大模型</em>。</p>
+      <p>这一页就一句话：我们想做的，是把行业 30 年的种植经验、标准、案例，沉淀成一个"问得准、办得成"的辣椒产业大脑。接下来 15 分钟，我重点讲清楚它的技术骨架。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 2. 议程 ============ -->
+  <section class="slide" data-title="议程">
+    <p class="kicker">agenda</p>
+    <h2 class="h2">今天讲清楚四件事</h2>
+    <div class="stack mt-l">
+      <div class="agenda-row"><span class="num">01</span><span class="t">为什么辣椒产业需要一个"垂类大模型"</span><span class="d">~2min</span></div>
+      <div class="agenda-row"><span class="num">02</span><span class="t">技术骨架：六层架构 + 数智本体大模型（核心）</span><span class="d">~6min</span></div>
+      <div class="agenda-row"><span class="num">03</span><span class="t">怎么让它"敢被专家信"：知识图谱 + 信任体系</span><span class="d">~4min</span></div>
+      <div class="agenda-row"><span class="num">04</span><span class="t">落地形态：七大智能体 + 产销中台 + 建设路线</span><span class="d">~3min</span></div>
+    </div>
+    <div class="deck-footer"><span class="mono">C-Life 辣椒大模型</span><span class="slide-number" data-current="2" data-total="15"></span></div>
+    <aside class="notes">
+      <p>今天我分四块讲，全程偏技术。</p>
+      <p>第一块，简单说说<strong>为什么</strong>——辣椒产业为什么需要一个专门的大模型，而不是直接用通用大模型问一问就行。这块我讲快一点。</p>
+      <p>第二块是<em>核心</em>，也是我花时间最多的——我们的技术骨架。重点是一个叫"<strong>数智本体大模型</strong>"的范式，它是我们区别于市面上"套壳"方案的关键。</p>
+      <p>第三块，讲我们怎么解决专家最关心的问题：模型说的话，<strong>凭什么信</strong>？这就是知识图谱加信任体系。</p>
+      <p>第四块，讲它最终长成什么样——七个智能体、一个产销中台，以及我们的三期建设节奏。</p>
+      <p>好，进入第一块。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 3. 痛点 ============ -->
+  <section class="slide" data-title="痛点">
+    <p class="kicker">// 01 · 为什么</p>
+    <h2 class="h2">辣椒产业的<span class="accent">"非标"困境</span></h2>
+    <div class="grid g3 mt-l">
+      <div class="card card-accent">
+        <h4>🌶️ 选种靠经验</h4>
+        <p class="dim">同一块地该种线椒、螺丝椒还是朝天椒？靠老把式拍脑袋，新品种育成要 6–8 年。</p>
+      </div>
+      <div class="card card-accent">
+        <h4>🚜 种植靠老师傅</h4>
+        <p class="dim">水肥、打顶、病虫害防控，全在老师傅脑子里。人一走，经验就断档，新人重复交学费。</p>
+      </div>
+      <div class="card card-accent">
+        <h4>⚖️ 定价靠眼看手摸</h4>
+        <p class="dim">辣度、水分、农残全凭手感，"非标"卖不出好价，产销两端信息也对不齐。</p>
+      </div>
+    </div>
+    <p class="lede mt-m">问题不在数据多不多，而在<strong>经验没有被结构化、没法被机器复用</strong>。</p>
+    <div class="deck-footer"><span class="mono">C-Life 辣椒大模型</span><span class="slide-number" data-current="3" data-total="15"></span></div>
+    <aside class="notes">
+      <p>大家都是行内人，这三个痛点我点一下就够了。</p>
+      <p><strong>选种靠经验</strong>——同一块地到底种什么品种收益最高，很多时候是老把式拍脑袋。育一个新品种要六到八年，太慢。</p>
+      <p><strong>种植靠老师傅</strong>——水肥怎么给、什么时候打顶、病虫害怎么防，这些值钱的东西全在老师傅脑子里。老师傅一退休，经验就断了，新人只能重新交学费。</p>
+      <p><strong>定价靠眼看手摸</strong>——辣度、水分、农残，收购的时候基本靠手感，好货卖不出好价钱。</p>
+      <p>但我想强调的是最后这句话：<em>问题真不在我们数据少</em>。这个行业积累了大量案例和标准。真正的问题是——<strong>这些经验没有被结构化，机器看不懂，没法复用</strong>。这正是大模型该解决的事。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 4. 定位 ============ -->
+  <section class="slide" data-title="定位">
+    <p class="kicker">// 01 · 定位</p>
+    <h2 class="h2">国内首个<span class="accent">辣椒精准种植垂类大模型</span></h2>
+    <div class="two-col">
+      <div>
+        <p class="dim" style="margin-bottom:10px">四大主线，覆盖全产业链：</p>
+        <span class="pill">智能选种</span><span class="pill">标准化种植</span><span class="pill">品质标准化</span><span class="pill">全产业链智能决策</span>
+        <p class="dim mt-m" style="margin-bottom:10px">一句话目标：</p>
+        <p class="lede">让七类用户都能<strong>一问得方案、一问选品种、一问做决策</strong>。</p>
+      </div>
+      <div>
+        <div class="card card-accent">
+          <h4>核心诉求 = 信任体系</h4>
+          <p class="dim"><strong>来源可查 · 过程可溯 · 结果可验</strong>，再加专家背书与承诺交付。<br>这不是技术炫技，是让专家"敢用、敢信、敢买单"的底线。</p>
+        </div>
+      </div>
+    </div>
+    <div class="deck-footer"><span class="mono">C-Life 辣椒大模型</span><span class="slide-number" data-current="4" data-total="15"></span></div>
+    <aside class="notes">
+      <p>所以我们的定位很明确：做<strong>国内首个辣椒精准种植的垂类大模型</strong>。</p>
+      <p>它围绕四条主线——智能选种、标准化种植、品质标准化、全产业链智能决策，从地里一直管到交易。面对的是七类用户：椒农、合作社、加工企业、农资商、监管部门、育种科研、还有收购和交易平台。目标就一句：<em>让他们一问就能得到方案、选对品种、做出决策</em>。</p>
+      <p>这里我要特别强调右边这块——我们认为这个项目成败的关键<strong>不是模型参数多大，而是信任体系</strong>。来源可查、过程可溯、结果可验，再加上专家背书和承诺交付。</p>
+      <p>为什么？因为在座各位是专家，你们不会因为模型"说得溜"就信它。你们要的是<strong>它凭什么这么说、依据在哪、能不能验证</strong>。这条线我后面会反复回到。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 5. 六层架构 ============ -->
+  <section class="slide" data-title="六层架构">
+    <p class="kicker">// 02 · 技术骨架</p>
+    <h2 class="h2">六层总体技术架构</h2>
+    <div class="fig tall"><img src="../docs/diagrams/fig3-1.png" alt="六层总体技术架构"></div>
+    <div class="deck-footer"><span class="mono">数据 → 本体 → 模型 → 智能体 → 应用，信任贯穿</span><span class="slide-number" data-current="5" data-total="15"></span></div>
+    <aside class="notes">
+      <p>进入核心部分。这是我们的整体技术架构，从下往上六层。</p>
+      <p>最底下 <strong>L1 基础设施</strong>是算力和各种库；<strong>L2 数据资源</strong>把天、空、地、人、业务五个来源的数据接进来。</p>
+      <p>关键是 <strong>L3 辣椒数智本体层</strong>——这是整个架构的灵魂，我下一页专门讲。它上面 <strong>L4 是模型算法</strong>，包括我们的本体大模型加一批专用机器学习模型；<strong>L5 是智能体层</strong>，七个专家智能体加上编排和人工复核网关；<strong>L6 是应用</strong>，就是大家最终用到的七个平台。</p>
+      <p>请大家注意右边这根竖条——<em>信任与 HIL 网关是"双贯穿"的</em>，从上到下每一层都受它约束。这就是我刚说的，信任不是最后贴上去的功能，而是从架构第一天就焊死在里面的。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 6. 核心范式 ============ -->
+  <section class="slide" data-title="核心范式">
+    <p class="kicker">// 02 · 核心范式（最关键）</p>
+    <h2 class="h2">为什么不是"通用大模型 + 检索"？</h2>
+    <div class="two-col">
+      <div class="card">
+        <h4>❌ 通用模型 + RAG（套壳）</h4>
+        <p class="dim">把文档塞进检索库，让通用模型"现查现答"。<br>问题：模型<strong>不懂辣椒的业务逻辑</strong>，多跳推理（病害→防控→农资→安全间隔期）容易断链、易幻觉、不合规。</p>
+      </div>
+      <div class="card card-accent">
+        <h4>✅ 数智本体大模型（我们的路线）</h4>
+        <p class="dim">把辣椒的<strong>对象、规则、动作、因果</strong>建成"业务知识骨架"，并把程序性知识<em>训练进模型权重</em>。<br>模型具备"业务语义层 Plan + 通用执行层 Plan"两层能力，能稳定跑完长链条推理。</p>
+      </div>
+    </div>
+    <p class="lede mt-m tc">一句话：<strong>不是让模型"背辣椒资料"，而是让它"会按辣椒的逻辑思考"。</strong></p>
+    <div class="deck-footer"><span class="mono">C-Life 辣椒大模型</span><span class="slide-number" data-current="6" data-total="15"></span></div>
+    <aside class="notes">
+      <p>这一页可能是今天最重要的一页，请大家多给我一分钟。</p>
+      <p>现在市面上很多"行业大模型"，其实是<strong>左边这种做法</strong>——把行业文档塞进一个检索库，用户提问的时候现查几段、丢给通用模型去答。这叫"通用模型加 RAG"，说白了是套壳。它的硬伤是：<em>模型根本不懂辣椒的业务逻辑</em>。你问一个需要绕几道弯的问题，比如"这个病该用什么药、安全间隔期多久、采收前还能不能打"，它很容易答着答着就断链、就编、就给出不合规的建议。</p>
+      <p>我们走的是<strong>右边这条路——数智本体大模型</strong>。我们把辣椒的对象、规则、动作、因果关系，先建成一套"业务知识骨架"，再把这些<em>程序性知识训练进模型权重里</em>。这样模型有两层规划能力：一层知道"在辣椒这件事上该怎么想"，一层知道"该调哪个工具去执行"。</p>
+      <p>用一句话区别：<strong>我们不是让模型去背辣椒资料，而是让它学会按辣椒的逻辑思考</strong>。这是我们技术上最大的不同。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 7. 三大基础模型 ============ -->
+  <section class="slide" data-title="三大基础模型">
+    <p class="kicker">// 02 · 技术骨架</p>
+    <h2 class="h2">辣椒三大基础模型</h2>
+    <div class="fig"><img src="../docs/diagrams/fig3-2.png" alt="辣椒三大基础模型"></div>
+    <p class="lede mt-m tc">育种 · 种植 · 产品产业，三大模型层层递进，支撑上层七个智能体。</p>
+    <div class="deck-footer"><span class="mono">C-Life 辣椒大模型</span><span class="slide-number" data-current="7" data-total="15"></span></div>
+    <aside class="notes">
+      <p>在本体之上，我们把能力归成三大基础模型。</p>
+      <p>第一个是<strong>辣椒种芯片化大模型</strong>，管育种——全基因组选择、表型预测、基因芯片解读，目标是把育种周期从六到八年压到两到四年。</p>
+      <p>第二个是<strong>辣椒标准化种植大模型</strong>，管地里——土壤诊断、品种适配、水肥精准、病虫绿色防控，核心产出是"一田一方"。</p>
+      <p>第三个是<strong>辣椒产品与产业大模型</strong>，管产品和交易——品质快检、产销匹配、溯源品牌、智能排产。</p>
+      <p>这三个模型是<em>层层递进</em>的：选好种、种得标准、卖得上价。它们再往上，才支撑起大家最终用到的七个智能体。这一页大家有个整体印象就行，我们继续。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 8. 数据资源 ============ -->
+  <section class="slide" data-title="数据资源">
+    <p class="kicker">// 02 · 数据底座</p>
+    <h2 class="h2">五源数据 → 高质量本体数据集</h2>
+    <div class="fig"><img src="../docs/diagrams/fig4-4.png" alt="五源数据采集与本体实例化数据流"></div>
+    <div class="deck-footer"><span class="mono">天 · 空 · 地 · 人 · 业务 → 清洗-标注-确权-质检-登记</span><span class="slide-number" data-current="8" data-total="15"></span></div>
+    <aside class="notes">
+      <p>再好的模型也得有数据喂。我们的数据来自五个源：<strong>天</strong>是气象灾害，<strong>空</strong>是卫星和无人机遥感，<strong>地</strong>是土壤墒情和物联网传感，<strong>人</strong>是专家经验、标准、专利，<strong>业务</strong>是种质、种植档案、品质检测、交易行情这些。</p>
+      <p>但请注意，原始数据接进来不等于能用。中间这条线很关键——所有数据要经过<em>边缘预处理、流批接入、再到六维质量闸</em>。达标的才走"本体实例化"，挂到我们的知识骨架上；不达标的进隔离区，绝不污染模型。</p>
+      <p>这里有个责任边界我想说清楚：通用能力和行业骨架，是我们建设方把重活干完；<strong>真正决定模型在你们场景准不准的，是各家私有的种质、案例、化验数据</strong>。这部分体量最小但价值最高，是从"辣椒通用"走到"你这个产区专用"的关键输入。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 9. 知识图谱 + 算子 ============ -->
+  <section class="slide" data-title="知识图谱">
+    <p class="kicker">// 03 · 敢被信</p>
+    <h2 class="h2">知识图谱 + Search Around 关系算子</h2>
+    <div class="fig"><img src="../docs/diagrams/fig5-1.png" alt="Search Around 关系算子链路"></div>
+    <p class="lede mt-m tc"><span class="mono">地块 → 病虫害 → 防控方案 → 农资</span>，沿关系链逐跳推理，每跳都受本体约束。</p>
+    <div class="deck-footer"><span class="mono">C-Life 辣椒大模型</span><span class="slide-number" data-current="9" data-total="15"></span></div>
+    <aside class="notes">
+      <p>怎么让模型的推理"有据可依"？靠知识图谱，加一个我们叫"Search Around 关系算子"的东西。</p>
+      <p>大家看这条链路：从一块地，到它得的病虫害，到对应的防控方案，再到要用的农资——<strong>模型是沿着关系一跳一跳走过去的，不是凭感觉编的</strong>。而且关键在于，<em>每一跳都挂着本体约束</em>：这个药在不在禁用清单、安全间隔期够不够、是不是在当前茬口窗口内。</p>
+      <p>还有一点对工程很重要：模型<strong>不直接写数据库查询语句</strong>，而是生成一种受约束的本体查询，运行时再翻译执行。好处是安全、防注入，而且每类算子的调用都能计量——这又顺带成了后面按量计费的依据。</p>
+      <p>对在座专家来说，这意味着模型给的每个结论，我们都能回放它"走了哪条路、用了哪条规则"。这就是"过程可溯"的技术落点。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 10. 模型矩阵 ============ -->
+  <section class="slide" data-title="模型矩阵">
+    <p class="kicker">// 03 · 模型能力</p>
+    <h2 class="h2">机理 + 数据双驱动的<span class="accent">专用模型矩阵</span></h2>
+    <div class="grid g3 mt-l">
+      <div class="card card-accent"><div class="metric">2–4<small>育种周期(年)，GS全基因组选择+表型预测</small></div></div>
+      <div class="card card-accent"><div class="metric">12 项<small>AI 快检：辣度/水分/农残/Vc/果形，1 秒出</small></div></div>
+      <div class="card card-accent"><div class="metric">90%<small>病虫害识别 + 灾害预警准确率</small></div></div>
+      <div class="card card-accent"><div class="metric">−20%<small>水肥精准反演，种植成本下降</small></div></div>
+      <div class="card card-accent"><div class="metric">×10<small>产销匹配 + 行情预测，交易效率提升</small></div></div>
+      <div class="card card-accent"><div class="metric">多模态<small>文本+图像+近红外光谱+遥感+基因型</small></div></div>
+    </div>
+    <div class="deck-footer"><span class="mono">机理模型保可解释 · ML 模型保泛化精度</span><span class="slide-number" data-current="10" data-total="15"></span></div>
+    <aside class="notes">
+      <p>本体之上，是一批<strong>辣椒专用的机器学习模型</strong>，我挑几个有代表性的数字讲。</p>
+      <p>育种上，用全基因组选择加表型预测，把周期从六到八年压到<strong>两到四年</strong>。品质上，手机拍照或近红外一扫，<strong>一秒输出十二项指标</strong>——辣度、水分、农残、维C、果形，等级自动划分。病虫害识别和灾害预警，准确率做到<strong>九成</strong>。水肥精准反演让种植成本降两成。产销匹配加行情预测，让交易效率提升十倍。</p>
+      <p>这里有个技术原则我想强调：我们是<em>机理加数据双驱动</em>。比如水肥用的是彭曼公式这类农业机理模型打底，保证结果可解释、不会乱来；机器学习模型负责本地化和提精度。<strong>不是纯黑箱</strong>——这对农业这种讲科学依据的领域特别重要。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 11. 信任体系 ============ -->
+  <section class="slide" data-title="信任体系">
+    <p class="kicker">// 03 · 敢被信（核心诉求）</p>
+    <h2 class="h2">Graph-RAG 防幻觉 + 专家复核网关</h2>
+    <div class="fig"><img src="../docs/diagrams/fig7-2.png" alt="Graph-RAG 本体约束求解防幻觉机制"></div>
+    <div class="deck-footer"><span class="mono">来源可查 · 过程可溯 · 结果可验</span><span class="slide-number" data-current="11" data-total="15"></span></div>
+    <aside class="notes">
+      <p>回到专家最关心的问题——<strong>它凭什么敢让你信</strong>。我们做了两道保险。</p>
+      <p>第一道，<strong>用本体约束把模型的嘴管住</strong>。模型生成答案的时候，必须在知识图谱划定的范围内推理，越界就拒绝。涉及农药、安全间隔期、品质分级这些<em>合规红线</em>，模型不能自由发挥。这从机制上把"幻觉"挡在门外。</p>
+      <p>第二道，<strong>人工复核网关</strong>，也就是 HIL。凡是高风险的结论——比如用药方案、修复配比——必须经过专家确认才放行。模型负责把活干到九十分，最后那道关交给人。</p>
+      <p>这两道合起来，就兑现了我反复说的三句话：<strong>来源可查</strong>，每个结论附依据；<strong>过程可溯</strong>，推理路径能回放；<strong>结果可验</strong>，实际数据回流校验。我相信这才是各位专家真正愿意用它的前提。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 12. 七大智能体 ============ -->
+  <section class="slide" data-title="七大智能体">
+    <p class="kicker">// 04 · 落地形态</p>
+    <h2 class="h2">七大智能体矩阵</h2>
+    <div class="fig"><img src="../docs/diagrams/fig7-4.png" alt="辣椒七大智能体协同编排"></div>
+    <p class="lede mt-m tc"><strong>椒育 · 椒种 · 椒水 · 椒保 · 椒控 · 椒易 · 椒溯</strong>　——可独立服务，也可协同联动。</p>
+    <div class="deck-footer"><span class="mono">C-Life 辣椒大模型</span><span class="slide-number" data-current="12" data-total="15"></span></div>
+    <aside class="notes">
+      <p>所有技术，最终落成大家能用的七个智能体。我快速过一遍名字：<strong>椒育</strong>管育种，<strong>椒种</strong>管种植和一田一方，<strong>椒水</strong>管水肥，<strong>椒保</strong>管病虫诊断，<strong>椒控</strong>管智能装备，<strong>椒易</strong>管交易验质，<strong>椒溯</strong>管溯源和品牌。</p>
+      <p>关键不在于有七个，而在于它们<strong>能协同</strong>。举个例子：椒保识别出病害，可以直接把信息回填给椒种调整种植方案；椒种产出的好辣椒，又能接到椒易去验质交易、接到椒溯去上链溯源。<em>它们背后共享同一套知识本体</em>，所以能真正打通，而不是七个互不相通的小工具。</p>
+      <p>这就是我们说的"一个产业大脑、七个手脚"。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 13. 产销中台 ============ -->
+  <section class="slide" data-title="产销中台">
+    <p class="kicker">// 04 · 技术 + 商业双轮</p>
+    <h2 class="h2">全域产销服务中台</h2>
+    <div class="fig"><img src="../docs/diagrams/fig9-1.png" alt="全域产销服务中台三端总体架构"></div>
+    <p class="lede mt-m tc">大模型即<strong>撮合引擎</strong>：让"问得准"自然延伸到"买得到、办得成"。</p>
+    <div class="deck-footer"><span class="mono">需求端 · 供给端 · 服务端 三端联动</span><span class="slide-number" data-current="13" data-total="15"></span></div>
+    <aside class="notes">
+      <p>光能问还不够，我们还想让它能"成交"。这就是全域产销服务中台。</p>
+      <p>它连三端：左边是<strong>需求端</strong>——椒农、合作社、加工企业、收购商发需求；右边是<strong>供给端</strong>——自营的良种农资装备，加上行业伙伴入驻的产品；中间是<em>大模型当撮合引擎</em>，把需求解析成场景，出方案、推产品、配供应商，再一路跟到履约、物流、售后。</p>
+      <p>对技术来说，这一层的价值是<strong>形成数据闭环</strong>——成交和履约的数据反过来指导育种和排产，实现"以销定产"。对商业来说，它让这个项目从纯花钱的技术工程，变成能自己造血的产业平台。技术加商业，双轮驱动。</p>
+      <p>这块今天点到为止，因为待会儿籍博士会现场给大家演示实际效果。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 14. 建设路线 ============ -->
+  <section class="slide" data-title="建设路线">
+    <p class="kicker">// 04 · 怎么落地</p>
+    <h2 class="h2">三期建设路线</h2>
+    <div class="fig"><img src="../docs/diagrams/fig11-1.png" alt="三期建设路线甘特图"></div>
+    <p class="lede mt-m tc">不从零开始：复用 C-Life 农业基座 + 行业存量资产（10万案例 / 500标准 / 200专利 / 300专家）冷启动。</p>
+    <div class="deck-footer"><span class="mono">T0 启动 → T+6 首发 → T+12 数据集验收 → T+18 备案</span><span class="slide-number" data-current="14" data-total="15"></span></div>
+    <aside class="notes">
+      <p>讲讲怎么落地，分三期。</p>
+      <p>评审启动后<strong>六个月</strong>，我们出 1.0 首发版——优先把最高频的几个场景做出来：椒种的一田一方、椒保的病虫诊断、椒易的 AI 验质。<strong>十二个月</strong>完成高质量数据集验收、模型矩阵全量训练。<strong>十八个月</strong>完成大模型备案，并把产销平台铺向全国。</p>
+      <p>我特别想让各位安心的一点是——<em>我们不是从零开始</em>。底层复用 C-Life 已经验证过的农业大模型基座，上层直接吃行业的存量资产：十万份种植案例、五百多项标准、两百多项专利、三百多位专家经验。所以这个时间表<strong>紧但务实</strong>，不是画饼。</p>
+    </aside>
+  </section>
+
+  <!-- ============ 15. 收尾 ============ -->
+  <section class="slide" data-title="收尾">
+    <p class="kicker">// 收尾</p>
+    <h2 class="h2">把辣椒的经验，<span class="accent">变成可信、可复用的智能</span></h2>
+    <div class="grid g3 mt-l">
+      <div class="card card-accent"><h4>来源可查</h4><p class="dim">每个结论都附依据与出处。</p></div>
+      <div class="card card-accent"><h4>过程可溯</h4><p class="dim">推理路径与规则全程留痕、可回放。</p></div>
+      <div class="card card-accent"><h4>结果可验</h4><p class="dim">实际成效数据回流，持续校验模型。</p></div>
+    </div>
+    <p class="lede mt-l tc">技术只是骨架，<strong>信任才是这个辣椒大模型真正的护城河</strong>。<br>恳请各位专家把经验注入进来，我们一起把它做成行业标准。</p>
+    <div class="deck-footer">
+      <span class="mono">刘亚猛 · C-Life 辣椒大模型建设方 · 谢谢，请指正</span>
+      <span class="slide-number" data-current="15" data-total="15"></span>
+    </div>
+    <aside class="notes">
+      <p>最后我用一句话收尾。</p>
+      <p>我们做这个辣椒大模型，本质上是想干一件事——<strong>把在座各位脑子里的辣椒经验，变成机器能用、能复用、而且敢让人信的智能</strong>。</p>
+      <p>今天讲了六层架构、本体大模型、知识图谱、信任机制、七个智能体……但如果今天只让大家记住一句话，我希望是这句：<em>技术只是骨架，信任才是护城河</em>。来源可查、过程可溯、结果可验——这三条我们会死磕到底。</p>
+      <p>但是，模型最终聪不聪明，决定权在各位手里——<strong>因为最值钱的辣椒经验在你们这儿</strong>。所以我今天来，既是汇报方案，也是来发出邀请：欢迎各位专家把经验注入进来，我们一起把它做成辣椒行业的标准。</p>
+      <p>我的汇报到这里，谢谢大家，请多指正。接下来由籍博士给大家做现场演示。</p>
+    </aside>
+  </section>
+
+</div>
+
+<div style="position:fixed;bottom:12px;left:12px;font-size:11px;color:#94a3b866;z-index:100;pointer-events:none">
+  S 演讲者视图 · T 切换主题 · ← → 翻页 · F 全屏 · O 总览 · R 重置计时
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* theme: trooly-green — Trooly 风格浅绿（移植自既有 saihan-share deck 调色板） */
+:root{
+  --bg:#ffffff;--bg-soft:#f3faf6;--surface:#ffffff;--surface-2:#eef7f1;
+  --border:rgba(20,80,55,.13);--border-strong:rgba(20,80,55,.30);
+  --text-1:#13241c;--text-2:#46625a;--text-3:#8aa399;
+  --accent:#1b6e4b;--accent-2:#22a866;--accent-3:#66c0b1;
+  --good:#2f9e44;--warn:#d97706;--bad:#dc2626;
+  --grad:linear-gradient(135deg,#1b6e4b 0%,#22a866 55%,#66c0b1 100%);
+  --grad-soft:linear-gradient(135deg,#eaf7ef,#e2f4ec 60%,#e8f6f3);
+  --radius:10px;--radius-sm:7px;--radius-lg:16px;
+  --shadow:0 1px 3px rgba(20,80,55,.07),0 6px 18px rgba(20,80,55,.06);
+  --shadow-lg:0 8px 24px rgba(20,80,55,.10),0 20px 48px rgba(20,80,55,.08);
+  --font-sans:'Inter','Noto Sans SC',-apple-system,sans-serif;
+  --font-display:'Inter','Noto Sans SC',sans-serif;
+}
+.card{border:1px solid var(--border);box-shadow:var(--shadow)}
+.divider-accent{background:var(--accent-2);height:3px;width:56px}
+.kicker{color:var(--accent-2)}
+h1.title,h2.title,.h1,.h2{font-weight:700;color:var(--accent)}
