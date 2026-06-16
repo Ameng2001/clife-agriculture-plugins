@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1180" width="1280" height="1180">
+<style>text{font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei","SimHei",sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker>
+<marker id="ar-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker>
+<marker id="ar-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#ea580c"/></marker>
+<marker id="ar-slate" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker>
+<marker id="ar-teal" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#0d9488"/></marker>
+<marker id="ar-gray" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#9aa3af"/></marker>
+<filter id="cs" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.6" flood-color="#1f2937" flood-opacity="0.13"/></filter>
+</defs>
+<rect width="1280" height="1180" fill="#ffffff"/>
+<rect x="6" y="6" width="1268" height="1168" rx="14" fill="none" stroke="#eceef1" stroke-width="1.5"/>
+<text x="640.0" y="46" text-anchor="middle" fill="#1f2329" font-size="25" font-weight="700">§7.6 多通道混合检索架构 · 本体约束求解防幻觉</text>
+<text x="640.0" y="72" text-anchor="middle" fill="#6b7280" font-size="13.5">Query → 改写/HyDE → 四通道并行召回 → 图谱接本体约束求解器 → 融合/重排/压缩 → 生成（带证据链）</text>
+<rect x="490.0" y="96" width="300" height="58" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="640.0" y="130.0" text-anchor="middle" fill="#1f2329" font-size="16" font-weight="700">用户 Query</text>
+<rect x="490.0" y="180" width="300" height="58" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="640.0" y="206.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">Query 改写 / 扩写 / HyDE</text>
+<text x="640.0" y="224.0" text-anchor="middle" fill="#6b7280" font-size="11">口语→规范术语 · 多意图拆分</text>
+<line x1="640.0" y1="154" x2="640.0" y2="178" stroke="#64748b" stroke-width="1.7" marker-end="url(#ar-slate)"/>
+<rect x="70.0" y="300" width="270" height="104" rx="8" fill="#ffffff" stroke="#bfe7e1" stroke-width="1.4" filter="url(#cs)"/>
+<text x="205.0" y="349.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">图谱检索 Graph-RAG</text>
+<text x="205.0" y="367.0" text-anchor="middle" fill="#6b7280" font-size="11">先定位实体 + 约束</text>
+<polyline points="640.0,238 640.0,270 205.0,270 205.0,298" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-dasharray="" marker-end="url(#ar-blue)"/>
+<rect x="360.0" y="300" width="270" height="104" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="495.0" y="349.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">语义检索 Milvus</text>
+<text x="495.0" y="367.0" text-anchor="middle" fill="#6b7280" font-size="11">开放问答 / 文献</text>
+<polyline points="640.0,238 640.0,270 495.0,270 495.0,298" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-dasharray="" marker-end="url(#ar-blue)"/>
+<rect x="650.0" y="300" width="270" height="104" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="785.0" y="349.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">关键词 BM25</text>
+<text x="785.0" y="367.0" text-anchor="middle" fill="#6b7280" font-size="11">标准号/专利号/品种名</text>
+<polyline points="640.0,238 640.0,270 785.0,270 785.0,298" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-dasharray="" marker-end="url(#ar-blue)"/>
+<rect x="940.0" y="300" width="270" height="104" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1075.0" y="349.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">结构化 SQL</text>
+<text x="1075.0" y="367.0" text-anchor="middle" fill="#6b7280" font-size="11">行情 / 载畜量核算</text>
+<polyline points="640.0,238 640.0,270 1075.0,270 1075.0,298" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-dasharray="" marker-end="url(#ar-blue)"/>
+<rect x="55.0" y="470" width="300" height="96" rx="10" fill="#fff5ec" stroke="#ea580c" stroke-width="2.4" filter="url(#cs)"/>
+<text x="205.0" y="504" text-anchor="middle" fill="#c2410c" font-size="15.5" font-weight="700">本体约束求解器</text>
+<text x="205.0" y="526" text-anchor="middle" fill="#7c5a3a" font-size="11.5">乡土合规 / 方法学 / 安全间隔</text>
+<text x="205.0" y="546" text-anchor="middle" fill="#ea580c" font-size="11.5" font-weight="700">★ 防幻觉核心 · 收敛合规候选集</text>
+<line x1="205.0" y1="404" x2="205.0" y2="468" stroke="#0d9488" stroke-width="1.7" marker-end="url(#ar-teal)"/>
+<rect x="490.0" y="470" width="300" height="68" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="640.0" y="501.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">融合 Fusion</text>
+<text x="640.0" y="519.0" text-anchor="middle" fill="#6b7280" font-size="11">语义 + 关键词 多路召回</text>
+<line x1="495.0" y1="404" x2="616.0" y2="468" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="785.0" y1="404" x2="664.0" y2="468" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<rect x="460.0" y="620" width="360" height="68" rx="8" fill="#ffffff" stroke="#bfe7e1" stroke-width="1.4" filter="url(#cs)"/>
+<text x="640.0" y="651.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">重排 BGE-Reranker</text>
+<text x="640.0" y="669.0" text-anchor="middle" fill="#6b7280" font-size="11">结合盟市/立地匹配度 · 时近性加权</text>
+<polyline points="205.0,566 205.0,594 550.0,594 550.0,618" fill="none" stroke="#ea580c" stroke-width="1.7" stroke-dasharray="" marker-end="url(#ar-orange)"/>
+<line x1="640.0" y1="538" x2="640.0" y2="618" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<polyline points="1075.0,404 1075.0,594 740.8,594 740.8,618" fill="none" stroke="#64748b" stroke-width="1.7" stroke-dasharray="" marker-end="url(#ar-slate)"/>
+<rect x="1050.0" y="559" width="50" height="18" rx="3" fill="#ffffff" stroke="#c2c9d2" stroke-width="1"/>
+<text x="1075.0" y="573" text-anchor="middle" fill="#475569" font-size="11" font-weight="700">结构化结果</text>
+<rect x="490.0" y="730" width="300" height="62" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="640.0" y="758.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">上下文压缩</text>
+<text x="640.0" y="776.0" text-anchor="middle" fill="#6b7280" font-size="11">抽取关键段 · 保留来源元数据</text>
+<line x1="640.0" y1="688" x2="640.0" y2="728" stroke="#0d9488" stroke-width="1.7" marker-end="url(#ar-teal)"/>
+<rect x="430.0" y="838" width="420" height="84" rx="10" fill="#ecf8f1" stroke="#16a34a" stroke-width="2.2" filter="url(#cs)"/>
+<text x="640.0" y="872" text-anchor="middle" fill="#15803d" font-size="16.5" font-weight="700">问草本体大模型 · 生成</text>
+<text x="640.0" y="896" text-anchor="middle" fill="#15a06b" font-size="12">仅在合规候选集内生成方案 · 输出带证据链</text>
+<line x1="640.0" y1="792" x2="640.0" y2="836" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<rect x="70" y="836" width="360" height="98" rx="10" fill="#fff7ee" stroke="#f0a868" stroke-width="1.6"/>
+<text x="88" y="862" fill="#c2410c" font-size="14" font-weight="700">本体约束求解 = 防幻觉核心</text>
+<text x="88" y="886" fill="#7c5a3a" font-size="11.5">决策类先经 Graph-RAG 定位实体与约束</text>
+<text x="88" y="906" fill="#7c5a3a" font-size="11.5">逻辑层规则求解可行解空间</text>
+<text x="88" y="926" fill="#7c5a3a" font-size="11.5">LLM 仅在合规候选集内生成 → 杜绝幻觉</text>
+<rect x="810" y="836" width="400" height="94" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="826" y="858" fill="#1f2329" font-size="12.5" font-weight="700">图例 · 检索增强流</text>
+<line x1="826" y1="878" x2="862" y2="878" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ar-blue)"/>
+<text x="870" y="882" fill="#6b7280" font-size="11.5">改写 / 语义 / 关键词 / 压缩</text>
+<line x1="826" y1="894" x2="862" y2="894" stroke="#0d9488" stroke-width="2.4" marker-end="url(#ar-teal)"/>
+<text x="870" y="898" fill="#6b7280" font-size="11.5">图谱检索 / 重排</text>
+<line x1="826" y1="910" x2="862" y2="910" stroke="#ea580c" stroke-width="2.4" marker-end="url(#ar-orange)"/>
+<text x="870" y="914" fill="#6b7280" font-size="11.5">本体约束求解 · 防幻觉</text>
+<line x1="826" y1="926" x2="862" y2="926" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ar-green)"/>
+<text x="870" y="930" fill="#6b7280" font-size="11.5">合规生成 · 证据链</text>
+</svg>

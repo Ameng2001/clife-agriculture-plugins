@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 840" width="1460" height="840">
+<style>text{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;}</style>
+<defs>
+<marker id="m-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker>
+<marker id="m-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker>
+<marker id="m-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#ea580c"/></marker>
+<marker id="m-slate" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker>
+<marker id="m-teal" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#0d9488"/></marker>
+<filter id="cs" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.6" flood-color="#1f2937" flood-opacity="0.13"/></filter>
+</defs>
+<rect width="1460" height="840" fill="#ffffff"/>
+<rect x="6" y="6" width="1448" height="828" rx="14" fill="none" stroke="#eceef1" stroke-width="1.5"/>
+<text x="730.0" y="44" text-anchor="middle" fill="#1f2329" font-size="23" font-weight="700">本体写入治理与一致性：统一写入闸门 · 双写路径 · live index</text>
+<text x="730.0" y="70" text-anchor="middle" fill="#6b7280" font-size="13">借鉴 Palantir OSv2（Funnel/Action）· 把"过程可溯、结果可验"落为可治理写入机制</text>
+<rect x="36" y="100" width="300" height="300" rx="11" fill="#f4f6f8" stroke="#c2c9d2" stroke-width="1.6"/>
+<text x="52" y="124" fill="#64748b" font-size="14" font-weight="700">写入来源（双写路径）</text>
+<rect x="52" y="140" width="268" height="84" rx="8" fill="#fff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="186.0" y="179.0" text-anchor="middle" fill="#1f2329" font-size="13" font-weight="700">① 受治理业务变更</text>
+<text x="186.0" y="197.0" text-anchor="middle" fill="#6b7280" font-size="10.5">出方案 / 评级 / 碳汇凭证 / 补贴 + HIL 录入</text>
+<rect x="52" y="250" width="268" height="130" rx="8" fill="#fff" stroke="#bfe7e1" stroke-width="1.4" filter="url(#cs)"/>
+<text x="186.0" y="312.0" text-anchor="middle" fill="#1f2329" font-size="13" font-weight="700">② 高吞吐数据摄取</text>
+<text x="186.0" y="330.0" text-anchor="middle" fill="#6b7280" font-size="10.5">天空地遥测：遥感 / 无人机 / IoT；业务库 CDC</text>
+<text x="186" y="372" text-anchor="middle" fill="#0d9488" font-size="10.5">不过 Action · 保吞吐</text>
+<rect x="380" y="100" width="330" height="300" rx="11" fill="#fff5ec" stroke="#f0b079" stroke-width="1.6"/>
+<text x="396" y="124" fill="#ea580c" font-size="14" font-weight="700">Action 变更契约（一等公民）</text>
+<rect x="396" y="140" width="298" height="52" rx="8" fill="#fff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="545.0" y="163.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">声明式参数校验</text>
+<text x="545.0" y="181.0" text-anchor="middle" fill="#6b7280" font-size="10.5">取值/上下文/角色（轻快）</text>
+<rect x="396" y="198" width="298" height="52" rx="8" fill="#fff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="545.0" y="221.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">Function-backed 业务校验</text>
+<text x="545.0" y="239.0" text-anchor="middle" fill="#6b7280" font-size="10.5">读图谱/其它对象：乡土合规·方法学年限·安全间隔·载畜量</text>
+<rect x="396" y="256" width="298" height="52" rx="8" fill="#fff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="545.0" y="279.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">validate 预演</text>
+<text x="545.0" y="297.0" text-anchor="middle" fill="#6b7280" font-size="10.5">无副作用试算造价/配比/碳汇</text>
+<rect x="396" y="314" width="298" height="52" rx="8" fill="#fff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="545.0" y="337.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">同事务审计 + 副作用</text>
+<text x="545.0" y="355.0" text-anchor="middle" fill="#6b7280" font-size="10.5">审计落库 → 通知/Webhook/调度</text>
+<rect x="754" y="100" width="300" height="300" rx="11" fill="#eef4fd" stroke="#9db8ec" stroke-width="1.6"/>
+<text x="770" y="124" fill="#2563eb" font-size="14" font-weight="700">统一写入编排闸门（Funnel 式）</text>
+<text x="770" y="142" fill="#6b7280" font-size="11">offset 追踪 · 并发编辑不丢失</text>
+<rect x="770" y="152" width="268" height="46" rx="8" fill="#fff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="904.0" y="180.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">Changelog 变更集</text>
+<line x1="904" y1="198" x2="904" y2="210" stroke="#2563eb" stroke-width="1.9" marker-end="url(#m-blue)"/>
+<rect x="770" y="210" width="268" height="46" rx="8" fill="#fff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="904.0" y="238.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">Merge 合并</text>
+<line x1="904" y1="256" x2="904" y2="268" stroke="#2563eb" stroke-width="1.9" marker-end="url(#m-blue)"/>
+<rect x="770" y="268" width="268" height="46" rx="8" fill="#fff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="904.0" y="296.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">增量索引（&gt;80%行/schema → 全量重建）</text>
+<line x1="904" y1="314" x2="904" y2="326" stroke="#2563eb" stroke-width="1.9" marker-end="url(#m-blue)"/>
+<rect x="770" y="326" width="268" height="46" rx="8" fill="#fff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="904.0" y="354.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">Hydration 物化</text>
+<rect x="1098" y="100" width="326" height="300" rx="11" fill="#ecf8f1" stroke="#8fd4b8" stroke-width="1.6"/>
+<text x="1114" y="124" fill="#16a34a" font-size="14" font-weight="700">live index + 一致性</text>
+<rect x="1114" y="144" width="294" height="56" rx="8" fill="#fff" stroke="#c4e7d5" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1261.0" y="169.0" text-anchor="middle" fill="#1f2329" font-size="13" font-weight="700">live index（写即可见）</text>
+<text x="1261.0" y="187.0" text-anchor="middle" fill="#6b7280" font-size="10.5">查询默认读此</text>
+<rect x="1114" y="300" width="294" height="72" rx="8" fill="#fff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1261.0" y="333.0" text-anchor="middle" fill="#1f2329" font-size="13" font-weight="700">持久化对象库</text>
+<text x="1261.0" y="351.0" text-anchor="middle" fill="#6b7280" font-size="10.5">图 / 向量 / 宽表 / 时序</text>
+<line x1="1261" y1="200" x2="1261" y2="300" stroke="#16a34a" stroke-width="1.9" marker-end="url(#m-green)"/>
+<rect x="1227.2" y="239" width="67.6" height="18" rx="3" fill="#ffffff" stroke="#8fd4b8" stroke-width="1"/>
+<text x="1261" y="253" text-anchor="middle" fill="#16a34a" font-size="11" font-weight="700">异步 flush</text>
+<rect x="1114" y="212" width="294" height="40" rx="8" fill="#fff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1261.0" y="237.0" text-anchor="middle" fill="#1f2329" font-size="12" font-weight="700">查询服务 OSS</text>
+<text x="1114" y="392" fill="#15a06b" font-size="10.5">单对象读后写强一致 · 列表/聚合最终一致</text>
+<line x1="320" y1="182" x2="396" y2="166" stroke="#ea580c" stroke-width="1.9" marker-end="url(#m-orange)"/>
+<line x1="694" y1="182" x2="770" y2="175" stroke="#ea580c" stroke-width="1.9" marker-end="url(#m-orange)"/>
+<line x1="320" y1="300" x2="754" y2="250" stroke="#0d9488" stroke-width="1.9" marker-end="url(#m-teal)"/>
+<rect x="481.0" y="257" width="118.0" height="18" rx="3" fill="#ffffff" stroke="#8fd9d0" stroke-width="1"/>
+<text x="540" y="271" text-anchor="middle" fill="#0d9488" font-size="11" font-weight="700">流式物化（不过 Action）</text>
+<line x1="1054" y1="250" x2="1114" y2="224" stroke="#2563eb" stroke-width="1.9" marker-end="url(#m-blue)"/>
+<line x1="1038" y1="300" x2="1114" y2="172" stroke="#2563eb" stroke-width="1.9" marker-end="url(#m-blue)"/>
+<rect x="1044.8" y="221" width="60.4" height="18" rx="3" fill="#ffffff" stroke="#9db8ec" stroke-width="1"/>
+<text x="1075" y="235" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="700">写入 live</text>
+<line x1="1261" y1="144" x2="1261" y2="128" stroke="#16a34a" stroke-width="1.9" marker-end="url(#m-green)"/>
+<line x1="1190" y1="252" x2="1190" y2="200" stroke="#16a34a" stroke-width="1.9" marker-end="url(#m-green)"/>
+<rect x="36" y="440" width="1388" height="118" rx="11" fill="#fff7ee" stroke="#f0a868" stroke-width="1.5"/>
+<text x="54" y="468" fill="#c2410c" font-size="14" font-weight="700">设计要点（相对一般"只讲检索"的方案的差异化）</text>
+<text x="54" y="492" fill="#7c5a3a" font-size="11.5">· 双写路径：高吞吐遥测走流式物化（不过 Action），业务变更走 Action→闸门（全校验+审计）——兼顾吞吐与可治理</text>
+<text x="54" y="512" fill="#7c5a3a" font-size="11.5">· 双层校验：声明式参数校验（快） + Function-backed 业务校验（读图谱，由 SHACL/规则引擎/Graph-RAG 约束求解承担）</text>
+<text x="54" y="532" fill="#7c5a3a" font-size="11.5">· live index 保证单对象读后写强一致（草修出方案即见、草易评级回写即生效）；offset 追踪保证并发编辑不丢失</text>
+<text x="54" y="552" fill="#7c5a3a" font-size="11.5">· Action 为一等变更契约：validate 预演（无副作用试算）+ 同事务审计，直接落地 过程可溯/结果可验 信任体系</text>
+<rect x="36" y="586" width="760" height="64" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="52" y="608" fill="#1f2329" font-size="12.5" font-weight="700">图例</text>
+<line x1="52" y1="630" x2="86" y2="630" stroke="#ea580c" stroke-width="2.4" marker-end="url(#m-orange)"/>
+<text x="92" y="634" fill="#6b7280" font-size="11">治理写入（经 Action / 审计）</text>
+<line x1="237" y1="630" x2="271" y2="630" stroke="#0d9488" stroke-width="2.4" marker-end="url(#m-teal)"/>
+<text x="277" y="634" fill="#6b7280" font-size="11">高吞吐摄取（流式物化）</text>
+<line x1="422" y1="630" x2="456" y2="630" stroke="#16a34a" stroke-width="2.4" marker-end="url(#m-green)"/>
+<text x="462" y="634" fill="#6b7280" font-size="11">live index / 读后写一致</text>
+<line x1="607" y1="630" x2="641" y2="630" stroke="#2563eb" stroke-width="2.4" marker-end="url(#m-blue)"/>
+<text x="647" y="634" fill="#6b7280" font-size="11">闸门索引 / 写入</text>
+<rect x="820" y="586" width="604" height="64" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="1122.0" y="610" text-anchor="middle" fill="#94a0ad" font-size="10" letter-spacing="1">WRITE GOVERNANCE &amp; CONSISTENCY · 问草大模型 1.0</text>
+<text x="1122.0" y="636" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">图 4-6 · 本体写入治理与一致性架构</text>
+</svg>

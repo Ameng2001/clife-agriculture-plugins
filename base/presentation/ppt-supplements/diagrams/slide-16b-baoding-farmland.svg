@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 646" width="1280" height="646">
+  <defs>
+    <marker id="arrowA" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrowB" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#10b981"/>
+    </marker>
+    <marker id="arrowC" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowE" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#f97316"/>
+    </marker>
+    <marker id="arrowF" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrowG" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ef4444"/>
+    </marker>
+    <marker id="arrowH" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#6b7280"/>
+    </marker>
+    <filter id="shadowSoft" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadowGlass" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#020617" flood-opacity="0.28"/>
+    </filter>
+    <style>
+    text { font-family: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+    .title { font-size: 30px; font-weight: 700; fill: #111827; }
+    .subtitle { font-size: 14px; font-weight: 500; fill: #6b7280; }
+    .section { font-size: 13px; font-weight: 700; fill: #2563eb; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    .node-title { font-size: 18px; font-weight: 700; fill: #111827; }
+    .node-sub { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .node-type { font-size: 12px; font-weight: 700; fill: #9ca3af; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #6b7280; }
+    .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    </style>
+  </defs>
+  <rect width="1280.0" height="646.0" fill="#ffffff"/>
+  <text x="640.0" y="56" text-anchor="middle" class="title"></text>
+  <rect x="40.0" y="50.0" width="280.0" height="416.0" rx="16.0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="58.0" y="74.0" class="section">天空地一体化采集</text>
+  <rect x="340.0" y="50.0" width="280.0" height="416.0" rx="16.0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="358.0" y="74.0" class="section">土壤大模型集群</text>
+  <rect x="640.0" y="50.0" width="240.0" height="416.0" rx="16.0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="658.0" y="74.0" class="section">政务 ONEMAP</text>
+  <rect x="900.0" y="50.0" width="340.0" height="416.0" rx="16.0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="918.0" y="74.0" class="section">闭环治理 + KPI</text>
+  <path d="M 300.0,122.0 L 320.4,122.0 L 339.6,235.0 L 360.0,235.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 300.0,122.0 L 320.4,122.0 L 339.6,173.0 L 360.0,173.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 300.0,222.0 L 320.4,222.0 L 339.6,235.0 L 360.0,235.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 300.0,222.0 L 320.4,222.0 L 339.6,297.0 L 360.0,297.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 300.0,322.0 L 320.4,322.0 L 339.6,111.0 L 360.0,111.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 300.0,322.0 L 320.4,322.0 L 339.6,421.0 L 360.0,421.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 300.0,422.0 L 320.4,422.0 L 339.6,359.0 L 360.0,359.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 600.0,111.0 L 620.4,111.0 L 639.6,319.0 L 660.0,319.0" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <path d="M 600.0,173.0 L 620.4,173.0 L 639.6,319.0 L 660.0,319.0" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <path d="M 600.0,235.0 L 620.4,235.0 L 639.6,231.0 L 660.0,231.0" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <path d="M 600.0,359.0 L 620.4,359.0 L 639.6,407.0 L 660.0,407.0" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <path d="M 600.0,421.0 L 620.4,421.0 L 639.6,407.0 L 660.0,407.0" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <path d="M 860.0,143.0 L 880.4,143.0 L 899.6,110.0 L 920.0,110.0" fill="none" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowA)"/>
+  <path d="M 860.0,231.0 L 880.4,231.0 L 899.6,110.0 L 920.0,110.0" fill="none" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowA)"/>
+  <path d="M 860.0,319.0 L 880.4,319.0 L 899.6,110.0 L 920.0,110.0" fill="none" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowA)"/>
+  <path d="M 860.0,407.0 L 880.4,407.0 L 899.6,242.0 L 920.0,242.0" fill="none" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowA)"/>
+  <path d="M 1070.0,128.0 L 1070.0,136.0" fill="none" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowA)"/>
+  <path d="M 1070.0,172.0 L 1070.0,180.0" fill="none" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowA)"/>
+  <path d="M 1070.0,216.0 L 1070.0,224.0" fill="none" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowA)"/>
+  <path d="M 1070.0,260.0 L 1070.0,268.0" fill="none" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowA)"/>
+  <path d="M 1070.0,304.0 L 1070.0,312.0" fill="none" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowA)"/>
+  <path d="M 920.0,330.0 L 899.6,330.0 L 620.4,359.0 L 600.0,359.0" fill="none" stroke="#ef4444" stroke-width="2.4" marker-end="url(#arrowG)"/>
+  <rect x="60.0" y="102.0" width="240.0" height="40.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="180.0" y="122.0" text-anchor="middle" class="node-title">高分卫星 地类变更</text>
+  <rect x="60.0" y="202.0" width="240.0" height="40.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="180.0" y="222.0" text-anchor="middle" class="node-title">无人机巡查 撂荒/退化</text>
+  <rect x="60.0" y="302.0" width="240.0" height="40.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="180.0" y="322.0" text-anchor="middle" class="node-title">田间传感器 墒情/EC</text>
+  <rect x="60.0" y="402.0" width="240.0" height="40.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="180.0" y="422.0" text-anchor="middle" class="node-title">田长 App 巡查</text>
+  <rect x="360.0" y="92.0" width="240.0" height="38.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="480.0" y="111.0" text-anchor="middle" class="node-title">地力分级</text>
+  <rect x="360.0" y="154.0" width="240.0" height="38.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="480.0" y="173.0" text-anchor="middle" class="node-title">土质分级</text>
+  <rect x="360.0" y="216.0" width="240.0" height="38.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="480.0" y="235.0" text-anchor="middle" class="node-title">撂荒监测</text>
+  <rect x="360.0" y="278.0" width="240.0" height="38.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="480.0" y="297.0" text-anchor="middle" class="node-title">退化诊断</text>
+  <rect x="360.0" y="340.0" width="240.0" height="38.0" rx="10.0" fill="#fef3c7" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="480.0" y="359.0" text-anchor="middle" class="node-title">改良推荐</text>
+  <rect x="360.0" y="402.0" width="240.0" height="38.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="480.0" y="421.0" text-anchor="middle" class="node-title">灌溉施肥处方</text>
+  <rect x="660.0" y="122.0" width="200.0" height="42.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="760.0" y="143.0" text-anchor="middle" class="node-title">田长一张图</text>
+  <rect x="660.0" y="210.0" width="200.0" height="42.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="760.0" y="231.0" text-anchor="middle" class="node-title">撂荒地图</text>
+  <rect x="660.0" y="298.0" width="200.0" height="42.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="760.0" y="319.0" text-anchor="middle" class="node-title">土壤健康地图</text>
+  <rect x="660.0" y="386.0" width="200.0" height="42.0" rx="10.0" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="760.0" y="407.0" text-anchor="middle" class="node-title">整治督查面板</text>
+  <rect x="920.0" y="92.0" width="300.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1070.0" y="110.0" text-anchor="middle" class="node-title">识别问题</text>
+  <rect x="920.0" y="136.0" width="300.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1070.0" y="154.0" text-anchor="middle" class="node-title">AI 诊断</text>
+  <rect x="920.0" y="180.0" width="300.0" height="36.0" rx="10.0" fill="#fef3c7" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1070.0" y="198.0" text-anchor="middle" class="node-title">改良方案 HIL</text>
+  <rect x="920.0" y="224.0" width="300.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1070.0" y="242.0" text-anchor="middle" class="node-title">派单执行</text>
+  <rect x="920.0" y="268.0" width="300.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1070.0" y="286.0" text-anchor="middle" class="node-title">复测达标</text>
+  <rect x="920.0" y="312.0" width="300.0" height="36.0" rx="10.0" fill="#dcfce7" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1070.0" y="330.0" text-anchor="middle" class="node-title">案例回写</text>
+  <rect x="920.0" y="367.0" width="140.0" height="32.0" rx="10.0" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="990.0" y="383.0" text-anchor="middle" class="node-title">单产 +X%</text>
+  <rect x="1080.0" y="367.0" width="140.0" height="32.0" rx="10.0" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1150.0" y="383.0" text-anchor="middle" class="node-title">撂荒识别 Z%</text>
+  <rect x="920.0" y="407.0" width="140.0" height="32.0" rx="10.0" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="990.0" y="423.0" text-anchor="middle" class="node-title">改良达标 Y%</text>
+  <rect x="1080.0" y="407.0" width="140.0" height="32.0" rx="10.0" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1150.0" y="423.0" text-anchor="middle" class="node-title">153 万亩</text>
+  <line x1="1158.0" y1="524.0" x2="1188.0" y2="524.0" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <text x="1198.0" y="528.0" class="legend">采集</text>
+  <line x1="1158.0" y1="546.0" x2="1188.0" y2="546.0" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <text x="1198.0" y="550.0" class="legend">专题图</text>
+  <line x1="1158.0" y1="568.0" x2="1188.0" y2="568.0" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowA)"/>
+  <text x="1198.0" y="572.0" class="legend">治理流</text>
+  <line x1="1158.0" y1="590.0" x2="1188.0" y2="590.0" stroke="#ef4444" stroke-width="2.4" marker-end="url(#arrowG)"/>
+  <text x="1198.0" y="594.0" class="legend">案例回写</text>
+</svg>

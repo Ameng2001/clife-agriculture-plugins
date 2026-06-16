@@ -1,0 +1,10 @@
+{
+  "name": "drone-smart-farm",
+  "version": "0.1.0",
+  "description": "无人机智能农场 — 任务规划/飞防/飞播/测绘/机群协同",
+  "role": "core",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","hil-gated","kb-dependent","multi-pipeline","expert-scoped"],
+  "runtime_workspace": ".drone-smart-farm",
+  "author": "clife"
+}

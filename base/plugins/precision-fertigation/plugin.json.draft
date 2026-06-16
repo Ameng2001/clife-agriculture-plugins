@@ -1,0 +1,10 @@
+{
+  "name": "precision-fertigation",
+  "version": "0.1.0",
+  "description": "需水需肥模型 + 水肥一体指令下发 + 效果回写",
+  "role": "core",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","hil-gated","kb-dependent","expert-scoped"],
+  "runtime_workspace": ".precision-fertigation",
+  "author": "clife"
+}

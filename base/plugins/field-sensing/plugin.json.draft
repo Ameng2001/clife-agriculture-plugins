@@ -1,0 +1,10 @@
+{
+  "name": "field-sensing",
+  "version": "0.1.0",
+  "description": "天空地多源数据汇聚 + 长势/微气象/灾害预警",
+  "role": "core",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","kb-dependent"],
+  "runtime_workspace": ".field-sensing",
+  "author": "clife"
+}

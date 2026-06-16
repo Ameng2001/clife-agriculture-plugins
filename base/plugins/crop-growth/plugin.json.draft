@@ -1,0 +1,10 @@
+{
+  "name": "crop-growth",
+  "version": "0.1.0",
+  "description": "生育期判定 + 长势/产量预测 + 收获成熟度",
+  "role": "core",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","kb-dependent","expert-scoped"],
+  "runtime_workspace": ".crop-growth",
+  "author": "clife"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "soil-care",
+  "version": "0.1.0",
+  "description": "土壤健康评估（4 性质）+ 改良闭环（4 类改良）",
+  "role": "core",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","hil-gated","kb-dependent","multi-pipeline","expert-scoped"],
+  "runtime_workspace": ".soil-care",
+  "author": "clife"
+}

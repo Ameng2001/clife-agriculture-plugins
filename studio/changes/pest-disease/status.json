@@ -1,0 +1,13 @@
+{
+  "type": "plugin",
+  "plugin": "pest-disease",
+  "domain": "smart-agriculture",
+  "target_collection": ".",
+  "target_dir": "pest-disease",
+  "action": "create",
+  "role": "core",
+  "iteration": 1,
+  "phase": "planning",
+  "created_at": "2026-04-27T00:00:00Z",
+  "skills": {}
+}

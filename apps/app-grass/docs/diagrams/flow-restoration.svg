@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1330" width="1060" height="1330">
+<style>text{font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei","SimHei",sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker>
+<marker id="ar-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker>
+<marker id="ar-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#ea580c"/></marker>
+<marker id="ar-slate" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker>
+<marker id="ar-teal" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#0d9488"/></marker>
+<marker id="ar-gray" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#9aa3af"/></marker>
+<filter id="cs" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.6" flood-color="#1f2937" flood-opacity="0.13"/></filter>
+</defs>
+<rect width="1060" height="1330" fill="#ffffff"/>
+<rect x="6" y="6" width="1048" height="1318" rx="14" fill="none" stroke="#eceef1" stroke-width="1.5"/>
+<text x="530.0" y="46" text-anchor="middle" fill="#1f2329" font-size="25" font-weight="700">草修 · 生态修复智能系统端到端流程</text>
+<text x="530.0" y="72" text-anchor="middle" fill="#6b7280" font-size="13.5">输入地块 → 诊断 → 出方案 → HIL 复核 → 施工 → 验收 → 归档闭环 · 信任三可贯穿</text>
+<polygon points="338.0,100 620.0,100 602.0,158 320.0,158" fill="#eef4fd" stroke="#9db8ec" stroke-width="1.5" filter="url(#cs)"/>
+<text x="470" y="134.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">输入经纬度 / 地块边界</text>
+<rect x="320.0" y="188" width="300" height="58" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="320.0" y="188" width="4" height="58" rx="2" fill="#2f5fd0"/>
+<text x="470.0" y="214.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">空天地数据汇聚</text>
+<text x="470.0" y="232.0" text-anchor="middle" fill="#6b7280" font-size="10.5">遥感 + 土壤 + 气候</text>
+<rect x="320.0" y="276" width="300" height="58" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="320.0" y="276" width="4" height="58" rx="2" fill="#15a06b"/>
+<text x="470.0" y="302.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">生态本底诊断 + 退化分级</text>
+<text x="470.0" y="320.0" text-anchor="middle" fill="#6b7280" font-size="10.5">生态修复大模型</text>
+<rect x="320.0" y="364" width="300" height="58" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="320.0" y="364" width="4" height="58" rx="2" fill="#e07a2c"/>
+<text x="470.0" y="390.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">本体逻辑层</text>
+<text x="470.0" y="408.0" text-anchor="middle" fill="#6b7280" font-size="10.5">一地一方配比规则 + 乡土合规校验</text>
+<rect x="320.0" y="452" width="300" height="58" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="320.0" y="452" width="4" height="58" rx="2" fill="#2f5fd0"/>
+<text x="470.0" y="478.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">生成方案</text>
+<text x="470.0" y="496.0" text-anchor="middle" fill="#6b7280" font-size="10.5">草种组合+播量+施工+管护+造价</text>
+<polygon points="470,516 568,560 470,604 372,560" fill="#fff5ec" stroke="#e07a2c" stroke-width="1.6" filter="url(#cs)"/>
+<text x="470" y="558" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">特殊立地?</text>
+<text x="470" y="575" text-anchor="middle" fill="#7c5a3a" font-size="10">矿山/盐碱/光伏迹地</text>
+<rect x="320.0" y="660" width="300" height="58" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="320.0" y="660" width="4" height="58" rx="2" fill="#e07a2c"/>
+<text x="470.0" y="686.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">HIL · 修复专家复核</text>
+<text x="470.0" y="704.0" text-anchor="middle" fill="#6b7280" font-size="10.5">方案与配比把关</text>
+<polygon points="470,724 568,768 470,812 372,768" fill="#fff5ec" stroke="#e07a2c" stroke-width="1.6" filter="url(#cs)"/>
+<text x="470" y="766" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">通过且合规?</text>
+<rect x="320.0" y="856" width="300" height="58" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="320.0" y="856" width="4" height="58" rx="2" fill="#15a06b"/>
+<text x="470.0" y="882.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">输出一地一方</text>
+<text x="470.0" y="900.0" text-anchor="middle" fill="#6b7280" font-size="10.5">+ 最佳施工窗口期</text>
+<rect x="320.0" y="944" width="300" height="58" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="320.0" y="944" width="4" height="58" rx="2" fill="#2f5fd0"/>
+<text x="470.0" y="970.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">施工执行 + 草机作业参数</text>
+<rect x="320.0" y="1032" width="300" height="58" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="320.0" y="1032" width="4" height="58" rx="2" fill="#2f5fd0"/>
+<text x="470.0" y="1058.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">验收指标对照 + 监测评估</text>
+<polygon points="470,1096 568,1140 470,1184 372,1140" fill="#fff5ec" stroke="#e07a2c" stroke-width="1.6" filter="url(#cs)"/>
+<text x="470" y="1138" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">达标?</text>
+<rect x="320.0" y="1232" width="300" height="58" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="320.0" y="1232" width="4" height="58" rx="2" fill="#15a06b"/>
+<text x="470.0" y="1258.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">闭环 · 工程档案归档</text>
+<text x="470.0" y="1276.0" text-anchor="middle" fill="#6b7280" font-size="10.5">案例沉淀回写本体</text>
+<rect x="690" y="531" width="300" height="52" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="690" y="531" width="4" height="52" rx="2" fill="#2f5fd0"/>
+<text x="840.0" y="554.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">特殊立地专家子模型</text>
+<rect x="690" y="1032" width="300" height="58" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="690" y="1032" width="4" height="58" rx="2" fill="#e07a2c"/>
+<text x="840.0" y="1058.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">整改建议</text>
+<line x1="470" y1="158" x2="470" y2="188" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="470" y1="246" x2="470" y2="276" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="470" y1="334" x2="470" y2="364" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<line x1="470" y1="422" x2="470" y2="516" stroke="#ea580c" stroke-width="1.7" marker-end="url(#ar-orange)"/>
+<line x1="470" y1="510" x2="470" y2="516" stroke="#ea580c" stroke-width="1.7" marker-end="url(#ar-orange)"/>
+<line x1="470" y1="604" x2="470" y2="660" stroke="#ea580c" stroke-width="1.7" marker-end="url(#ar-orange)"/>
+<rect x="437.0" y="639" width="18" height="18" rx="3" fill="#ffffff" stroke="#f0b079" stroke-width="1"/>
+<text x="446" y="653" text-anchor="middle" fill="#c2410c" font-size="11" font-weight="700">否</text>
+<polyline points="568,560 840.0,560 840.0,531" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-dasharray="" marker-end="url(#ar-blue)"/>
+<rect x="596.0" y="539" width="18" height="18" rx="3" fill="#ffffff" stroke="#9db8ec" stroke-width="1"/>
+<text x="605" y="553" text-anchor="middle" fill="#2f5fd0" font-size="11" font-weight="700">是</text>
+<polyline points="840.0,583 840.0,689.0 620.0,689.0" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-dasharray="" marker-end="url(#ar-blue)"/>
+<line x1="470" y1="718" x2="470" y2="724" stroke="#ea580c" stroke-width="1.7" marker-end="url(#ar-orange)"/>
+<polyline points="372,768 176,768 176,393.0 320.0,393.0" fill="none" stroke="#ea580c" stroke-width="1.7" stroke-dasharray="5,3" marker-end="url(#ar-orange)"/>
+<rect x="271.0" y="747" width="58" height="18" rx="3" fill="#ffffff" stroke="#f0b079" stroke-width="1"/>
+<text x="300" y="761" text-anchor="middle" fill="#c2410c" font-size="11" font-weight="700">否 · 重做</text>
+<line x1="470" y1="812" x2="470" y2="856" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<rect x="437.0" y="835" width="18" height="18" rx="3" fill="#ffffff" stroke="#8fd4b8" stroke-width="1"/>
+<text x="446" y="849" text-anchor="middle" fill="#15a06b" font-size="11" font-weight="700">是</text>
+<line x1="470" y1="914" x2="470" y2="944" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<line x1="470" y1="1002" x2="470" y2="1032" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="470" y1="1090" x2="470" y2="1096" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<polyline points="568,1140 840.0,1140 840.0,1090" fill="none" stroke="#ea580c" stroke-width="1.7" stroke-dasharray="5,3" marker-end="url(#ar-orange)"/>
+<rect x="596.0" y="1119" width="18" height="18" rx="3" fill="#ffffff" stroke="#f0b079" stroke-width="1"/>
+<text x="605" y="1133" text-anchor="middle" fill="#c2410c" font-size="11" font-weight="700">否</text>
+<polyline points="840.0,1032 840.0,1010 620.0,1061.0" fill="none" stroke="#ea580c" stroke-width="1.7" stroke-dasharray="5,3" marker-end="url(#ar-orange)"/>
+<line x1="470" y1="1184" x2="470" y2="1232" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<rect x="437.0" y="1211" width="18" height="18" rx="3" fill="#ffffff" stroke="#8fd4b8" stroke-width="1"/>
+<text x="446" y="1225" text-anchor="middle" fill="#15a06b" font-size="11" font-weight="700">是</text>
+<polyline points="320.0,1261.0 118,1261.0 118,305.0 320.0,305.0" fill="none" stroke="#16a34a" stroke-width="1.7" stroke-dasharray="6,3" marker-end="url(#ar-green)"/>
+<rect x="89.0" y="749" width="58" height="18" rx="3" fill="#ffffff" stroke="#8fd4b8" stroke-width="1"/>
+<text x="118" y="763" text-anchor="middle" fill="#15a06b" font-size="11" font-weight="700">持续迭代闭环</text>
+<rect x="40" y="1174" width="300" height="78" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="56" y="1196" fill="#1f2329" font-size="12.5" font-weight="700">图例</text>
+<line x1="56" y1="1216" x2="92" y2="1216" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ar-blue)"/>
+<text x="100" y="1220" fill="#6b7280" font-size="11.5">主流程</text>
+<line x1="56" y1="1232" x2="92" y2="1232" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ar-green)"/>
+<text x="100" y="1236" fill="#6b7280" font-size="11.5">达标 / 闭环回写</text>
+<line x1="56" y1="1248" x2="92" y2="1248" stroke="#ea580c" stroke-width="2.4" stroke-dasharray="5,3" marker-end="url(#ar-orange)"/>
+<text x="100" y="1252" fill="#6b7280" font-size="11.5">本体规则 · HIL · 整改返工</text>
+<rect x="690" y="1174" width="330" height="98" rx="10" fill="#fff7ee" stroke="#f0a868" stroke-width="1.6"/>
+<text x="708" y="1200" fill="#c2410c" font-size="14" font-weight="700">信任三可落地</text>
+<text x="708" y="1224" fill="#7c5a3a" font-size="11.5">来源可查：诊断/配比附数据源与乡土依据</text>
+<text x="708" y="1244" fill="#7c5a3a" font-size="11.5">过程可溯：诊断-规则-计算全程留痕</text>
+<text x="708" y="1264" fill="#7c5a3a" font-size="11.5">结果可验：验收对照 + 监测闭环核验</text>
+</svg>

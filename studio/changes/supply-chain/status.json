@@ -1,0 +1,13 @@
+{
+  "type": "plugin",
+  "plugin": "supply-chain",
+  "domain": "smart-agriculture",
+  "target_collection": ".",
+  "target_dir": "supply-chain",
+  "action": "create",
+  "role": "add-on",
+  "iteration": 1,
+  "phase": "planning",
+  "created_at": "2026-04-27T00:00:00Z",
+  "skills": {}
+}

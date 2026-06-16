@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 930" width="1280" height="930">
+<style>text{font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei","SimHei",sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker>
+<marker id="ar-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker>
+<marker id="ar-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#ea580c"/></marker>
+<marker id="ar-slate" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker>
+<marker id="ar-teal" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#0d9488"/></marker>
+<marker id="ar-gray" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#9aa3af"/></marker>
+<filter id="cs" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.6" flood-color="#1f2937" flood-opacity="0.13"/></filter>
+</defs>
+<rect width="1280" height="930" fill="#ffffff"/>
+<rect x="6" y="6" width="1268" height="918" rx="14" fill="none" stroke="#eceef1" stroke-width="1.5"/>
+<text x="640.0" y="46" text-anchor="middle" fill="#1f2329" font-size="25" font-weight="700">草业五大智能体协同架构（Agent × 能力映射）</text>
+<text x="640.0" y="72" text-anchor="middle" fill="#6b7280" font-size="13.5">七类用户 → 五大智能体 → 36 专家智能体 → 本体大模型两层 Plan → 数智本体/RAG → 数据底座，信任 · HIL 网关把关</text>
+<rect x="64.0" y="92" width="126.57142857142857" height="44" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="127.28571428571428" y="119.0" text-anchor="middle" fill="#1f2329" font-size="12" font-weight="700">牧民</text>
+<rect x="200.57142857142856" y="92" width="126.57142857142857" height="44" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="263.85714285714283" y="119.0" text-anchor="middle" fill="#1f2329" font-size="12" font-weight="700">修复施工方</text>
+<rect x="337.1428571428571" y="92" width="126.57142857142857" height="44" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="400.4285714285714" y="119.0" text-anchor="middle" fill="#1f2329" font-size="12" font-weight="700">饲草种植基地</text>
+<rect x="473.71428571428567" y="92" width="126.57142857142857" height="44" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="537.0" y="119.0" text-anchor="middle" fill="#1f2329" font-size="12" font-weight="700">牛羊养殖牧场</text>
+<rect x="610.2857142857142" y="92" width="126.57142857142857" height="44" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="673.5714285714286" y="119.0" text-anchor="middle" fill="#1f2329" font-size="12" font-weight="700">林草局/监管</text>
+<rect x="746.8571428571428" y="92" width="126.57142857142857" height="44" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="810.1428571428571" y="119.0" text-anchor="middle" fill="#1f2329" font-size="12" font-weight="700">种业育种科研</text>
+<rect x="883.4285714285713" y="92" width="126.57142857142857" height="44" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="946.7142857142857" y="119.0" text-anchor="middle" fill="#1f2329" font-size="12" font-weight="700">碳汇/新能源</text>
+<text x="1026" y="120" fill="#475569" font-size="12" font-weight="700">用户层</text>
+<rect x="64.0" y="184" width="181.2" height="58" rx="8" fill="#15a06b" filter="url(#cs)"/>
+<text x="154.6" y="218.0" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">草育</text>
+<text x="154.6" y="228" text-anchor="middle" fill="#dff3e9" font-size="10.5">智能育种</text>
+<rect x="255.2" y="184" width="181.2" height="58" rx="8" fill="#15a06b" filter="url(#cs)"/>
+<text x="345.79999999999995" y="218.0" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">草修</text>
+<text x="345.79999999999995" y="228" text-anchor="middle" fill="#dff3e9" font-size="10.5">生态修复</text>
+<rect x="446.4" y="184" width="181.2" height="58" rx="8" fill="#15a06b" filter="url(#cs)"/>
+<text x="537.0" y="218.0" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">草易</text>
+<text x="537.0" y="228" text-anchor="middle" fill="#dff3e9" font-size="10.5">草产品交易</text>
+<rect x="637.5999999999999" y="184" width="181.2" height="58" rx="8" fill="#15a06b" filter="url(#cs)"/>
+<text x="728.1999999999999" y="218.0" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">草机</text>
+<text x="728.1999999999999" y="228" text-anchor="middle" fill="#dff3e9" font-size="10.5">智能装备</text>
+<rect x="828.8" y="184" width="181.2" height="58" rx="8" fill="#15a06b" filter="url(#cs)"/>
+<text x="919.4" y="218.0" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">草碳</text>
+<text x="919.4" y="228" text-anchor="middle" fill="#dff3e9" font-size="10.5">碳汇生态价值</text>
+<text x="1026" y="218" fill="#15a06b" font-size="12" font-weight="700">五大智能体</text>
+<line x1="127.28571428571428" y1="136" x2="154.6" y2="184" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<line x1="263.85714285714283" y1="136" x2="345.79999999999995" y2="184" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<line x1="400.4285714285714" y1="136" x2="537.0" y2="184" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<line x1="537.0" y1="136" x2="728.1999999999999" y2="184" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<line x1="673.5714285714286" y1="136" x2="919.4" y2="184" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<rect x="64.0" y="292" width="126.57142857142857" height="56" rx="8" fill="#ffffff" stroke="#c4e7d5" stroke-width="1.4" filter="url(#cs)"/>
+<text x="127.28571428571428" y="317.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">草育组</text>
+<text x="127.28571428571428" y="335.0" text-anchor="middle" fill="#6b7280" font-size="11">×5</text>
+<rect x="200.57142857142856" y="292" width="126.57142857142857" height="56" rx="8" fill="#ffffff" stroke="#c4e7d5" stroke-width="1.4" filter="url(#cs)"/>
+<text x="263.85714285714283" y="317.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">草修组</text>
+<text x="263.85714285714283" y="335.0" text-anchor="middle" fill="#6b7280" font-size="11">×6</text>
+<rect x="337.1428571428571" y="292" width="126.57142857142857" height="56" rx="8" fill="#ffffff" stroke="#c4e7d5" stroke-width="1.4" filter="url(#cs)"/>
+<text x="400.4285714285714" y="317.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">草易组</text>
+<text x="400.4285714285714" y="335.0" text-anchor="middle" fill="#6b7280" font-size="11">×6</text>
+<rect x="473.71428571428567" y="292" width="126.57142857142857" height="56" rx="8" fill="#ffffff" stroke="#c4e7d5" stroke-width="1.4" filter="url(#cs)"/>
+<text x="537.0" y="317.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">草机组</text>
+<text x="537.0" y="335.0" text-anchor="middle" fill="#6b7280" font-size="11">×4</text>
+<rect x="610.2857142857142" y="292" width="126.57142857142857" height="56" rx="8" fill="#ffffff" stroke="#c4e7d5" stroke-width="1.4" filter="url(#cs)"/>
+<text x="673.5714285714286" y="317.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">草碳组</text>
+<text x="673.5714285714286" y="335.0" text-anchor="middle" fill="#6b7280" font-size="11">×5</text>
+<rect x="746.8571428571428" y="292" width="126.57142857142857" height="56" rx="8" fill="#ffffff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="810.1428571428571" y="317.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">知识本体基座组</text>
+<text x="810.1428571428571" y="335.0" text-anchor="middle" fill="#6b7280" font-size="11">×5</text>
+<rect x="883.4285714285713" y="292" width="126.57142857142857" height="56" rx="8" fill="#ffffff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="946.7142857142857" y="317.0" text-anchor="middle" fill="#1f2329" font-size="12.5" font-weight="700">感知监测组</text>
+<text x="946.7142857142857" y="335.0" text-anchor="middle" fill="#6b7280" font-size="11">×5</text>
+<text x="1026" y="325" fill="#15a06b" font-size="12" font-weight="700">36 专家</text>
+<line x1="154.6" y1="242" x2="127.28571428571428" y2="292" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<line x1="345.79999999999995" y1="242" x2="263.85714285714283" y2="292" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<line x1="537.0" y1="242" x2="400.4285714285714" y2="292" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<line x1="728.1999999999999" y1="242" x2="537.0" y2="292" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<line x1="919.4" y1="242" x2="673.5714285714286" y2="292" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<polyline points="919.4,242 878.4285714285714,274 878.4285714285714,292" fill="none" stroke="#ea580c" stroke-width="1.7" stroke-dasharray="4,2" marker-end="url(#ar-orange)"/>
+<text x="537.0" y="390" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">问草本体大模型 · 同一套权重融合两层 Plan</text>
+<rect x="64" y="398" width="468.0" height="66" rx="8" fill="#ffffff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="298.0" y="428.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">业务语义层 Plan</text>
+<text x="298.0" y="446.0" text-anchor="middle" fill="#6b7280" font-size="11">语义底座 = 草业本体（干什么）</text>
+<rect x="542.0" y="398" width="468.0" height="66" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="776.0" y="428.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">通用执行层 Plan</text>
+<text x="776.0" y="446.0" text-anchor="middle" fill="#6b7280" font-size="11">语义底座 = 工具 / MCP（怎么干）</text>
+<line x1="532.0" y1="428" x2="542.0" y2="428" stroke="#0d9488" stroke-width="1.7" marker-end="url(#ar-teal)"/>
+<line x1="542.0" y1="442" x2="532.0" y2="442" stroke="#0d9488" stroke-width="1.7" marker-end="url(#ar-teal)"/>
+<line x1="127.28571428571428" y1="348" x2="537.0" y2="398" stroke="#16a34a" stroke-width="0.9" opacity="0.5" marker-end="url(#ar-green)"/>
+<line x1="263.85714285714283" y1="348" x2="537.0" y2="398" stroke="#16a34a" stroke-width="0.9" opacity="0.5" marker-end="url(#ar-green)"/>
+<line x1="400.4285714285714" y1="348" x2="537.0" y2="398" stroke="#16a34a" stroke-width="0.9" opacity="0.5" marker-end="url(#ar-green)"/>
+<line x1="537.0" y1="348" x2="537.0" y2="398" stroke="#16a34a" stroke-width="0.9" opacity="0.5" marker-end="url(#ar-green)"/>
+<line x1="673.5714285714286" y1="348" x2="537.0" y2="398" stroke="#16a34a" stroke-width="0.9" opacity="0.5" marker-end="url(#ar-green)"/>
+<line x1="810.1428571428571" y1="348" x2="537.0" y2="398" stroke="#16a34a" stroke-width="0.9" opacity="0.5" marker-end="url(#ar-green)"/>
+<line x1="946.7142857142857" y1="348" x2="537.0" y2="398" stroke="#16a34a" stroke-width="0.9" opacity="0.5" marker-end="url(#ar-green)"/>
+<rect x="64" y="500" width="468.0" height="58" rx="8" fill="#ffffff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="298.0" y="526.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">数智本体</text>
+<text x="298.0" y="544.0" text-anchor="middle" fill="#6b7280" font-size="11">对象 / 逻辑 / 动作</text>
+<rect x="542.0" y="500" width="468.0" height="58" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="776.0" y="526.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">RAG 三通道</text>
+<text x="776.0" y="544.0" text-anchor="middle" fill="#6b7280" font-size="11">图谱 / 向量 / 混合</text>
+<line x1="298.0" y1="464" x2="298.0" y2="500" stroke="#ea580c" stroke-width="1.7" marker-end="url(#ar-orange)"/>
+<line x1="776.0" y1="464" x2="776.0" y2="500" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<rect x="64.0" y="594" width="308.6666666666667" height="52" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="218.33333333333334" y="625.0" text-anchor="middle" fill="#1f2329" font-size="13" font-weight="700">天空地人业务五源</text>
+<rect x="382.6666666666667" y="594" width="308.6666666666667" height="52" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="537.0" y="625.0" text-anchor="middle" fill="#1f2329" font-size="13" font-weight="700">高质量本体数据集</text>
+<rect x="701.3333333333334" y="594" width="308.6666666666667" height="52" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="855.6666666666667" y="625.0" text-anchor="middle" fill="#1f2329" font-size="13" font-weight="700">图库·向量库·时序库·对象存储</text>
+<text x="1026" y="624" fill="#475569" font-size="12" font-weight="700">数据底座</text>
+<line x1="537.0" y1="558" x2="537.0" y2="594" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<polygon points="1052,398 1252,398 1234,440 1070,440" fill="#fff5ec" stroke="#e07a2c" stroke-width="1.6" filter="url(#cs)"/>
+<text x="1152.0" y="417" text-anchor="middle" fill="#c2410c" font-size="14" font-weight="700">信任 / HIL 网关</text>
+<text x="1152.0" y="433" text-anchor="middle" fill="#7c5a3a" font-size="10">来源可查·过程可溯·结果可验</text>
+<rect x="1052" y="500" width="200" height="58" rx="8" fill="#ffffff" stroke="#c4e7d5" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1152.0" y="526.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">带证据链的</text>
+<text x="1152.0" y="544.0" text-anchor="middle" fill="#6b7280" font-size="11">可信方案 / 决策</text>
+<line x1="776.0" y1="416" x2="1052" y2="416" stroke="#ea580c" stroke-width="1.7" marker-end="url(#ar-orange)"/>
+<line x1="1152.0" y1="440" x2="1152.0" y2="500" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<rect x="64" y="700" width="520" height="78" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="80" y="722" fill="#1f2329" font-size="12.5" font-weight="700">图例</text>
+<line x1="80" y1="742" x2="116" y2="742" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ar-green)"/>
+<text x="124" y="746" fill="#6b7280" font-size="11.5">智能体协同 / 可信交付</text>
+<line x1="80" y1="758" x2="116" y2="758" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ar-blue)"/>
+<text x="124" y="762" fill="#6b7280" font-size="11.5">调用 / 工具执行（通用执行层）</text>
+<line x1="80" y1="774" x2="116" y2="774" stroke="#ea580c" stroke-width="2.4" stroke-dasharray="4,2" marker-end="url(#ar-orange)"/>
+<text x="124" y="778" fill="#6b7280" font-size="11.5">本体语义 / 合规 · HIL 把关</text>
+<rect x="700" y="700" width="550" height="84" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="975.0" y="722" text-anchor="middle" fill="#94a0ad" font-size="10" letter-spacing="1">MULTI-AGENT COLLABORATION · 问草模型 1.0</text>
+<line x1="714" y1="730" x2="1236" y2="730" stroke="#e8ebef" stroke-width="1"/>
+<text x="975.0" y="752" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">图 7-1 · 五大智能体协同架构</text>
+<text x="975.0" y="774" text-anchor="middle" fill="#6b7280" font-size="11">独立服务 + 协同联动（如 草修 → 草碳 修复后评估碳汇）</text>
+</svg>

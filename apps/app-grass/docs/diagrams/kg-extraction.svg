@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1180" width="1080" height="1180">
+<style>text{font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei","SimHei",sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker>
+<marker id="ar-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker>
+<marker id="ar-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#ea580c"/></marker>
+<marker id="ar-slate" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker>
+<marker id="ar-teal" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#0d9488"/></marker>
+<marker id="ar-gray" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#9aa3af"/></marker>
+<filter id="cs" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.6" flood-color="#1f2937" flood-opacity="0.13"/></filter>
+</defs>
+<rect width="1080" height="1180" fill="#ffffff"/>
+<rect x="6" y="6" width="1068" height="1168" rx="14" fill="none" stroke="#eceef1" stroke-width="1.5"/>
+<text x="540.0" y="46" text-anchor="middle" fill="#1f2329" font-size="25" font-weight="700">§5.7 知识抽取管道 · 草业知识图谱四通道构建</text>
+<text x="540.0" y="72" text-anchor="middle" fill="#6b7280" font-size="13.5">结构化导入 + 非结构化抽取 + 规则引擎 + 人审 HIL · 所有写入仅经 ingest-knowledge（HIL）</text>
+<rect x="70" y="100" width="940" height="150" rx="12" fill="#eef4fd" stroke="#9db8ec" stroke-width="1.6" stroke-dasharray="7,4"/>
+<text x="88" y="124" fill="#2f5fd0" font-size="14" font-weight="700">输入 · 多源原料</text>
+<rect x="87.5" y="158" width="290" height="66" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="232.5" y="188.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">结构化</text>
+<text x="232.5" y="206.0" text-anchor="middle" fill="#6b7280" font-size="11">种质库 / 案例库 / 检测库 / 交易流水</text>
+<rect x="395.0" y="158" width="290" height="66" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="540.0" y="188.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">非结构化</text>
+<text x="540.0" y="206.0" text-anchor="middle" fill="#6b7280" font-size="11">SOP / 手册 / 标准 / 专利 / 案例 / 专家访谈</text>
+<rect x="702.5" y="158" width="290" height="66" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="847.5" y="188.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">多模态</text>
+<text x="847.5" y="206.0" text-anchor="middle" fill="#6b7280" font-size="11">草样图像 / 近红外 / 遥感</text>
+<rect x="70" y="290" width="940" height="200" rx="12" fill="#eafaf7" stroke="#8fd9d0" stroke-width="1.6" stroke-dasharray="7,4"/>
+<text x="88" y="314" fill="#0e7c74" font-size="14" font-weight="700">抽取管道 · 四通道</text>
+<rect x="100.0" y="344" width="197.5" height="120" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="100.0" y="344" width="4" height="120" rx="2" fill="#0e8f86"/>
+<text x="198.75" y="401.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">结构化导入</text>
+<text x="198.75" y="419.0" text-anchor="middle" fill="#6b7280" font-size="10.5">Schema 映射 → 对象/关系实例化</text>
+<rect x="327.5" y="344" width="197.5" height="120" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="327.5" y="344" width="4" height="120" rx="2" fill="#0e8f86"/>
+<text x="426.25" y="401.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">文本抽取</text>
+<text x="426.25" y="419.0" text-anchor="middle" fill="#6b7280" font-size="10.5">LLM NER + 关系抽取 + 草业词源对齐</text>
+<rect x="555.0" y="344" width="197.5" height="120" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="555.0" y="344" width="4" height="120" rx="2" fill="#0e8f86"/>
+<text x="653.75" y="401.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">规则引擎</text>
+<text x="653.75" y="419.0" text-anchor="middle" fill="#6b7280" font-size="10.5">阈值/配比/方法学条款 → 逻辑层规则</text>
+<rect x="782.5" y="344" width="197.5" height="120" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="782.5" y="344" width="4" height="120" rx="2" fill="#0e8f86"/>
+<text x="881.25" y="401.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">多模态对齐</text>
+<text x="881.25" y="419.0" text-anchor="middle" fill="#6b7280" font-size="10.5">图谱-理化配对 / 像元-地块挂接</text>
+<rect x="70" y="540" width="940" height="180" rx="12" fill="#fff5ec" stroke="#f0b079" stroke-width="1.6" stroke-dasharray="7,4"/>
+<text x="88" y="564" fill="#c2410c" font-size="14" font-weight="700">质量与审核 · 信任三可</text>
+<rect x="87.5" y="594" width="290" height="90" rx="8" fill="#ffffff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="232.5" y="636.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">冲突检测 + 置信打分</text>
+<text x="232.5" y="654.0" text-anchor="middle" fill="#6b7280" font-size="11">矛盾消解 / 可信度评分</text>
+<rect x="395.0" y="594" width="290" height="90" rx="8" fill="#ffffff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="540.0" y="636.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">专家 HIL 复核</text>
+<text x="540.0" y="654.0" text-anchor="middle" fill="#6b7280" font-size="11">ingest-knowledge 入库闸</text>
+<rect x="702.5" y="594" width="290" height="90" rx="8" fill="#ffffff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="847.5" y="636.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">来源标注</text>
+<text x="847.5" y="654.0" text-anchor="middle" fill="#6b7280" font-size="11">标准号 / 专利号 / 案例ID / 文档段</text>
+<path d="M340.0,802 a200.0,22 0 0,1 400,0 v44 a200.0,22 0 0,1 -400,0 Z" fill="#ecf8f1" stroke="#8fd4b8" stroke-width="1.8" filter="url(#cs)"/>
+<ellipse cx="540.0" cy="802" rx="200.0" ry="22" fill="#ffffff" stroke="#8fd4b8" stroke-width="1.8"/>
+<text x="540.0" y="828.0" text-anchor="middle" fill="#15803d" font-size="17" font-weight="700">草业知识图谱</text>
+<text x="540.0" y="848.0" text-anchor="middle" fill="#15a06b" font-size="11.5">对象 + 关系 + 逻辑层规则 · 来源可查</text>
+<line x1="540.0" y1="250" x2="540.0" y2="288" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="540.0" y1="490" x2="540.0" y2="538" stroke="#0d9488" stroke-width="1.7" marker-end="url(#ar-teal)"/>
+<line x1="540.0" y1="720" x2="540.0" y2="778" stroke="#ea580c" stroke-width="1.7" marker-end="url(#ar-orange)"/>
+<rect x="70" y="900" width="560" height="94" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="86" y="922" fill="#1f2329" font-size="12.5" font-weight="700">图例 · 数据流方向</text>
+<line x1="86" y1="942" x2="122" y2="942" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ar-blue)"/>
+<text x="130" y="946" fill="#6b7280" font-size="11.5">输入采集</text>
+<line x1="86" y1="958" x2="122" y2="958" stroke="#0d9488" stroke-width="2.4" marker-end="url(#ar-teal)"/>
+<text x="130" y="962" fill="#6b7280" font-size="11.5">结构化/语义抽取</text>
+<line x1="86" y1="974" x2="122" y2="974" stroke="#ea580c" stroke-width="2.4" marker-end="url(#ar-orange)"/>
+<text x="130" y="978" fill="#6b7280" font-size="11.5">质量审核 · HIL 入库</text>
+<line x1="86" y1="990" x2="122" y2="990" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ar-green)"/>
+<text x="130" y="994" fill="#6b7280" font-size="11.5">知识图谱沉淀</text>
+<rect x="670" y="900" width="340" height="84" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="840.0" y="922" text-anchor="middle" fill="#94a0ad" font-size="10" letter-spacing="1">KG EXTRACTION PIPELINE</text>
+<line x1="684" y1="930" x2="996" y2="930" stroke="#e8ebef" stroke-width="1"/>
+<text x="840.0" y="952" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">知识抽取管道</text>
+<text x="840.0" y="974" text-anchor="middle" fill="#6b7280" font-size="11">四通道汇聚 → HIL 闸门 → 图谱</text>
+</svg>

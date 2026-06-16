@@ -1,0 +1,10 @@
+{
+  "name": "farmland-asset",
+  "version": "0.1.0",
+  "description": "地块建档/田长/流转/撂荒识别/整治派单",
+  "role": "core",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","hil-gated"],
+  "runtime_workspace": ".farmland-asset",
+  "author": "clife"
+}

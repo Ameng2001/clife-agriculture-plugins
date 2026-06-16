@@ -1,0 +1,10 @@
+{
+  "name": "remote-sensing",
+  "version": "0.1.0",
+  "description": "遥感专项 — 多源影像深度反演与专题图（作物分类/长势/胁迫/退化/变更）",
+  "role": "core",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","kb-dependent","expert-scoped"],
+  "runtime_workspace": ".remote-sensing",
+  "author": "clife"
+}

@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 702" width="1500" height="702">
+<style>text{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;}</style>
+<rect width="1500" height="702" fill="#ffffff"/>
+<text x="750.0" y="44" text-anchor="middle" fill="#2b3a42" font-size="23" font-weight="700">旅程二 · 施工方"矿山 / 盐碱地生态修复全流程"</text>
+<text x="750.0" y="68" text-anchor="middle" fill="#5a6b73" font-size="13">角色：生态修复总包/技术员 | 对应智能体：草修</text>
+<rect x="18" y="78" width="118" height="48" rx="6" fill="#178a77"/>
+<text x="77.0" y="107.0" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">阶段</text>
+<polygon points="136.0,78 338.33333333333337,78 352.33333333333337,102.0 338.33333333333337,126 136.0,126" fill="#1f9b86"/>
+<text x="251.16666666666669" y="107.0" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">立项测算</text>
+<polygon points="360.33333333333337,78 562.6666666666667,78 576.6666666666667,102.0 562.6666666666667,126 360.33333333333337,126 374.33333333333337,102.0" fill="#1f9b86"/>
+<text x="475.50000000000006" y="107.0" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">方案设计</text>
+<polygon points="584.6666666666667,78 787.0000000000001,78 801.0000000000001,102.0 787.0000000000001,126 584.6666666666667,126 598.6666666666667,102.0" fill="#1f9b86"/>
+<text x="699.8333333333334" y="107.0" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">合规校验</text>
+<polygon points="809.0,78 1011.3333333333333,78 1025.3333333333333,102.0 1011.3333333333333,126 809.0,126 823.0,102.0" fill="#1f9b86"/>
+<text x="924.1666666666666" y="107.0" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">施工作业</text>
+<polygon points="1033.3333333333335,78 1235.6666666666667,78 1249.6666666666667,102.0 1235.6666666666667,126 1033.3333333333335,126 1047.3333333333335,102.0" fill="#1f9b86"/>
+<text x="1148.5000000000002" y="107.0" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">验收达标</text>
+<polygon points="1257.6666666666667,78 1460.0,78 1474.0,102.0 1460.0,126 1257.6666666666667,126 1271.6666666666667,102.0" fill="#1f9b86"/>
+<text x="1372.8333333333335" y="107.0" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">管护交付</text>
+<rect x="18" y="126" width="118" height="108" fill="#1f9b86" opacity="0.92"/>
+<text x="77.0" y="185.0" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">用户行动</text>
+<rect x="136.0" y="126" width="222.33333333333334" height="108" fill="#f6f9f9"/>
+<line x1="136.0" y1="126" x2="136.0" y2="234" stroke="#e6ecee" stroke-width="1"/>
+<text x="146.0" y="144" fill="#2b3a42" font-size="11">投标前输入经纬度/地块测算可行性</text>
+<text x="146.0" y="159" fill="#2b3a42" font-size="11">与造价</text>
+<rect x="360.33333333333337" y="126" width="222.33333333333334" height="108" fill="#f6f9f9"/>
+<line x1="360.33333333333337" y1="126" x2="360.33333333333337" y2="234" stroke="#e6ecee" stroke-width="1"/>
+<text x="370.33333333333337" y="144" fill="#2b3a42" font-size="11">中标后生成草种组合+播量+施工步</text>
+<text x="370.33333333333337" y="159" fill="#2b3a42" font-size="11">骤+管护一地一方</text>
+<rect x="584.6666666666667" y="126" width="222.33333333333334" height="108" fill="#f6f9f9"/>
+<line x1="584.6666666666667" y1="126" x2="584.6666666666667" y2="234" stroke="#e6ecee" stroke-width="1"/>
+<text x="594.6666666666667" y="144" fill="#2b3a42" font-size="11">校验乡土草种合规性与施工窗口期</text>
+<rect x="809.0" y="126" width="222.33333333333334" height="108" fill="#f6f9f9"/>
+<line x1="809.0" y1="126" x2="809.0" y2="234" stroke="#e6ecee" stroke-width="1"/>
+<text x="819.0" y="144" fill="#2b3a42" font-size="11">按方案播种/注水/养护，光伏迹地</text>
+<text x="819.0" y="159" fill="#2b3a42" font-size="11">选耐踩踏草</text>
+<rect x="1033.3333333333335" y="126" width="222.33333333333334" height="108" fill="#f6f9f9"/>
+<line x1="1033.3333333333335" y1="126" x2="1033.3333333333335" y2="234" stroke="#e6ecee" stroke-width="1"/>
+<text x="1043.3333333333335" y="144" fill="#2b3a42" font-size="11">对照验收指标自检、整改</text>
+<rect x="1257.6666666666667" y="126" width="222.33333333333334" height="108" fill="#f6f9f9"/>
+<line x1="1257.6666666666667" y1="126" x2="1257.6666666666667" y2="234" stroke="#e6ecee" stroke-width="1"/>
+<text x="1267.6666666666667" y="144" fill="#2b3a42" font-size="11">进入管护期监测，沉淀项目档案</text>
+<line x1="18" y1="234" x2="1482" y2="234" stroke="#e6ecee" stroke-width="1"/>
+<rect x="18" y="234" width="118" height="96" fill="#1f9b86" opacity="0.92"/>
+<text x="77.0" y="287.0" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">触点·能力</text>
+<line x1="136.0" y1="234" x2="136.0" y2="330" stroke="#e6ecee" stroke-width="1"/>
+<text x="146.0" y="252" fill="#2b3a42" font-size="11">草修·生态体检+造价测算</text>
+<line x1="360.33333333333337" y1="234" x2="360.33333333333337" y2="330" stroke="#e6ecee" stroke-width="1"/>
+<text x="370.33333333333337" y="252" fill="#2b3a42" font-size="11">草修·一地一方（本体配比规则+M</text>
+<text x="370.33333333333337" y="267" fill="#2b3a42" font-size="11">L）</text>
+<line x1="584.6666666666667" y1="234" x2="584.6666666666667" y2="330" stroke="#e6ecee" stroke-width="1"/>
+<text x="594.6666666666667" y="252" fill="#2b3a42" font-size="11">草修·乡土合规库+盟市窗口期</text>
+<line x1="809.0" y1="234" x2="809.0" y2="330" stroke="#e6ecee" stroke-width="1"/>
+<text x="819.0" y="252" fill="#2b3a42" font-size="11">草修·特殊立地方案+草机作业参数</text>
+<line x1="1033.3333333333335" y1="234" x2="1033.3333333333335" y2="330" stroke="#e6ecee" stroke-width="1"/>
+<text x="1043.3333333333335" y="252" fill="#2b3a42" font-size="11">草修·验收指标对照</text>
+<line x1="1257.6666666666667" y1="234" x2="1257.6666666666667" y2="330" stroke="#e6ecee" stroke-width="1"/>
+<text x="1267.6666666666667" y="252" fill="#2b3a42" font-size="11">草修·监测评估+项目溯源档案</text>
+<line x1="18" y1="330" x2="1482" y2="330" stroke="#e6ecee" stroke-width="1"/>
+<rect x="18" y="330" width="118" height="84" fill="#1f9b86" opacity="0.92"/>
+<text x="77.0" y="377.0" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">痛点</text>
+<rect x="136.0" y="330" width="222.33333333333334" height="84" fill="#f6f9f9"/>
+<line x1="136.0" y1="330" x2="136.0" y2="414" stroke="#e6ecee" stroke-width="1"/>
+<text x="146.0" y="348" fill="#2b3a42" font-size="11">出方案慢、造价无区间参考</text>
+<rect x="360.33333333333337" y="330" width="222.33333333333334" height="84" fill="#f6f9f9"/>
+<line x1="360.33333333333337" y1="330" x2="360.33333333333337" y2="414" stroke="#e6ecee" stroke-width="1"/>
+<text x="370.33333333333337" y="348" fill="#2b3a42" font-size="11">乡土混播比例拿不准、易返工</text>
+<rect x="584.6666666666667" y="330" width="222.33333333333334" height="84" fill="#f6f9f9"/>
+<line x1="584.6666666666667" y1="330" x2="584.6666666666667" y2="414" stroke="#e6ecee" stroke-width="1"/>
+<text x="594.6666666666667" y="348" fill="#2b3a42" font-size="11">合规风险、窗口期难把握</text>
+<rect x="809.0" y="330" width="222.33333333333334" height="84" fill="#f6f9f9"/>
+<line x1="809.0" y1="330" x2="809.0" y2="414" stroke="#e6ecee" stroke-width="1"/>
+<text x="819.0" y="348" fill="#2b3a42" font-size="11">特殊立地缺成熟做法</text>
+<rect x="1033.3333333333335" y="330" width="222.33333333333334" height="84" fill="#f6f9f9"/>
+<line x1="1033.3333333333335" y1="330" x2="1033.3333333333335" y2="414" stroke="#e6ecee" stroke-width="1"/>
+<text x="1043.3333333333335" y="348" fill="#2b3a42" font-size="11">验收指标不清、怕一次过不了</text>
+<rect x="1257.6666666666667" y="330" width="222.33333333333334" height="84" fill="#f6f9f9"/>
+<line x1="1257.6666666666667" y1="330" x2="1257.6666666666667" y2="414" stroke="#e6ecee" stroke-width="1"/>
+<text x="1267.6666666666667" y="348" fill="#2b3a42" font-size="11">管护无标准、难举证</text>
+<line x1="18" y1="414" x2="1482" y2="414" stroke="#e6ecee" stroke-width="1"/>
+<rect x="18" y="414" width="118" height="108" fill="#1f9b86" opacity="0.92"/>
+<text x="77.0" y="473.0" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">价值介入点</text>
+<line x1="136.0" y1="414" x2="136.0" y2="522" stroke="#e6ecee" stroke-width="1"/>
+<text x="146.0" y="432" fill="#2b3a42" font-size="11">分钟级出立地诊断+造价区间，支撑</text>
+<text x="146.0" y="447" fill="#2b3a42" font-size="11">投标决策</text>
+<line x1="360.33333333333337" y1="414" x2="360.33333333333337" y2="522" stroke="#e6ecee" stroke-width="1"/>
+<text x="370.33333333333337" y="432" fill="#2b3a42" font-size="11">输出可背书的混播配比与施工工艺，</text>
+<text x="370.33333333333337" y="447" fill="#2b3a42" font-size="11">附机理与案例</text>
+<line x1="584.6666666666667" y1="414" x2="584.6666666666667" y2="522" stroke="#e6ecee" stroke-width="1"/>
+<text x="594.6666666666667" y="432" fill="#2b3a42" font-size="11">自动校验乡土合规、给出本盟市最佳</text>
+<text x="594.6666666666667" y="447" fill="#2b3a42" font-size="11">施工窗口</text>
+<line x1="809.0" y1="414" x2="809.0" y2="522" stroke="#e6ecee" stroke-width="1"/>
+<text x="819.0" y="432" fill="#2b3a42" font-size="11">针对光伏/边坡给定制方案与装备参</text>
+<text x="819.0" y="447" fill="#2b3a42" font-size="11">数，HIL复核</text>
+<line x1="1033.3333333333335" y1="414" x2="1033.3333333333335" y2="522" stroke="#e6ecee" stroke-width="1"/>
+<text x="1043.3333333333335" y="432" fill="#2b3a42" font-size="11">列明验收指标与现状差距，给整改建</text>
+<text x="1043.3333333333335" y="447" fill="#2b3a42" font-size="11">议保一次过</text>
+<line x1="1257.6666666666667" y1="414" x2="1257.6666666666667" y2="522" stroke="#e6ecee" stroke-width="1"/>
+<text x="1267.6666666666667" y="432" fill="#2b3a42" font-size="11">形成全过程可溯源工程档案，成果可</text>
+<text x="1267.6666666666667" y="447" fill="#2b3a42" font-size="11">验可复用</text>
+<line x1="18" y1="522" x2="1482" y2="522" stroke="#e6ecee" stroke-width="1"/>
+<rect x="18" y="522" width="118" height="150" fill="#1f9b86" opacity="0.92"/>
+<text x="77.0" y="602.0" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">情绪曲线</text>
+<path d="M248,646 L248,646 L473,619 L697,606 L921,593 L1146,579 L1370,566 L1370,646 Z" fill="#bfe6dd" opacity="0.6"/>
+<polyline points="248,646 473,619 697,606 921,593 1146,579 1370,566" fill="none" stroke="#1f9b86" stroke-width="2.4"/>
+<circle cx="248.16666666666669" cy="646.0" r="14" fill="#FFD23F" stroke="#e5534b" stroke-width="2.2"/>
+<circle cx="243.6866666666667" cy="643.48" r="1.8" fill="#3b2f1a"/>
+<circle cx="252.64666666666668" cy="643.48" r="1.8" fill="#3b2f1a"/>
+<path d="M242.2866666666667,651.5999999999999 Q248.16666666666669,647.4 254.04666666666668,651.5999999999999" stroke="#5a3a1a" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<path d="M241.16666666666669,639.0 L246.0666666666667,641.52" stroke="#3b2f1a" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M255.16666666666669,639.0 L250.26666666666668,641.52" stroke="#3b2f1a" stroke-width="1.4" stroke-linecap="round"/>
+<text x="248" y="664" text-anchor="middle" fill="#5a6b73" font-size="11">焦虑</text>
+<circle cx="472.50000000000006" cy="619.3333333333334" r="14" fill="#FFD23F" stroke="#9aa3af" stroke-width="2.2"/>
+<circle cx="468.02000000000004" cy="616.8133333333334" r="1.8" fill="#3b2f1a"/>
+<circle cx="476.9800000000001" cy="616.8133333333334" r="1.8" fill="#3b2f1a"/>
+<path d="M466.62000000000006,623.2533333333333 L478.38000000000005,623.2533333333333" stroke="#5a3a1a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="473" y="664" text-anchor="middle" fill="#5a6b73" font-size="11">平稳</text>
+<circle cx="696.8333333333334" cy="606.0" r="14" fill="#FFD23F" stroke="#7bc96f" stroke-width="2.2"/>
+<circle cx="692.3533333333334" cy="603.48" r="1.8" fill="#3b2f1a"/>
+<circle cx="701.3133333333334" cy="603.48" r="1.8" fill="#3b2f1a"/>
+<path d="M690.9533333333334,609.2199999999999 Q696.8333333333334,613.0 702.7133333333334,609.2199999999999" stroke="#5a3a1a" stroke-width="2.0" fill="none" stroke-linecap="round"/>
+<text x="697" y="664" text-anchor="middle" fill="#5a6b73" font-size="11">平稳→改善</text>
+<circle cx="921.1666666666666" cy="592.6666666666666" r="14" fill="#FFD23F" stroke="#7bc96f" stroke-width="2.2"/>
+<circle cx="916.6866666666666" cy="590.1466666666666" r="1.8" fill="#3b2f1a"/>
+<circle cx="925.6466666666666" cy="590.1466666666666" r="1.8" fill="#3b2f1a"/>
+<path d="M915.2866666666666,595.8866666666665 Q921.1666666666666,599.6666666666666 927.0466666666666,595.8866666666665" stroke="#5a3a1a" stroke-width="2.0" fill="none" stroke-linecap="round"/>
+<text x="921" y="664" text-anchor="middle" fill="#5a6b73" font-size="11">改善</text>
+<circle cx="1145.5000000000002" cy="579.3333333333334" r="14" fill="#FFD23F" stroke="#2ea043" stroke-width="2.2"/>
+<circle cx="1141.0200000000002" cy="576.8133333333334" r="1.8" fill="#3b2f1a"/>
+<circle cx="1149.9800000000002" cy="576.8133333333334" r="1.8" fill="#3b2f1a"/>
+<path d="M1139.6200000000001,581.8533333333334 Q1145.5000000000002,590.2533333333333 1151.3800000000003,581.8533333333334 Z" fill="#7a3b12"/>
+<text x="1146" y="664" text-anchor="middle" fill="#5a6b73" font-size="11">改善→满意</text>
+<circle cx="1369.8333333333335" cy="566.0" r="14" fill="#FFD23F" stroke="#2ea043" stroke-width="2.2"/>
+<circle cx="1365.3533333333335" cy="563.48" r="1.8" fill="#3b2f1a"/>
+<circle cx="1374.3133333333335" cy="563.48" r="1.8" fill="#3b2f1a"/>
+<path d="M1363.9533333333334,568.52 Q1369.8333333333335,576.92 1375.7133333333336,568.52 Z" fill="#7a3b12"/>
+<text x="1370" y="664" text-anchor="middle" fill="#5a6b73" font-size="11">满意</text>
+<line x1="18" y1="672" x2="1482" y2="672" stroke="#e6ecee" stroke-width="1"/>
+<rect x="18" y="78" width="1464" height="594" fill="none" stroke="#e6ecee" stroke-width="1.4" rx="4"/>
+</svg>

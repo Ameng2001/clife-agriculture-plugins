@@ -1,0 +1,22 @@
+{
+  "type": "domain",
+  "domain": "smart-agriculture",
+  "iteration": 3,
+  "phase": "planning",
+  "created_at": "2026-04-27T00:00:00Z",
+  "updated_at": "2026-04-27T00:00:00Z",
+  "plugins": [
+    "agri-knowledge-base",
+    "field-sensing",
+    "farmland-asset",
+    "soil-care",
+    "precision-fertigation",
+    "crop-growth",
+    "pest-disease",
+    "farm-ops",
+    "supply-chain",
+    "rural-governance",
+    "remote-sensing",
+    "drone-smart-farm"
+  ]
+}

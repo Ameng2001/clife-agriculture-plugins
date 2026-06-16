@@ -1,0 +1,10 @@
+{
+  "name": "agri-knowledge-base",
+  "version": "0.1.0",
+  "description": "农业知识图谱与标准库（土壤/作物/病虫害/农药/气象）",
+  "role": "core",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","kb-dependent"],
+  "runtime_workspace": ".agri-knowledge-base",
+  "author": "clife"
+}

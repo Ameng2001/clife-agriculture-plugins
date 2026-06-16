@@ -1,0 +1,13 @@
+{
+  "type": "plugin",
+  "plugin": "field-sensing",
+  "domain": "smart-agriculture",
+  "target_collection": ".",
+  "target_dir": "field-sensing",
+  "action": "create",
+  "role": "core",
+  "iteration": 1,
+  "phase": "planning",
+  "created_at": "2026-04-27T00:00:00Z",
+  "skills": {}
+}

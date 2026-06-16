@@ -1,0 +1,10 @@
+{
+  "name": "supply-chain",
+  "version": "0.1.0",
+  "description": "育-种-管-收-加-储-销-服 + 溯源 + 价格指数",
+  "role": "add-on",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","kb-dependent","multi-pipeline"],
+  "runtime_workspace": ".supply-chain",
+  "author": "clife"
+}

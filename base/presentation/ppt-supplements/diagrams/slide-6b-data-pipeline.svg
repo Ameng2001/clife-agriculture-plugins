@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 596" width="1280" height="596">
+  <defs>
+    <marker id="arrowA" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrowB" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#10b981"/>
+    </marker>
+    <marker id="arrowC" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowE" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#f97316"/>
+    </marker>
+    <marker id="arrowF" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrowG" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ef4444"/>
+    </marker>
+    <marker id="arrowH" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#6b7280"/>
+    </marker>
+    <filter id="shadowSoft" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadowGlass" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#020617" flood-opacity="0.28"/>
+    </filter>
+    <style>
+    text { font-family: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+    .title { font-size: 30px; font-weight: 700; fill: #111827; }
+    .subtitle { font-size: 14px; font-weight: 500; fill: #6b7280; }
+    .section { font-size: 13px; font-weight: 700; fill: #2563eb; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    .node-title { font-size: 18px; font-weight: 700; fill: #111827; }
+    .node-sub { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .node-type { font-size: 12px; font-weight: 700; fill: #9ca3af; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #6b7280; }
+    .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    </style>
+  </defs>
+  <rect width="1280.0" height="596.0" fill="#ffffff"/>
+  <text x="640.0" y="56" text-anchor="middle" class="title"></text>
+  <rect x="40.0" y="50.0" width="260.0" height="366.0" rx="16.0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="58.0" y="74.0" class="section">数据源</text>
+  <rect x="320.0" y="50.0" width="200.0" height="366.0" rx="16.0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="338.0" y="74.0" class="section">边缘 / 接入</text>
+  <rect x="540.0" y="50.0" width="220.0" height="366.0" rx="16.0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="558.0" y="74.0" class="section">流批管道</text>
+  <rect x="780.0" y="50.0" width="240.0" height="366.0" rx="16.0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="798.0" y="74.0" class="section">数据中台 KIMBALL</text>
+  <rect x="1040.0" y="50.0" width="220.0" height="366.0" rx="16.0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="1058.0" y="74.0" class="section">治理</text>
+  <path d="M 280.0,110.0 L 300.4,110.0 L 319.6,139.0 L 340.0,139.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 280.0,154.0 L 300.4,154.0 L 319.6,139.0 L 340.0,139.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 280.0,198.0 L 300.4,198.0 L 319.6,249.0 L 340.0,249.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 280.0,242.0 L 300.4,242.0 L 319.6,249.0 L 340.0,249.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 280.0,286.0 L 300.4,286.0 L 319.6,249.0 L 340.0,249.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 280.0,330.0 L 300.4,330.0 L 319.6,249.0 L 340.0,249.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 280.0,374.0 L 300.4,374.0 L 319.6,359.0 L 340.0,359.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 500.0,139.0 L 520.4,139.0 L 539.6,136.0 L 560.0,136.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 500.0,249.0 L 520.4,249.0 L 539.6,136.0 L 560.0,136.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 500.0,359.0 L 520.4,359.0 L 539.6,268.0 L 560.0,268.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 650.0,158.0 L 650.0,180.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 740.0,202.0 L 760.4,202.0 L 779.6,114.0 L 800.0,114.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 740.0,268.0 L 760.4,268.0 L 779.6,114.0 L 800.0,114.0" fill="none" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <path d="M 905.0,136.0 L 905.0,144.0" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <path d="M 905.0,188.0 L 905.0,196.0" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <path d="M 905.0,240.0 L 905.0,248.0" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <path d="M 905.0,292.0 L 905.0,312.0" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <rect x="60.0" y="92.0" width="220.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="170.0" y="110.0" text-anchor="middle" class="node-title">卫星 Sentinel/GF/Landsat</text>
+  <rect x="60.0" y="136.0" width="220.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="170.0" y="154.0" text-anchor="middle" class="node-title">无人机 多光谱/LiDAR</text>
+  <rect x="60.0" y="180.0" width="220.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="170.0" y="198.0" text-anchor="middle" class="node-title">田间 IoT 墒情/EC/温度</text>
+  <rect x="60.0" y="224.0" width="220.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="170.0" y="242.0" text-anchor="middle" class="node-title">微气象站</text>
+  <rect x="60.0" y="268.0" width="220.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="170.0" y="286.0" text-anchor="middle" class="node-title">水肥一体机</text>
+  <rect x="60.0" y="312.0" width="220.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="170.0" y="330.0" text-anchor="middle" class="node-title">农机 GPS</text>
+  <rect x="60.0" y="356.0" width="220.0" height="36.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="170.0" y="374.0" text-anchor="middle" class="node-title">业务系统 政务/企业</text>
+  <rect x="340.0" y="114.0" width="160.0" height="50.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="420.0" y="139.0" text-anchor="middle" class="node-title">遥感预处理 定标/校正/配准</text>
+  <rect x="340.0" y="224.0" width="160.0" height="50.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="420.0" y="249.0" text-anchor="middle" class="node-title">LoRa/NB-IoT 网关</text>
+  <rect x="340.0" y="334.0" width="160.0" height="50.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="420.0" y="359.0" text-anchor="middle" class="node-title">企业 ETL</text>
+  <rect x="560.0" y="114.0" width="180.0" height="44.0" rx="10.0" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="650.0" y="136.0" text-anchor="middle" class="node-title">Kafka 消息总线</text>
+  <rect x="560.0" y="180.0" width="180.0" height="44.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="650.0" y="202.0" text-anchor="middle" class="node-title">Flink 流处理</text>
+  <rect x="560.0" y="246.0" width="180.0" height="44.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="650.0" y="268.0" text-anchor="middle" class="node-title">Airflow + dbt 批</text>
+  <rect x="800.0" y="92.0" width="210.0" height="44.0" rx="10.0" fill="#e0e7ff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="905.0" y="114.0" text-anchor="middle" class="node-title">ODS 原始</text>
+  <rect x="800.0" y="144.0" width="210.0" height="44.0" rx="10.0" fill="#e0e7ff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="905.0" y="166.0" text-anchor="middle" class="node-title">DWD 明细 · 维度对齐</text>
+  <rect x="800.0" y="196.0" width="210.0" height="44.0" rx="10.0" fill="#e0e7ff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="905.0" y="218.0" text-anchor="middle" class="node-title">DWS 周月聚合</text>
+  <rect x="800.0" y="248.0" width="210.0" height="44.0" rx="10.0" fill="#e0e7ff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="905.0" y="270.0" text-anchor="middle" class="node-title">ADS 应用主题</text>
+  <rect x="800.0" y="312.0" width="210.0" height="70.0" rx="10.0" fill="#fef3c7" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="905.0" y="347.0" text-anchor="middle" class="node-title">场景应用 / 训练 / RAG</text>
+  <rect x="1060.0" y="114.0" width="180.0" height="50.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1150.0" y="139.0" text-anchor="middle" class="node-title">DataHub 元数据</text>
+  <rect x="1060.0" y="180.0" width="180.0" height="50.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1150.0" y="205.0" text-anchor="middle" class="node-title">数据授权</text>
+  <rect x="1060.0" y="246.0" width="180.0" height="50.0" rx="10.0" fill="#ffffff" stroke="#1e40af" stroke-width="1.8" filter="url(#shadowSoft)"/>
+  <text x="1150.0" y="271.0" text-anchor="middle" class="node-title">隐私计算</text>
+  <line x1="1158.0" y1="518.0" x2="1188.0" y2="518.0" stroke="#f97316" stroke-width="2.4" marker-end="url(#arrowE)"/>
+  <text x="1198.0" y="522.0" class="legend">数据流</text>
+  <line x1="1158.0" y1="540.0" x2="1188.0" y2="540.0" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowC)"/>
+  <text x="1198.0" y="544.0" class="legend">分层加工</text>
+</svg>

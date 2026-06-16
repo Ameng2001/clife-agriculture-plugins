@@ -1,0 +1,10 @@
+{
+  "name": "rural-governance",
+  "version": "0.1.0",
+  "description": "人产地村政统一 + 补贴匹配 + 政务报表",
+  "role": "add-on",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","hil-gated","expert-scoped"],
+  "runtime_workspace": ".rural-governance",
+  "author": "clife"
+}

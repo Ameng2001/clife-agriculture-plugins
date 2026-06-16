@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1240" width="1000" height="1240">
+<style>text{font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei","SimHei",sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker>
+<marker id="ar-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker>
+<marker id="ar-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#ea580c"/></marker>
+<marker id="ar-slate" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker>
+<marker id="ar-teal" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#0d9488"/></marker>
+<marker id="ar-gray" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#9aa3af"/></marker>
+<filter id="cs" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.6" flood-color="#1f2937" flood-opacity="0.13"/></filter>
+</defs>
+<rect width="1000" height="1240" fill="#ffffff"/>
+<rect x="6" y="6" width="988" height="1228" rx="14" fill="none" stroke="#eceef1" stroke-width="1.5"/>
+<text x="500.0" y="46" text-anchor="middle" fill="#1f2329" font-size="25" font-weight="700">草育 · 智能育种平台端到端流程</text>
+<text x="500.0" y="72" text-anchor="middle" fill="#6b7280" font-size="13.5">目标性状驱动 · 本体检索 · GS全基因组选择 · 专家HIL复核 · 试验回流闭环</text>
+<rect x="350.0" y="110" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="110" width="4" height="54" rx="2" fill="#5b6675"/>
+<text x="500.0" y="134.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">育种人员输入目标性状</text>
+<text x="500.0" y="152.0" text-anchor="middle" fill="#6b7280" font-size="10.5">耐盐碱 / 高蛋白 / 抗旱</text>
+<rect x="350.0" y="198" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="198" width="4" height="54" rx="2" fill="#2f5fd0"/>
+<text x="500.0" y="222.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">本体检索:种质资源 + 已审定品种库</text>
+<text x="500.0" y="240.0" text-anchor="middle" fill="#6b7280" font-size="10.5">问草数智本体对象层</text>
+<rect x="350.0" y="286" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="286" width="4" height="54" rx="2" fill="#2f5fd0"/>
+<text x="500.0" y="310.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">问草本体大模型</text>
+<text x="500.0" y="328.0" text-anchor="middle" fill="#6b7280" font-size="10.5">性状对比 + GxE 关联分析</text>
+<rect x="350.0" y="374" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="374" width="4" height="54" rx="2" fill="#2f5fd0"/>
+<text x="500.0" y="398.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">草种芯片化模型</text>
+<text x="500.0" y="416.0" text-anchor="middle" fill="#6b7280" font-size="10.5">GS 全基因组选择 + 表型预测</text>
+<line x1="500" y1="164" x2="500" y2="198" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="500" y1="252" x2="500" y2="286" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="500" y1="340" x2="500" y2="374" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<polygon points="500,428 590,480 500,532 410,480" fill="#fff5ec" stroke="#e07a2c" stroke-width="1.6" filter="url(#cs)"/>
+<text x="500" y="478" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">优势性状达标?</text>
+<text x="500" y="495" text-anchor="middle" fill="#7c5a3a" font-size="10">杂交组合推荐</text>
+<line x1="500" y1="428" x2="500" y2="428" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<rect x="350.0" y="572" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="572" width="4" height="54" rx="2" fill="#e07a2c"/>
+<text x="500.0" y="596.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">HIL:育种专家复核组合与机理</text>
+<text x="500.0" y="614.0" text-anchor="middle" fill="#6b7280" font-size="10.5">人在回路 · 机理可解释</text>
+<rect x="471.0" y="544.0" width="58" height="18" rx="3" fill="#ffffff" stroke="#9db8ec" stroke-width="1"/>
+<text x="500" y="558.0" text-anchor="middle" fill="#2f5fd0" font-size="11" font-weight="700">是 · 达标</text>
+<line x1="500" y1="532" x2="500" y2="572" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<polygon points="500,616 582,664 500,712 418,664" fill="#fff5ec" stroke="#e07a2c" stroke-width="1.6" filter="url(#cs)"/>
+<text x="500" y="662" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">专家通过?</text>
+<line x1="500" y1="626" x2="500" y2="616" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<rect x="350.0" y="752" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="752" width="4" height="54" rx="2" fill="#2f5fd0"/>
+<text x="500.0" y="776.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">输出杂交设计方案 + 审定材料清单</text>
+<text x="500.0" y="794.0" text-anchor="middle" fill="#6b7280" font-size="10.5">可执行育种设计</text>
+<rect x="471.0" y="724.0" width="58" height="18" rx="3" fill="#ffffff" stroke="#9db8ec" stroke-width="1"/>
+<text x="500" y="738.0" text-anchor="middle" fill="#2f5fd0" font-size="11" font-weight="700">是 · 通过</text>
+<line x1="500" y1="712" x2="500" y2="752" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<rect x="350.0" y="840" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="840" width="4" height="54" rx="2" fill="#15a06b"/>
+<text x="500.0" y="864.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">区域适应性试验数据回流</text>
+<text x="500.0" y="882.0" text-anchor="middle" fill="#6b7280" font-size="10.5">多盟市 · 多年次</text>
+<line x1="500" y1="806" x2="500" y2="840" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<rect x="350.0" y="928" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="928" width="4" height="54" rx="2" fill="#15a06b"/>
+<text x="500.0" y="952.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">闭环:更新种质库与表型-基因型知识</text>
+<text x="500.0" y="970.0" text-anchor="middle" fill="#6b7280" font-size="10.5">回写问草本体</text>
+<line x1="500" y1="894" x2="500" y2="928" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<polyline points="350.0,955.0 292.0,955.0 292.0,225.0 350.0,225.0" fill="none" stroke="#16a34a" stroke-width="1.7" stroke-dasharray="7,4" marker-end="url(#ar-green)"/>
+<rect x="271.0" y="552.0" width="42" height="18" rx="3" fill="#ffffff" stroke="#8fd4b8" stroke-width="1"/>
+<text x="292.0" y="566.0" text-anchor="middle" fill="#15a06b" font-size="11" font-weight="700">数据回流</text>
+<polyline points="590,480 708.0,480 708.0,313.0 650.0,313.0" fill="none" stroke="#ea580c" stroke-width="1.7" stroke-dasharray="5,3" marker-end="url(#ar-orange)"/>
+<rect x="591.0" y="455" width="66" height="18" rx="3" fill="#ffffff" stroke="#f0b079" stroke-width="1"/>
+<text x="624" y="469" text-anchor="middle" fill="#c2410c" font-size="11" font-weight="700">否 · 未达标</text>
+<polyline points="582,664 674.0,664 674.0,294 650.0,294" fill="none" stroke="#ea580c" stroke-width="1.7" stroke-dasharray="5,3" marker-end="url(#ar-orange)"/>
+<rect x="579.0" y="639" width="66" height="18" rx="3" fill="#ffffff" stroke="#f0b079" stroke-width="1"/>
+<text x="612" y="653" text-anchor="middle" fill="#c2410c" font-size="11" font-weight="700">否 · 未通过</text>
+<rect x="40" y="1090" width="230" height="78" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="56" y="1112" fill="#1f2329" font-size="12.5" font-weight="700">图例</text>
+<line x1="56" y1="1132" x2="92" y2="1132" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ar-blue)"/>
+<text x="100" y="1136" fill="#6b7280" font-size="11.5">主流程</text>
+<line x1="56" y1="1148" x2="92" y2="1148" stroke="#16a34a" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#ar-green)"/>
+<text x="100" y="1152" fill="#6b7280" font-size="11.5">闭环回流</text>
+<line x1="56" y1="1164" x2="92" y2="1164" stroke="#ea580c" stroke-width="2.4" stroke-dasharray="5,3" marker-end="url(#ar-orange)"/>
+<text x="100" y="1168" fill="#6b7280" font-size="11.5">返工/分支</text>
+<rect x="300" y="1064" width="660" height="98" rx="10" fill="#fff7ee" stroke="#f0a868" stroke-width="1.6"/>
+<text x="318" y="1090" fill="#c2410c" font-size="14" font-weight="700">信任三可落地 · 草育智能育种</text>
+<text x="318" y="1114" fill="#7c5a3a" font-size="11.5">来源可查:性状 / 品种结论附种质库与文献出处,GxE 关联可点开依据</text>
+<text x="318" y="1134" fill="#7c5a3a" font-size="11.5">过程可溯:杂交组合推荐保留机理链与 GS 全基因组计算轨迹,全程留痕</text>
+<text x="318" y="1154" fill="#7c5a3a" font-size="11.5">结果可验:区域适应性试验数据回流验证表型预测,持续校准模型形成闭环</text>
+</svg>

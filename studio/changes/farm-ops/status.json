@@ -1,0 +1,13 @@
+{
+  "type": "plugin",
+  "plugin": "farm-ops",
+  "domain": "smart-agriculture",
+  "target_collection": ".",
+  "target_dir": "farm-ops",
+  "action": "create",
+  "role": "add-on",
+  "iteration": 1,
+  "phase": "planning",
+  "created_at": "2026-04-27T00:00:00Z",
+  "skills": {}
+}

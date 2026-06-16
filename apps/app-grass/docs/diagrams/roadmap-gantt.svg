@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 720" width="1500" height="720">
+<style>text{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;}</style>
+<rect width="1500" height="720" fill="#ffffff"/>
+<text x="750.0" y="46" text-anchor="middle" fill="#1f2329" font-size="24" font-weight="700">问草大模型 1.0 · 三期建设路线甘特图</text>
+<text x="750.0" y="72" text-anchor="middle" fill="#5a6b73" font-size="13">2026.06 启动（方案评审通过）→ 2026.07 首发 → 2026.12 数据集验收 → 2027.07 备案与产业输出</text>
+<line x1="150" y1="138" x2="150" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="150" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">2026.06</text>
+<line x1="244" y1="138" x2="244" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="244" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">07</text>
+<line x1="337" y1="138" x2="337" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="337" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">08</text>
+<line x1="431" y1="138" x2="431" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="431" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">09</text>
+<line x1="524" y1="138" x2="524" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="524" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">10</text>
+<line x1="618" y1="138" x2="618" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="618" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">11</text>
+<line x1="711" y1="138" x2="711" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="711" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">2026.12</text>
+<line x1="805" y1="138" x2="805" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="805" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">2027.01</text>
+<line x1="899" y1="138" x2="899" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="899" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">02</text>
+<line x1="992" y1="138" x2="992" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="992" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">03</text>
+<line x1="1086" y1="138" x2="1086" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="1086" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">04</text>
+<line x1="1179" y1="138" x2="1179" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="1179" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">05</text>
+<line x1="1273" y1="138" x2="1273" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="1273" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">06</text>
+<line x1="1366" y1="138" x2="1366" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="1366" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">2027.07</text>
+<line x1="1460" y1="138" x2="1460" y2="630" stroke="#eef1f4" stroke-width="1"/>
+<text x="1460" y="132" text-anchor="middle" fill="#8a94a0" font-size="10.5">08</text>
+<rect x="150" y="150" width="137" height="466" fill="#eef4fd" opacity="0.6"/>
+<rect x="287" y="150" width="468" height="466" fill="#eafaf7" opacity="0.6"/>
+<rect x="805" y="150" width="605" height="466" fill="#ecf8f1" opacity="0.6"/>
+<rect x="150" y="156" width="66" height="34" rx="6" fill="#2f6bd6"/>
+<text x="158" y="178" fill="#ffffff" font-size="12" font-weight="600">启动准备：立项/专班/数据授权/算力·底座就位</text>
+<rect x="162" y="202" width="115" height="34" rx="6" fill="#2f6bd6"/>
+<text x="170" y="224" fill="#ffffff" font-size="12" font-weight="600">一期·底座特化 + 本体冷启(复用clife+蒙草资产)</text>
+<rect x="194" y="248" width="90" height="34" rx="6" fill="#2f6bd6"/>
+<text x="202" y="270" fill="#ffffff" font-size="12" font-weight="600">一期·五大智能体 MVP 集成(首发版)</text>
+<rect x="178" y="294" width="100" height="34" rx="6" fill="#2f6bd6"/>
+<text x="186" y="316" fill="#ffffff" font-size="12" font-weight="600">一期·高质量数据集 v1</text>
+<rect x="290" y="340" width="418" height="34" rx="6" fill="#0e8f86"/>
+<text x="298" y="362" fill="#ffffff" font-size="12" font-weight="600">二期·模型矩阵全量训练 + 本地化</text>
+<rect x="337" y="386" width="371" height="34" rx="6" fill="#0e8f86"/>
+<text x="345" y="408" fill="#ffffff" font-size="12" font-weight="600">二期·平台功能完善</text>
+<rect x="431" y="432" width="315" height="34" rx="6" fill="#0e8f86"/>
+<text x="439" y="454" fill="#ffffff" font-size="12" font-weight="600">二期·数据集确权登记</text>
+<rect x="805" y="478" width="371" height="34" rx="6" fill="#15a06b"/>
+<text x="813" y="500" fill="#ffffff" font-size="12" font-weight="600">三期·RLHF 对齐 + 安全红队</text>
+<rect x="992" y="524" width="371" height="34" rx="6" fill="#15a06b"/>
+<text x="1000" y="546" fill="#ffffff" font-size="12" font-weight="600">三期·网信办备案 + 安全评估</text>
+<rect x="1179" y="570" width="231" height="34" rx="6" fill="#15a06b"/>
+<text x="1187" y="592" fill="#ffffff" font-size="12" font-weight="600">三期·产业输出启动</text>
+<line x1="287" y1="150" x2="287" y2="624" stroke="#2f6bd6" stroke-width="1.6" stroke-dasharray="5,3"/>
+<polygon points="287,629 296,638 287,647 278,638" fill="#2f6bd6"/>
+<text x="287" y="668" text-anchor="middle" fill="#2f6bd6" font-size="12" font-weight="700">M1 · 1.0 首发版</text>
+<line x1="755" y1="150" x2="755" y2="624" stroke="#0e8f86" stroke-width="1.6" stroke-dasharray="5,3"/>
+<polygon points="755,629 764,638 755,647 746,638" fill="#0e8f86"/>
+<text x="755" y="668" text-anchor="middle" fill="#0e8f86" font-size="12" font-weight="700">M2 · 数据集验收</text>
+<line x1="1410" y1="150" x2="1410" y2="624" stroke="#15a06b" stroke-width="1.6" stroke-dasharray="5,3"/>
+<polygon points="1410,629 1419,638 1410,647 1401,638" fill="#15a06b"/>
+<text x="1410" y="668" text-anchor="middle" fill="#15a06b" font-size="12" font-weight="700">M3 · 备案+产业输出</text>
+<rect x="150" y="676" width="20" height="13" rx="3" fill="#2f6bd6"/>
+<text x="176" y="687" fill="#5a6b73" font-size="12">一期 · 发布冲刺(2026.06–07)</text>
+<rect x="480" y="676" width="20" height="13" rx="3" fill="#0e8f86"/>
+<text x="506" y="687" fill="#5a6b73" font-size="12">二期 · 能力补全(至 2026.12)</text>
+<rect x="810" y="676" width="20" height="13" rx="3" fill="#15a06b"/>
+<text x="836" y="687" fill="#5a6b73" font-size="12">三期 · 备案与产业输出(至 2027.07)</text>
+<text x="162" y="148" text-anchor="middle" fill="#c2410c" font-size="11" font-weight="700">▲ 当前(2026.06 启动)</text>
+</svg>

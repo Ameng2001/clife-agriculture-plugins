@@ -1,0 +1,10 @@
+{
+  "name": "pest-disease",
+  "version": "0.1.0",
+  "description": "病虫草害识别/预警 + 用药决策 + 合规校验",
+  "role": "core",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","hil-gated","kb-dependent","multi-pipeline","expert-scoped"],
+  "runtime_workspace": ".pest-disease",
+  "author": "clife"
+}

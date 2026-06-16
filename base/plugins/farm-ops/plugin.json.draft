@@ -1,0 +1,10 @@
+{
+  "name": "farm-ops",
+  "version": "0.1.0",
+  "description": "农事派工/农机调度/SOP 合规/作业回执",
+  "role": "add-on",
+  "domain": "smart-agriculture",
+  "traits": ["stateful","hil-gated"],
+  "runtime_workspace": ".farm-ops",
+  "author": "clife"
+}

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 820" width="1700" height="820">
+<style>text{font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei","SimHei",sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker>
+<marker id="ar-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker>
+<marker id="ar-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#ea580c"/></marker>
+<marker id="ar-slate" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker>
+<marker id="ar-teal" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#0d9488"/></marker>
+<marker id="ar-gray" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#9aa3af"/></marker>
+<filter id="cs" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.6" flood-color="#1f2937" flood-opacity="0.13"/></filter>
+</defs>
+<rect width="1700" height="820" fill="#ffffff"/>
+<rect x="6" y="6" width="1688" height="808" rx="14" fill="none" stroke="#eceef1" stroke-width="1.5"/>
+<text x="850.0" y="46" text-anchor="middle" fill="#1f2329" font-size="25" font-weight="700">数据采集五层架构</text>
+<text x="850.0" y="72" text-anchor="middle" fill="#6b7280" font-size="13.5">边缘 - 传输 - 接入 - 处理 - 存储 · 流批一体 · 《问草模型1.0》§4.9</text>
+<rect x="60.0" y="110" width="279.2" height="560" rx="12" fill="#f4f6f8" stroke="#c2c9d2" stroke-width="1.6" stroke-dasharray="7,4"/>
+<text x="78.0" y="134" fill="#475569" font-size="14" font-weight="700">边缘层</text>
+<rect x="78.0" y="213.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="199.6" y="253.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">IoT网关</text>
+<text x="199.6" y="271.0" text-anchor="middle" fill="#6b7280" font-size="11">阈值过滤/补点/单位归一</text>
+<rect x="78.0" y="319.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="199.6" y="359.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">遥感预处理</text>
+<text x="199.6" y="377.0" text-anchor="middle" fill="#6b7280" font-size="11">云检测/几何配准/亚像元</text>
+<rect x="78.0" y="425.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="199.6" y="465.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">装备端</text>
+<text x="199.6" y="483.0" text-anchor="middle" fill="#6b7280" font-size="11">作业回执轻量缓存</text>
+<rect x="78.0" y="531.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="199.6" y="571.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">移动端</text>
+<text x="199.6" y="589.0" text-anchor="middle" fill="#6b7280" font-size="11">草样图像压缩/EXIF定位</text>
+<line x1="343.2" y1="390.0" x2="381.2" y2="390.0" stroke="#64748b" stroke-width="1.7" marker-end="url(#ar-slate)"/>
+<rect x="385.2" y="110" width="279.2" height="560" rx="12" fill="#eafaf7" stroke="#8fd9d0" stroke-width="1.6" stroke-dasharray="7,4"/>
+<text x="403.2" y="134" fill="#0e7c74" font-size="14" font-weight="700">传输层</text>
+<rect x="403.2" y="266.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#bfe7e1" stroke-width="1.4" filter="url(#cs)"/>
+<text x="524.8" y="306.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">MQTT</text>
+<text x="524.8" y="324.0" text-anchor="middle" fill="#6b7280" font-size="11">IoT 低功耗时序</text>
+<rect x="403.2" y="372.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#bfe7e1" stroke-width="1.4" filter="url(#cs)"/>
+<text x="524.8" y="412.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">HTTP/REST</text>
+<text x="524.8" y="430.0" text-anchor="middle" fill="#6b7280" font-size="11">遥感/气象/政务 API</text>
+<rect x="403.2" y="478.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#bfe7e1" stroke-width="1.4" filter="url(#cs)"/>
+<text x="524.8" y="518.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">gRPC</text>
+<text x="524.8" y="536.0" text-anchor="middle" fill="#6b7280" font-size="11">装备/快检仪 高频回执</text>
+<line x1="668.4" y1="390.0" x2="706.4" y2="390.0" stroke="#0d9488" stroke-width="1.7" marker-end="url(#ar-teal)"/>
+<rect x="710.4" y="110" width="279.2" height="560" rx="12" fill="#fff5ec" stroke="#f0b079" stroke-width="1.6" stroke-dasharray="7,4"/>
+<text x="728.4" y="134" fill="#c2410c" font-size="14" font-weight="700">接入层</text>
+<rect x="728.4" y="319.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="850.0" y="359.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">Kafka</text>
+<text x="850.0" y="377.0" text-anchor="middle" fill="#6b7280" font-size="11">多主题分流</text>
+<rect x="728.4" y="425.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#f5d3b0" stroke-width="1.4" filter="url(#cs)"/>
+<text x="850.0" y="465.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">Flink CDC</text>
+<text x="850.0" y="483.0" text-anchor="middle" fill="#6b7280" font-size="11">业务库变更捕获</text>
+<line x1="993.5999999999999" y1="390.0" x2="1031.6" y2="390.0" stroke="#ea580c" stroke-width="1.7" marker-end="url(#ar-orange)"/>
+<rect x="1035.6" y="110" width="279.2" height="560" rx="12" fill="#ecf8f1" stroke="#8fd4b8" stroke-width="1.6" stroke-dasharray="7,4"/>
+<text x="1053.6" y="134" fill="#15a06b" font-size="14" font-weight="700">处理层 · 流批一体</text>
+<rect x="1053.6" y="319.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#c4e7d5" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1175.1999999999998" y="359.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">流</text>
+<text x="1175.1999999999998" y="377.0" text-anchor="middle" fill="#6b7280" font-size="11">灾害秒级告警/长势10min-1h</text>
+<rect x="1053.6" y="425.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#c4e7d5" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1175.1999999999998" y="465.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">批</text>
+<text x="1175.1999999999998" y="483.0" text-anchor="middle" fill="#6b7280" font-size="11">日级质检/月级聚合/本体实例化</text>
+<line x1="1318.8" y1="390.0" x2="1356.8" y2="390.0" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<rect x="1360.8" y="110" width="279.2" height="560" rx="12" fill="#eef4fd" stroke="#9db8ec" stroke-width="1.6" stroke-dasharray="7,4"/>
+<text x="1378.8" y="134" fill="#2f5fd0" font-size="14" font-weight="700">存储层 = 本体承载</text>
+<rect x="1378.8" y="213.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1500.3999999999999" y="253.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">PostgreSQL+PostGIS</text>
+<text x="1500.3999999999999" y="271.0" text-anchor="middle" fill="#6b7280" font-size="11">结构化/空间</text>
+<rect x="1378.8" y="319.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1500.3999999999999" y="359.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">ClickHouse</text>
+<text x="1500.3999999999999" y="377.0" text-anchor="middle" fill="#6b7280" font-size="11">时序 遥感/IoT</text>
+<rect x="1378.8" y="425.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1500.3999999999999" y="465.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">对象存储</text>
+<text x="1500.3999999999999" y="483.0" text-anchor="middle" fill="#6b7280" font-size="11">影像/光谱/VCF</text>
+<rect x="1378.8" y="531.0" width="243.2" height="86" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1500.3999999999999" y="571.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">Neo4j图 + Milvus向量</text>
+<text x="1500.3999999999999" y="589.0" text-anchor="middle" fill="#6b7280" font-size="11">图谱/向量</text>
+<rect x="60" y="694" width="640" height="110" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="76" y="716" fill="#1f2329" font-size="12.5" font-weight="700">图例</text>
+<line x1="76" y1="736" x2="112" y2="736" stroke="#64748b" stroke-width="2.4" marker-end="url(#ar-slate)"/>
+<text x="120" y="740" fill="#6b7280" font-size="11.5">边缘层：就近降噪降量</text>
+<line x1="76" y1="752" x2="112" y2="752" stroke="#0d9488" stroke-width="2.4" marker-end="url(#ar-teal)"/>
+<text x="120" y="756" fill="#6b7280" font-size="11.5">传输层：MQTT/HTTP/gRPC</text>
+<line x1="76" y1="768" x2="112" y2="768" stroke="#ea580c" stroke-width="2.4" marker-end="url(#ar-orange)"/>
+<text x="120" y="772" fill="#6b7280" font-size="11.5">接入层：Kafka/Flink CDC</text>
+<line x1="76" y1="784" x2="112" y2="784" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ar-green)"/>
+<text x="120" y="788" fill="#6b7280" font-size="11.5">处理层：流批一体</text>
+<line x1="76" y1="800" x2="112" y2="800" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ar-blue)"/>
+<text x="120" y="804" fill="#6b7280" font-size="11.5">存储层：本体承载</text>
+<rect x="1140" y="694" width="500" height="118" rx="10" fill="#fff7ee" stroke="#f0a868" stroke-width="1.6"/>
+<text x="1158" y="720" fill="#c2410c" font-size="14" font-weight="700">关键设计</text>
+<text x="1158" y="744" fill="#7c5a3a" font-size="11.5">① 边缘预处理就近降噪降量</text>
+<text x="1158" y="764" fill="#7c5a3a" font-size="11.5">② 流批一体：灾害&lt;1min / 长势10min-1h / 日级质检 / 月级聚合</text>
+<text x="1158" y="784" fill="#7c5a3a" font-size="11.5">③ 数据质量闸：缺失&gt;5% 触发降级响应</text>
+<text x="1158" y="804" fill="#7c5a3a" font-size="11.5">④ 数据授权与最小化共享，满足出域与备案要求</text>
+</svg>

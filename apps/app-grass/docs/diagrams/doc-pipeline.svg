@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 760" width="1480" height="760">
+<style>text{font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei","SimHei",sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker>
+<marker id="ar-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker>
+<marker id="ar-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#ea580c"/></marker>
+<marker id="ar-slate" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker>
+<marker id="ar-teal" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#0d9488"/></marker>
+<marker id="ar-gray" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#9aa3af"/></marker>
+<filter id="cs" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.6" flood-color="#1f2937" flood-opacity="0.13"/></filter>
+</defs>
+<rect width="1480" height="760" fill="#ffffff"/>
+<rect x="6" y="6" width="1468" height="748" rx="14" fill="none" stroke="#eceef1" stroke-width="1.5"/>
+<text x="740.0" y="46" text-anchor="middle" fill="#1f2329" font-size="25" font-weight="700">§7.5 RAG 文档处理管道 · 双路并行（向量索引 + 知识图谱）</text>
+<text x="740.0" y="72" text-anchor="middle" fill="#6b7280" font-size="13.5">多源文档解析后分两支：分块→Embedding→多路索引，及本体实体抽取→知识图谱 Neo4j</text>
+<rect x="70" y="300" width="200" height="104" rx="8" fill="#ffffff" stroke="#dde2e8" stroke-width="1.4" filter="url(#cs)"/>
+<text x="170.0" y="349.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">多源文档</text>
+<text x="170.0" y="367.0" text-anchor="middle" fill="#6b7280" font-size="11">图像 / 光谱 / 遥感</text>
+<rect x="330" y="300" width="200" height="104" rx="8" fill="#ffffff" stroke="#d4e1f7" stroke-width="1.4" filter="url(#cs)"/>
+<text x="430.0" y="349.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">解析</text>
+<text x="430.0" y="367.0" text-anchor="middle" fill="#6b7280" font-size="11">OCR / 版式 / 表格 / 多模态</text>
+<line x1="270" y1="352.0" x2="328" y2="352.0" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<rect x="600" y="130" width="200" height="104" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="600" y="130" width="4" height="104" rx="2" fill="#0e8f86"/>
+<text x="700.0" y="179.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">分块</text>
+<text x="700.0" y="197.0" text-anchor="middle" fill="#6b7280" font-size="10.5">语义 + 层级（标准→章→条）</text>
+<rect x="850" y="130" width="200" height="104" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="850" y="130" width="4" height="104" rx="2" fill="#0e8f86"/>
+<text x="950.0" y="179.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">Embedding</text>
+<text x="950.0" y="197.0" text-anchor="middle" fill="#6b7280" font-size="10.5">BGE-M3 / 多模态编码器</text>
+<rect x="1100" y="120" width="240" height="124" rx="8" fill="#ffffff" stroke="#c4e7d5" stroke-width="1.4" filter="url(#cs)"/>
+<text x="1220.0" y="179.0" text-anchor="middle" fill="#1f2329" font-size="15" font-weight="700">多路索引</text>
+<text x="1220.0" y="197.0" text-anchor="middle" fill="#6b7280" font-size="11">Milvus向量 + BM25 + 图谱 + SQL</text>
+<polyline points="530,331.2 560,331.2 560,182.0 598,182.0" fill="none" stroke="#0d9488" stroke-width="1.7" stroke-dasharray="" marker-end="url(#ar-teal)"/>
+<line x1="800" y1="182.0" x2="848" y2="182.0" stroke="#0d9488" stroke-width="1.7" marker-end="url(#ar-teal)"/>
+<line x1="1050" y1="182.0" x2="1098" y2="182.0" stroke="#16a34a" stroke-width="1.7" marker-end="url(#ar-green)"/>
+<rect x="595.0" y="145.0" width="50" height="18" rx="3" fill="#ffffff" stroke="#8fd9d0" stroke-width="1"/>
+<text x="620" y="159.0" text-anchor="middle" fill="#0e7c74" font-size="11" font-weight="700">向量检索支</text>
+<rect x="600" y="470" width="200" height="104" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="600" y="470" width="4" height="104" rx="2" fill="#e07a2c"/>
+<text x="700.0" y="519.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">本体实体抽取</text>
+<text x="700.0" y="537.0" text-anchor="middle" fill="#6b7280" font-size="10.5">对象 / 关系 / 规则</text>
+<path d="M850,490 a120.0,20 0 0,1 240,0 v64 a120.0,20 0 0,1 -240,0 Z" fill="#fff5ec" stroke="#f0b079" stroke-width="1.8" filter="url(#cs)"/>
+<ellipse cx="970.0" cy="490" rx="120.0" ry="20" fill="#ffffff" stroke="#f0b079" stroke-width="1.8"/>
+<text x="970.0" y="524.0" text-anchor="middle" fill="#c2410c" font-size="16" font-weight="700">知识图谱 Neo4j</text>
+<text x="970.0" y="544.0" text-anchor="middle" fill="#c2410c" font-size="11">实体 + 关系 + 逻辑层规则</text>
+<polyline points="530,372.8 560,372.8 560,522.0 598,522.0" fill="none" stroke="#ea580c" stroke-width="1.7" stroke-dasharray="" marker-end="url(#ar-orange)"/>
+<line x1="800" y1="522.0" x2="848" y2="522.0" stroke="#ea580c" stroke-width="1.7" marker-end="url(#ar-orange)"/>
+<rect x="595.0" y="485.0" width="50" height="18" rx="3" fill="#ffffff" stroke="#f0b079" stroke-width="1"/>
+<text x="620" y="499.0" text-anchor="middle" fill="#c2410c" font-size="11" font-weight="700">知识图谱支</text>
+<rect x="70" y="650" width="600" height="94" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="86" y="672" fill="#1f2329" font-size="12.5" font-weight="700">图例 · 双路处理流</text>
+<line x1="86" y1="692" x2="122" y2="692" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ar-blue)"/>
+<text x="130" y="696" fill="#6b7280" font-size="11.5">文档解析</text>
+<line x1="86" y1="708" x2="122" y2="708" stroke="#0d9488" stroke-width="2.4" marker-end="url(#ar-teal)"/>
+<text x="130" y="712" fill="#6b7280" font-size="11.5">分块 / Embedding</text>
+<line x1="86" y1="724" x2="122" y2="724" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ar-green)"/>
+<text x="130" y="728" fill="#6b7280" font-size="11.5">多路索引落库</text>
+<line x1="86" y1="740" x2="122" y2="740" stroke="#ea580c" stroke-width="2.4" marker-end="url(#ar-orange)"/>
+<text x="130" y="744" fill="#6b7280" font-size="11.5">实体抽取 → 图谱</text>
+<rect x="1040" y="650" width="370" height="84" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="1225.0" y="672" text-anchor="middle" fill="#94a0ad" font-size="10" letter-spacing="1">RAG DOC PIPELINE</text>
+<line x1="1054" y1="680" x2="1396" y2="680" stroke="#e8ebef" stroke-width="1"/>
+<text x="1225.0" y="702" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">文档处理管道</text>
+<text x="1225.0" y="724" text-anchor="middle" fill="#6b7280" font-size="11">解析分叉：向量索引 + 知识图谱</text>
+</svg>

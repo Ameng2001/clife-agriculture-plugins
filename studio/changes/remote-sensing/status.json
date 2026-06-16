@@ -1,0 +1,13 @@
+{
+  "type": "plugin",
+  "plugin": "remote-sensing",
+  "domain": "smart-agriculture",
+  "target_collection": ".",
+  "target_dir": "remote-sensing",
+  "action": "create",
+  "role": "core",
+  "iteration": 1,
+  "phase": "planning",
+  "created_at": "2026-04-27T00:00:00Z",
+  "skills": {}
+}

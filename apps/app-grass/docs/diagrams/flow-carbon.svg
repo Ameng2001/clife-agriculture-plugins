@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1280" width="1000" height="1280">
+<style>text{font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei","SimHei",sans-serif;}</style>
+<defs>
+<marker id="ar-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker>
+<marker id="ar-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker>
+<marker id="ar-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#ea580c"/></marker>
+<marker id="ar-slate" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker>
+<marker id="ar-teal" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#0d9488"/></marker>
+<marker id="ar-gray" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#9aa3af"/></marker>
+<filter id="cs" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.6" flood-color="#1f2937" flood-opacity="0.13"/></filter>
+</defs>
+<rect width="1000" height="1280" fill="#ffffff"/>
+<rect x="6" y="6" width="988" height="1268" rx="14" fill="none" stroke="#eceef1" stroke-width="1.5"/>
+<text x="500.0" y="46" text-anchor="middle" fill="#1f2329" font-size="25" font-weight="700">草碳 · 碳汇与生态价值评估平台主流程</text>
+<text x="500.0" y="72" text-anchor="middle" fill="#6b7280" font-size="13.5">碳数据汇聚 · 固碳测算 · 方法学匹配 · 适宜性判定 · 专家HIL · 凭证可备案</text>
+<rect x="350.0" y="110" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="110" width="4" height="54" rx="2" fill="#5b6675"/>
+<text x="500.0" y="134.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">输入草场 / 修复工程地块</text>
+<text x="500.0" y="152.0" text-anchor="middle" fill="#6b7280" font-size="10.5">地块边界 · 权属</text>
+<rect x="350.0" y="198" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="198" width="4" height="54" rx="2" fill="#2f5fd0"/>
+<text x="500.0" y="222.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">空天地碳数据汇聚</text>
+<text x="500.0" y="240.0" text-anchor="middle" fill="#6b7280" font-size="10.5">植被 / 土壤碳 / 修复台账</text>
+<rect x="350.0" y="286" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="286" width="4" height="54" rx="2" fill="#2f5fd0"/>
+<text x="500.0" y="310.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">草产品与产业模型</text>
+<text x="500.0" y="328.0" text-anchor="middle" fill="#6b7280" font-size="10.5">年固碳量测算 + 方法学匹配</text>
+<rect x="350.0" y="374" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="374" width="4" height="54" rx="2" fill="#2f5fd0"/>
+<text x="500.0" y="398.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">本体规则:CCER 地块边界 / 年限 / 适宜性判定</text>
+<text x="500.0" y="416.0" text-anchor="middle" fill="#6b7280" font-size="10.5">合规规则内置</text>
+<line x1="500" y1="164" x2="500" y2="198" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="500" y1="252" x2="500" y2="286" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="500" y1="340" x2="500" y2="374" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="500" y1="428" x2="500" y2="428" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<polygon points="500,428 598,480 500,532 402,480" fill="#fff5ec" stroke="#e07a2c" stroke-width="1.6" filter="url(#cs)"/>
+<text x="500" y="478" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">适宜开发碳汇?</text>
+<rect x="710.0" y="453.0" width="180" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="710.0" y="453.0" width="4" height="54" rx="2" fill="#5b6675"/>
+<text x="800.0" y="477.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">输出 GEP 生态价值量化报告</text>
+<text x="800.0" y="495.0" text-anchor="middle" fill="#6b7280" font-size="10.5">生态价值核算</text>
+<polyline points="598,480 710.0,480.0" fill="none" stroke="#ea580c" stroke-width="1.7" stroke-dasharray="5,3" marker-end="url(#ar-orange)"/>
+<rect x="599.0" y="455" width="66" height="18" rx="3" fill="#ffffff" stroke="#f0b079" stroke-width="1"/>
+<text x="632" y="469" text-anchor="middle" fill="#c2410c" font-size="11" font-weight="700">否 · 不适宜</text>
+<rect x="350.0" y="572" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="572" width="4" height="54" rx="2" fill="#2f5fd0"/>
+<text x="500.0" y="596.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">生成碳资产开发方案</text>
+<text x="500.0" y="614.0" text-anchor="middle" fill="#6b7280" font-size="10.5">流程 / 周期 / 成本 / 收益</text>
+<line x1="500" y1="532" x2="500" y2="572" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<rect x="471.0" y="544.0" width="58" height="18" rx="3" fill="#ffffff" stroke="#9db8ec" stroke-width="1"/>
+<text x="500" y="558.0" text-anchor="middle" fill="#2f5fd0" font-size="11" font-weight="700">是 · 适宜</text>
+<rect x="350.0" y="664" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="664" width="4" height="54" rx="2" fill="#e07a2c"/>
+<text x="500.0" y="688.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">HIL:碳汇专家 + 方法学合规复核</text>
+<text x="500.0" y="706.0" text-anchor="middle" fill="#6b7280" font-size="10.5">人在回路 · 合规仲裁</text>
+<line x1="500" y1="626" x2="500" y2="664" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<line x1="500" y1="718" x2="500" y2="718" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<polygon points="500,718 598,770 500,822 402,770" fill="#fff5ec" stroke="#e07a2c" stroke-width="1.6" filter="url(#cs)"/>
+<text x="500" y="768" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">通过且可备案?</text>
+<rect x="350.0" y="862" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="862" width="4" height="54" rx="2" fill="#2f5fd0"/>
+<text x="500.0" y="886.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">输出可验证可溯源碳汇数据凭证</text>
+<text x="500.0" y="904.0" text-anchor="middle" fill="#6b7280" font-size="10.5">可备案 · 可交易</text>
+<line x1="500" y1="822" x2="500" y2="862" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<rect x="467.0" y="834.0" width="66" height="18" rx="3" fill="#ffffff" stroke="#9db8ec" stroke-width="1"/>
+<text x="500" y="848.0" text-anchor="middle" fill="#2f5fd0" font-size="11" font-weight="700">是 · 可备案</text>
+<rect x="350.0" y="950" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="950" width="4" height="54" rx="2" fill="#15a06b"/>
+<text x="500.0" y="974.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">备案 / 交易 + 监测核证数据回流</text>
+<text x="500.0" y="992.0" text-anchor="middle" fill="#6b7280" font-size="10.5">MRV 核证</text>
+<line x1="500" y1="916" x2="500" y2="950" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<rect x="350.0" y="1038" width="300" height="54" rx="8" fill="#f7f9fb" stroke="#e2e6ea" stroke-width="1.4"/>
+<rect x="350.0" y="1038" width="4" height="54" rx="2" fill="#15a06b"/>
+<text x="500.0" y="1062.0" text-anchor="middle" fill="#1f2329" font-size="14" font-weight="700">闭环:更新固碳模型与方法学知识库</text>
+<text x="500.0" y="1080.0" text-anchor="middle" fill="#6b7280" font-size="10.5">回写问草本体</text>
+<line x1="500" y1="1004" x2="500" y2="1038" stroke="#2563eb" stroke-width="1.7" marker-end="url(#ar-blue)"/>
+<polyline points="598,770 674.0,770 674.0,294 650.0,294" fill="none" stroke="#ea580c" stroke-width="1.7" stroke-dasharray="5,3" marker-end="url(#ar-orange)"/>
+<rect x="599.0" y="745" width="74" height="18" rx="3" fill="#ffffff" stroke="#f0b079" stroke-width="1"/>
+<text x="636" y="759" text-anchor="middle" fill="#c2410c" font-size="11" font-weight="700">否 · 不可备案</text>
+<polyline points="350.0,1065.0 292.0,1065.0 292.0,313.0 350.0,313.0" fill="none" stroke="#16a34a" stroke-width="1.7" stroke-dasharray="7,4" marker-end="url(#ar-green)"/>
+<rect x="271.0" y="651.0" width="42" height="18" rx="3" fill="#ffffff" stroke="#8fd4b8" stroke-width="1"/>
+<text x="292.0" y="665.0" text-anchor="middle" fill="#15a06b" font-size="11" font-weight="700">核证回流</text>
+<rect x="40" y="1130" width="230" height="78" rx="8" fill="#fbfcfd" stroke="#e2e6ea" stroke-width="1.2"/>
+<text x="56" y="1152" fill="#1f2329" font-size="12.5" font-weight="700">图例</text>
+<line x1="56" y1="1172" x2="92" y2="1172" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ar-blue)"/>
+<text x="100" y="1176" fill="#6b7280" font-size="11.5">主流程</text>
+<line x1="56" y1="1188" x2="92" y2="1188" stroke="#16a34a" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#ar-green)"/>
+<text x="100" y="1192" fill="#6b7280" font-size="11.5">闭环回流</text>
+<line x1="56" y1="1204" x2="92" y2="1204" stroke="#ea580c" stroke-width="2.4" stroke-dasharray="5,3" marker-end="url(#ar-orange)"/>
+<text x="100" y="1208" fill="#6b7280" font-size="11.5">返工/分支</text>
+<rect x="300" y="1104" width="660" height="98" rx="10" fill="#fff7ee" stroke="#f0a868" stroke-width="1.6"/>
+<text x="318" y="1130" fill="#c2410c" font-size="14" font-weight="700">信任三可落地 · 草碳碳汇评估</text>
+<text x="318" y="1154" fill="#7c5a3a" font-size="11.5">来源可查:固碳量附方法学依据与空天地碳数据来源,可追溯采样</text>
+<text x="318" y="1174" fill="#7c5a3a" font-size="11.5">过程可溯:测算-判定-备案全链路留痕,方法学合规可仲裁</text>
+<text x="318" y="1194" fill="#7c5a3a" font-size="11.5">结果可验:监测核证(MRV)数据回流验证固碳成效,凭证可备案可交易</text>
+</svg>
