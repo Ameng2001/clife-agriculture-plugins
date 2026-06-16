@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="corporate-clean">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>问草大模型 1.0 · 建设方案汇报 | 致内蒙古草业集团</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" id="theme-link" href="assets/themes/corporate-clean.css">
+<link rel="stylesheet" href="assets/animations/animations.css">
+<style>
+/* ===== 问草大模型 · 草业绿权威主题（白底 + 草原绿/碳青）===== */
+:root{
+  --bg:#ffffff;--bg-soft:#f3faf6;--surface:#ffffff;--surface-2:#eef7f1;
+  --border:rgba(20,60,40,.10);--border-strong:rgba(20,60,40,.22);
+  --text-1:#0E2A1C;--text-2:#3f5c4c;--text-3:#88a094;
+  --accent:#2F8B57;--accent-2:#1F9E9E;--accent-3:#7A9E3D;
+  --grad:linear-gradient(135deg,#1C5E39 0%,#2F8B57 52%,#1F9E9E 100%);
+  --grad-soft:linear-gradient(135deg,#eaf4ee,#e7f3ef 55%,#e2f1f1);
+  --radius:18px;--radius-lg:26px;
+  --shadow:0 14px 40px rgba(20,60,40,.08),0 2px 8px rgba(20,60,40,.04);
+  --shadow-lg:0 24px 60px rgba(20,60,40,.12);
+  --font-display:'Noto Serif SC',serif;
+  font-family:'Noto Sans SC',sans-serif;
+}
+.deck .slide{padding:78px 96px;font-family:'Noto Sans SC',sans-serif}
+.h1{font-family:var(--font-display);font-size:74px;line-height:1.06;font-weight:900;letter-spacing:-.02em;color:var(--text-1)}
+.h2{font-family:var(--font-display);font-size:50px;font-weight:700;letter-spacing:-.02em;color:var(--text-1)}
+.kicker{color:var(--accent);font-weight:700;letter-spacing:.1em}
+.num-tag{font-size:14px;font-weight:700;color:var(--accent);letter-spacing:.18em}
+.deck .slide .section-num{font-family:var(--font-display);font-size:40px;font-weight:900;line-height:1;color:var(--text-3);opacity:.35;position:absolute;top:44px;right:60px;bottom:auto;left:auto;z-index:0;letter-spacing:-.03em}
+.deck .slide > *{position:relative;z-index:1}
+.gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.cover-bg{position:absolute;inset:0;background:var(--grad-soft);z-index:0}
+.cover-blob{position:absolute;right:-150px;top:-150px;width:560px;height:560px;border-radius:50%;background:var(--grad);filter:blur(10px);opacity:.30;z-index:0}
+.brand-dot{display:inline-block;width:13px;height:13px;border-radius:50%;background:var(--grad);margin-right:9px;vertical-align:middle}
+.brand{font-weight:800;font-size:21px;letter-spacing:-.01em;color:var(--text-1)}
+.metric{display:flex;flex-direction:column;gap:6px}
+.metric .n{font-size:60px;font-weight:900;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.metric .l{color:var(--text-2);font-size:15px;line-height:1.45}
+.ask-box{background:var(--grad);color:#fff;padding:52px 60px;border-radius:var(--radius-lg);box-shadow:0 30px 70px rgba(28,94,57,.32)}
+.ask-box .h2,.ask-box h2{color:#fff}
+.ask-box .dim{color:rgba(255,255,255,.88)}
+.mega{font-family:var(--font-display);font-size:150px;font-weight:900;line-height:.95;letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mega-sub{font-size:26px;color:var(--text-2);margin-top:16px}
+.card h4{font-size:21px;font-weight:700;color:var(--text-1);margin:0 0 8px}
+.card p{font-size:15.5px;line-height:1.55}
+.agent-ico{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:10px}
+.layer-row{display:flex;align-items:center;gap:16px;padding:10px 20px;border-radius:13px;background:var(--surface-2);border:1px solid var(--border)}
+.layer-tag{font-weight:800;color:#fff;background:var(--grad);border-radius:8px;padding:4px 12px;font-size:14px;min-width:42px;text-align:center}
+.tl-item{position:relative;padding-left:30px;border-left:2px solid var(--border-strong);padding-bottom:24px}
+.tl-item::before{content:"";position:absolute;left:-8px;top:2px;width:14px;height:14px;border-radius:50%;background:var(--grad)}
+.tl-item:last-child{border-left-color:transparent}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600;background:var(--surface-2);color:var(--text-1);border:1px solid var(--border)}
+.three-can{padding:26px 24px;border-radius:var(--radius);background:var(--surface-2);border:1px solid var(--border);text-align:center}
+.three-can .t{font-family:var(--font-display);font-size:24px;font-weight:800;color:var(--accent)}
+.persona-row td{padding:7px 14px;border-bottom:1px solid var(--border);font-size:14.5px;vertical-align:middle}
+.persona-row th{padding:7px 14px;text-align:left;font-size:13px;color:var(--text-3);font-weight:700;letter-spacing:.04em;border-bottom:2px solid var(--border-strong)}
+</style>
+</head>
+<body data-themes="corporate-clean,minimal-white,swiss-grid,editorial-serif">
+<div class="deck">
+
+  <!-- 1 · 封面 -->
+  <section class="slide" data-title="封面">
+    <div class="cover-bg"></div><div class="cover-blob"></div>
+    <div style="position:absolute;top:48px;left:96px"><span class="brand-dot"></span><span class="brand">clife 农业行业大模型团队</span></div>
+    <p class="kicker">建设方案汇报 · 2026 年 6 月</p>
+    <h1 class="h1 mt-m anim-fade-up" data-anim="fade-up">问草大模型 1.0<br><span class="gradient-text">国内首个草业垂类大模型</span></h1>
+    <p class="lede mt-m">致 内蒙古草业集团（蒙草 / 国家草业技术创新中心）领导<br>把蒙草 30 年的行业积累，转化为可复制、可推广、可交易的智能服务能力。</p>
+    <div class="deck-footer"><span>clife × 蒙草 · 商密 · 仅供项目评审</span><span class="slide-number" data-current="1" data-total="16"></span></div>
+    <div class="notes">开场。这是建设方汇报，第一句要让领导感到"你们懂蒙草"。强调：国内首个、把 30 年积累变成可交易的能力。不卖技术，卖"读懂"。</div>
+  </section>
+
+  <!-- 2 · 读懂蒙草 -->
+  <section class="slide" data-title="读懂蒙草">
+    <span class="section-num">01</span>
+    <p class="num-tag">我们眼中的蒙草</p>
+    <h2 class="h2 mt-s">站在四重国家战略叠加的<br><span class="gradient-text">历史交汇点上</span></h2>
+    <div class="grid g4 mt-l">
+      <div class="card"><div class="agent-ico" style="background:var(--surface-2)">🌱</div><h4>种业振兴</h4><p class="dim">草种国产化攻坚，把"芯片"握在自己手里</p></div>
+      <div class="card"><div class="agent-ico" style="background:var(--surface-2)">🏜️</div><h4>三北攻坚</h4><p class="dim">北方重要生态安全屏障的核心承建者</p></div>
+      <div class="card"><div class="agent-ico" style="background:var(--surface-2)">🌍</div><h4>双碳战略</h4><p class="dim">草原碳汇与生态价值变现的主战场</p></div>
+      <div class="card"><div class="agent-ico" style="background:var(--surface-2)">📈</div><h4>生态修复</h4><p class="dim">"一地一方"治理需求的规模化引领者</p></div>
+    </div>
+    <p class="lede mt-l">深耕草业 30 余年 —— 这不是又一个 IT 项目，而是把蒙草的产业使命装进一个会思考的大模型。</p>
+    <div class="notes">建立共情。先讲蒙草所处的战略位置，证明我们理解客户的"为什么要做"。四重战略是蒙草自己的语言，用他们的话说出来。</div>
+  </section>
+
+  <!-- 3 · 一句话核心诉求 -->
+  <section class="slide center tc" data-title="核心诉求">
+    <div>
+      <p class="num-tag">我们听懂的那句话</p>
+      <h2 class="h2 mt-s" style="max-width:24ch;margin:0 auto">客户要的不是技术，<br>是 <span class="gradient-text">一套信任体系</span></h2>
+      <div class="grid g3 mt-l" style="max-width:1040px;margin:40px auto 0">
+        <div class="three-can"><div class="t">来源可查</div><p class="dim mt-s" style="font-size:15px">每个结论都能追到原始种质、案例、标准</p></div>
+        <div class="three-can"><div class="t">过程可溯</div><p class="dim mt-s" style="font-size:15px">检索—推理—计算全链路留痕、可回放纠偏</p></div>
+        <div class="three-can"><div class="t">结果可验</div><p class="dim mt-s" style="font-size:15px">对照实验 / 专家背书 / 第三方核证</p></div>
+      </div>
+      <p class="lede mt-l" style="margin:36px auto 0;text-align:center">"信任建立后，产品化收入自然翻倍。" —— 这是诉求，也是本方案的第一性原则。</p>
+    </div>
+    <div class="notes">这是全场的钩子。直接把客户调研里反复强调的"来源可查·过程可溯·结果可验"摆出来，让领导知道我们抓住了真正的命门——这是信任问题，不是技术炫技。停顿，让这句话落地。</div>
+  </section>
+
+  <!-- 4 · 七类用户 -->
+  <section class="slide" data-title="七类用户">
+    <span class="section-num">02</span>
+    <p class="num-tag">需求理解 · 精准到人 · 60+ 条真实高频提问构成"黄金问题集"</p>
+    <h2 class="h2 mt-s">七类核心用户，每一类的<span class="gradient-text">刚需都摸透了</span></h2>
+    <table style="width:100%;border-collapse:collapse;margin-top:18px">
+      <tr class="persona-row"><th>用户角色</th><th>一句话刚需（用户原话视角）</th><th>对应智能体</th></tr>
+      <tr class="persona-row"><td>🐑 牧民 / 家庭牧场</td><td>少花冤枉钱、草别退化、牛羊养得好、补贴拿得到</td><td><span class="chip">草修 · 草易</span></td></tr>
+      <tr class="persona-row"><td>👷 生态修复施工方</td><td>分钟级出可投标方案、配比有据、一次验收达标</td><td><span class="chip">草修</span></td></tr>
+      <tr class="persona-row"><td>🌾 饲草种植基地</td><td>选对品种、稳产提质、节水节肥、踩准行情</td><td><span class="chip">草易 · 草机</span></td></tr>
+      <tr class="persona-row"><td>🐂 规模化养殖牧场</td><td>不买差草、配方科学降本、国产替代有量化依据</td><td><span class="chip">草易</span></td></tr>
+      <tr class="persona-row"><td>🏛 林草局 / 监管</td><td>数据可查、口径统一、可量化、可核证</td><td><span class="chip">草碳 · 草修</span></td></tr>
+      <tr class="persona-row"><td>🔬 育种科研团队</td><td>快查性状、参考组合、减少试错、缩短育种周期</td><td><span class="chip">草育</span></td></tr>
+      <tr class="persona-row"><td>🌍 碳汇 / 新能源企业</td><td>碳汇可测算、有方法学、可备案、收益可预判</td><td><span class="chip">草碳</span></td></tr>
+    </table>
+    <div class="notes">证明"精准理解需求"。逐行不必念，挑两三类有代表性的讲（牧民、施工方、科研）。强调右列：每类用户都映射到具体智能体，需求和能力是闭环对齐的，不是空谈。</div>
+  </section>
+
+  <!-- 5 · 四类痛点 → 四大主线 -->
+  <section class="slide" data-title="痛点与主线">
+    <span class="section-num">03</span>
+    <p class="num-tag">从痛点到主线</p>
+    <h2 class="h2 mt-s">四类共性痛点，<span class="gradient-text">四条产业主线</span>对症下药</h2>
+    <div class="grid g2 mt-l">
+      <div class="card card-accent"><h4>① 知识不可及 → 智能选种</h4><p class="dim">专家经验稀缺、标准分散，基层问不到、看不懂、用不上</p></div>
+      <div class="card card-accent"><h4>② 产品非标化 → 草产品标准化</h4><p class="dim">质量靠眼看手摸，定价主观、交易低效、优质不优价</p></div>
+      <div class="card card-accent"><h4>③ 方案不智能 → 生态精准修复</h4><p class="dim">"一地一方"依赖人工，出方案慢、配比不准、易返工</p></div>
+      <div class="card card-accent"><h4>④ 价值难量化 → 全产业链智能决策</h4><p class="dim">碳汇、GEP 缺方法学工具，难测算、难备案、难变现</p></div>
+    </div>
+    <p class="dim mt-l" style="font-size:14px">五大产业化方向：种业芯片化 · 修复方案智能化 · 产品标准化 · 装备自动化 · 碳汇与光伏草业新模式。</p>
+    <div class="notes">把发散的痛点收敛成四大主线，体现我们对蒙草业务的结构化理解。每个痛点都给出对应主线——领导关心的是"问题有没有解"。</div>
+  </section>
+
+  <!-- 6 · 解决方案总览 -->
+  <section class="slide" data-title="解决方案">
+    <p class="num-tag">解决方案</p>
+    <h2 class="h2 mt-s">问草大模型 = 行业大模型 + <span class="gradient-text">五大智能体矩阵</span></h2>
+    <p class="lede mt-m">以 clife 成熟的农业行业大模型方法论为底座，融合"机理 + 数据 + 知识 + 智能体"四位一体，形成可决策、可执行、可信任的草业垂类智能体系。</p>
+    <div class="grid g4 mt-l">
+      <div class="metric"><div class="n">1</div><div class="l">问草本体大模型<br>草业语义内核</div></div>
+      <div class="metric"><div class="n">5</div><div class="l">专家智能体<br>草育/草修/草易/草机/草碳</div></div>
+      <div class="metric"><div class="n">6</div><div class="l">层技术架构<br>方法论复用、不从零摸索</div></div>
+      <div class="metric"><div class="n">3</div><div class="l">可原则<br>来源可查·过程可溯·结果可验</div></div>
+    </div>
+    <div class="notes">一句话讲清方案是什么：不是单点工具，是"大模型 + 智能体矩阵"的体系。强调底座成熟——这关系到能不能在 2026 年 7 月按时发布。</div>
+  </section>
+
+  <!-- 7 · 六层架构 -->
+  <section class="slide" data-title="技术架构">
+    <span class="section-num">04</span>
+    <p class="num-tag">总体设计 · clife 六层架构</p>
+    <h2 class="h2 mt-s">成熟方法论打底，<span class="gradient-text">专业且可落地</span></h2>
+    <div style="display:flex;flex-direction:column;gap:9px;margin-top:20px">
+      <div class="layer-row"><span class="layer-tag">L6</span><b>应用层</b><span class="dim">草育 / 草修 / 草易 / 草机 / 草碳 五大平台</span></div>
+      <div class="layer-row"><span class="layer-tag">L5</span><b>智能体层</b><span class="dim">专家智能体群 + 两层 Plan 编排 + HIL 信任网关</span></div>
+      <div class="layer-row"><span class="layer-tag">L4</span><b>模型算法层</b><span class="dim">问草本体大模型 + 草业 ML 模型矩阵 + RAG 三通道</span></div>
+      <div class="layer-row"><span class="layer-tag">L3</span><b>数智本体层</b><span class="dim">数智本体（对象/逻辑/动作）+ 草业知识图谱</span></div>
+      <div class="layer-row"><span class="layer-tag">L2</span><b>数据资源层</b><span class="dim">天-空-地-人-业务 五源采集 + 统一数据底座</span></div>
+      <div class="layer-row"><span class="layer-tag">L1</span><b>基础设施层</b><span class="dim">绿色算力 + 图库/向量库/时序库 + 边缘推理</span></div>
+    </div>
+    <div class="notes">展示专业性与体系完整度。重点：这不是为蒙草现攒的架构，是 clife 已验证的六层方法论——降低风险、保证工期。可点一下 L5 的 HIL 信任网关，呼应第 3 页诉求。</div>
+  </section>
+
+  <!-- 8 · 数智本体 -->
+  <section class="slide" data-title="数智本体">
+    <span class="section-num">05</span>
+    <p class="num-tag">关键差异点</p>
+    <h2 class="h2 mt-s">让 AI 真正<span class="gradient-text">看得懂草业业务</span></h2>
+    <div class="grid g2 mt-l">
+      <div class="card"><h4>传统路线：数仓 + BI</h4><p class="dim">数据可组织、可统计，但 AI 看不懂业务的对象、规则与因果，回答不可信、不可决策。</p></div>
+      <div class="card card-accent"><h4>本方案：数智本体 + 知识图谱</h4><p class="dim">把草业的对象、规则、动作、因果统一建模为"业务知识骨架"，数据达到 <b>AI 可用</b>状态——所有查询必经知识库、写入必经人审。</p></div>
+    </div>
+    <div class="row mt-l wrap">
+      <span class="chip">对象层 · 种质/草场/产品/项目</span>
+      <span class="chip">逻辑层 · 标准/方法学/机理规则</span>
+      <span class="chip">动作层 · 修复/配方/测算/审定</span>
+    </div>
+    <p class="dim mt-m" style="font-size:14px">这是本方案区别于传统"数仓 + BI"建设路线的关键，也是"结果可信"的工程根基。</p>
+    <div class="notes">这一页是给懂行的人看的，体现技术深度。核心论点：别人做数仓，我们做"业务本体化"，让 AI 看得懂草业——这是可信回答的前提。点到为止，不展开术语。</div>
+  </section>
+
+  <!-- 9 · 五大智能体 -->
+  <section class="slide" data-title="五大智能体">
+    <p class="num-tag">应用产品 · 五大智能体矩阵</p>
+    <h2 class="h2 mt-s">把能力交到<span class="gradient-text">每一类用户手上</span></h2>
+    <div class="grid g4 mt-l">
+      <div class="card"><div class="agent-ico" style="background:#E3F4EF">🌱</div><h4>草育</h4><p class="dim">种质检索 · 性状对比 · 杂交设计 · 基因组选择</p></div>
+      <div class="card"><div class="agent-ico" style="background:#EFF4E0">🌾</div><h4>草修</h4><p class="dim">一地一方 · 混播配比 · 造价验收 · 载畜核算</p></div>
+      <div class="card"><div class="agent-ico" style="background:#FBF1DD">🧪</div><h4>草易</h4><p class="dim">AI 快检 · 品质评级 · 行情定价 · 日粮配方</p></div>
+      <div class="card"><div class="agent-ico" style="background:#E4EEF8">🚜</div><h4>草机</h4><p class="dim">水肥灌溉 · 刈割窗口 · 作业调度 · 装备协同</p></div>
+    </div>
+    <div class="grid g4 mt-m">
+      <div class="card" style="background:var(--grad);color:#fff"><div class="agent-ico" style="background:rgba(255,255,255,.18)">🌍</div><h4 style="color:#fff">草碳</h4><p style="color:rgba(255,255,255,.9)">碳汇测算 · 方法学匹配 · GEP 核算 · 可核证凭证</p></div>
+      <div class="card card-outline" style="grid-column:span 3;display:flex;align-items:center"><p class="dim" style="margin:0">五个智能体由<strong style="color:var(--accent)">两层 Plan 编排引擎</strong>统一调度，跨域协同回答复杂问题；已配套可运行的 Web 演示 Demo，覆盖 11 个核心场景页面。</p></div>
+    </div>
+    <div class="notes">把抽象能力具象化。每个智能体一句话能力清单，对应前面七类用户。可提一句：我们已经做了可点击的 Web Demo，不是 PPT 空谈——这一点对建立信任很关键。</div>
+  </section>
+
+  <!-- 10 · 信任体系工程化 -->
+  <section class="slide" data-title="信任工程化">
+    <span class="section-num">06</span>
+    <p class="num-tag">信任体系 · 工程化落地</p>
+    <h2 class="h2 mt-s">把"信任"做成<span class="gradient-text">可交付的工程</span></h2>
+    <div class="grid g3 mt-l">
+      <div class="card card-hover"><h4>🔍 每条回答带证据</h4><p class="dim">附知识库出处、案例编号、标准条款，一键展开"数据依据"</p></div>
+      <div class="card card-hover"><h4>🛡️ HIL 信任网关</h4><p class="dim">知识查询必经知识库，写入必经人审，杜绝幻觉污染</p></div>
+      <div class="card card-hover"><h4>🧾 可核证凭证链</h4><p class="dim">检索-推理-计算全程留痕，输出符合第三方核证要求</p></div>
+    </div>
+    <p class="lede mt-l">加上专家背书与承诺交付 —— 让基层敢用、让监管认账、让产业愿意付费。</p>
+    <div class="notes">回到主诉求，给出工程化答案。这页要让领导放心：信任不是口号，我们有具体机制（证据块、HIL 网关、凭证链）。这是收入翻倍的前提。</div>
+  </section>
+
+  <!-- 11 · 客户资产即壁垒 -->
+  <section class="slide" data-title="资产壁垒">
+    <p class="num-tag">不可复制的核心壁垒</p>
+    <h2 class="h2 mt-s">蒙草的资产，<span class="gradient-text">就是模型的护城河</span></h2>
+    <div class="grid g3 mt-l">
+      <div class="metric"><div class="n">20<span style="font-size:28px">万份</span></div><div class="l">种质资源</div></div>
+      <div class="metric"><div class="n">10<span style="font-size:28px">万+</span></div><div class="l">生态修复案例</div></div>
+      <div class="metric"><div class="n">500<span style="font-size:28px">+</span></div><div class="l">行业标准</div></div>
+      <div class="metric"><div class="n">200<span style="font-size:28px">+</span></div><div class="l">专利</div></div>
+      <div class="metric"><div class="n">60K</div><div class="l">紫花苜蓿液相基因芯片</div></div>
+      <div class="metric"><div class="n">骞苜</div><div class="l">已有育种大模型资产</div></div>
+    </div>
+    <p class="lede mt-l">我们不是另起炉灶，而是把这些沉睡的资产<strong style="color:var(--accent)">激活、连接、变现</strong>——数据是要素，模型是引擎。</p>
+    <div class="notes">尊重并放大客户资产。关键信息：壁垒来自蒙草自己，我们做的是激活。这让领导感到主导权在自己手里，而非被技术方绑架。</div>
+  </section>
+
+  <!-- 12 · 量化效益 -->
+  <section class="slide" data-title="量化效益">
+    <span class="section-num">07</span>
+    <p class="num-tag">预期效益 · 可量化承诺</p>
+    <h2 class="h2 mt-s">每一项都是<span class="gradient-text">能验收的数字</span></h2>
+    <div class="grid g3 mt-l">
+      <div class="card"><div class="metric"><div class="n">8→3<span style="font-size:24px">年</span></div><div class="l">育种周期压缩，新品种效率 ×2</div></div></div>
+      <div class="card"><div class="metric"><div class="n">1<span style="font-size:24px">秒</span></div><div class="l">草产品 12 项指标快检，交易效率 ×10、溢价 15%</div></div></div>
+      <div class="card"><div class="metric"><div class="n">分钟级</div><div class="l">"一地一方"出方案，治理成本降 20%</div></div></div>
+      <div class="card"><div class="metric"><div class="n">+15%</div><div class="l">奶牛单产，肉牛日增重 +11.5%、饲料成本 −20%</div></div></div>
+      <div class="card"><div class="metric"><div class="n">90%</div><div class="l">数字孪生预警准确率，管护成本降 40%</div></div></div>
+      <div class="card"><div class="metric"><div class="n">100%</div><div class="l">回答可溯源，监管项目评审可量化背书</div></div></div>
+    </div>
+    <div class="notes">用数字说话，建立专业可信感。这些 KPI 来自方案，逐一对应前面的痛点。强调"可验收"——领导最怕交付时拿不出硬指标。</div>
+  </section>
+
+  <!-- 13 · 里程碑 -->
+  <section class="slide" data-title="建设里程碑">
+    <span class="section-num">08</span>
+    <p class="num-tag">建设路线 · 与客户硬承诺对齐</p>
+    <h2 class="h2 mt-s">三个外部承诺节点，<span class="gradient-text">我们逐一兜住</span></h2>
+    <div style="margin-top:28px;max-width:980px">
+      <div class="tl-item"><b style="font-size:19px">2026 年 7 月 · 绿色算力大会发布</b><p class="dim" style="margin:4px 0 0">问草大模型 1.0 首发版（标杆 MVP）+ 五大智能体最小可用版 + 高质量数据集 v1</p></div>
+      <div class="tl-item"><b style="font-size:19px">2026 年 12 月 · 高质量数据集中期验收</b><p class="dim" style="margin:4px 0 0">草业高质量数据集（标注 + 确权）+ 数据产品登记</p></div>
+      <div class="tl-item"><b style="font-size:19px">2027 年 7 月 · 完成国家网信办大模型备案</b><p class="dim" style="margin:4px 0 0">备案合规版模型 + 安全评估报告 + 产业输出版本</p></div>
+      <div class="tl-item"><b style="font-size:19px">2027–2028 · 从自用走向产业输出</b><p class="dim" style="margin:4px 0 0">全国可复制的草业 SaaS + 数据 / 碳汇商业化收入规模化</p></div>
+    </div>
+    <div class="notes">直接对齐客户既定的硬承诺（7 月发布、12 月验收、次年 7 月备案）。这是领导最敏感的——评审通过即启动，依托成熟底座 + 蒙草存量资产，1.0 定位为标杆 MVP，工期可控。</div>
+  </section>
+
+  <!-- 14 · 商业化 -->
+  <section class="slide" data-title="商业化路径">
+    <p class="num-tag">商业化设计</p>
+    <h2 class="h2 mt-s">从集团自用，到<span class="gradient-text">产业输出与变现</span></h2>
+    <div class="grid g3 mt-l">
+      <div class="card card-hover"><h4>① 自用提效</h4><p class="dim">育种、修复、交易、养殖内部降本增效，先把自己的账算正</p></div>
+      <div class="card card-hover"><h4>② 服务输出</h4><p class="dim">草种销售 · 生态工程 · 技术服务 · 草业 SaaS 对外赋能</p></div>
+      <div class="card card-hover"><h4>③ 数据 / 碳汇资产</h4><p class="dim">高质量数据集、可核证碳汇数据凭证、生态数据包变现</p></div>
+    </div>
+    <p class="lede mt-l">2–3 年内，让模型从"集团自用"走向"产业输出"，成为草业<strong style="color:var(--accent)">词源标准与数据标准的引领者</strong>。</p>
+    <div class="notes">回答"投入能不能变成产出"。三级变现路径：自用→输出→数据/碳汇资产。落点是"标准引领者"——这是蒙草的战略野心，我们帮它实现。</div>
+  </section>
+
+  <!-- 15 · 为什么是 clife -->
+  <section class="slide" data-title="为什么是 clife">
+    <p class="num-tag">为什么选择我们</p>
+    <h2 class="h2 mt-s">成熟底座 + 方法论复用 + <span class="gradient-text">承诺交付</span></h2>
+    <div class="grid g3 mt-l">
+      <div class="card card-accent"><h4>不从零摸索</h4><p class="dim">clife 农业行业大模型六层架构已验证，直接特化为草业三大基础模型</p></div>
+      <div class="card card-accent"><h4>懂草业、更懂落地</h4><p class="dim">从七类用户黄金问题集出发，能力直达"可决策、可执行、可交付"</p></div>
+      <div class="card card-accent"><h4>合规先行</h4><p class="dim">数据确权、隐私保护、大模型备案同步规划，保障产业输出合法合规</p></div>
+    </div>
+    <p class="lede mt-l">以蒙草资产为壁垒，以 clife 方法论为引擎 —— 共同沉淀一套"行业大模型 + 多智能体 + 数据要素"的可复制建设范式。</p>
+    <div class="notes">收口，回答"为什么是你们"。三点：成熟底座（降风险）、懂落地（黄金问题集）、合规先行（备案无忧）。强调是共建、共赢的范式，不是甲乙方买卖。</div>
+  </section>
+
+  <!-- 16 · 致谢 -->
+  <section class="slide center tc" data-title="致谢">
+    <div class="cover-bg"></div>
+    <div>
+      <div class="mega">一问得方案</div>
+      <p class="mega-sub">问草大模型 1.0 · 让蒙草 30 年的积累，开口说话</p>
+      <div class="row mt-l" style="justify-content:center;gap:20px">
+        <span class="chip">来源可查</span><span class="chip">过程可溯</span><span class="chip">结果可验</span>
+      </div>
+      <p class="dim mt-l" style="margin-top:30px">clife 农业行业大模型团队 · 恳请蒙草集团领导指导</p>
+    </div>
+    <div class="notes">结尾要有力。"让蒙草 30 年的积累开口说话"——把技术汇报升华为情感共鸣。最后再亮一次三可原则，强化记忆点。诚恳邀请指导，留出讨论空间。</div>
+  </section>
+
+</div>
+<script src="assets/runtime.js"></script>
+</body></html>
